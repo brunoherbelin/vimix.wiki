@@ -39,4 +39,5 @@ Here are the features planned for vimix, in random order (not in order of priori
 * Documentation
 * Video tutorials (Vimeo?)
 * Online tutorials
+* mutiple language support
  
