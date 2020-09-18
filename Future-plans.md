@@ -1,11 +1,12 @@
-Here are in random order the features planned for vimix (i.e. not in order of priority, nor in order of complexity)
+Here are the features planned for vimix, in random order (not in order of priority, nor in order of complexity)
 
 # I/O of image streams 
 
-* Input from webcams and frame grabbing devices
+* Input from webcams and frame grabbing devices (e.g. decklink)
 * Input from screen capture
 * Input from a set of images (all images in a folder or sequentially numbered)
-* Input and Output over network with common standards: rtmp, rtp, etc.
+* Input from a webpage
+* Input and Output over network with common standards: rtmp, rtp, rtsp, etc.
 * Input and Output over network with [NDI](https://www.ndi.tv/)
 * Output as shared memory / (Syphon](http://syphon.v002.info/)
 * Output as an emulated webcam
@@ -37,5 +38,5 @@ Here are in random order the features planned for vimix (i.e. not in order of pr
 * Microsoft Windows compilation and packaging
 * Documentation
 * Video tutorials (Vimeo?)
-* 
+* Online tutorials
  
