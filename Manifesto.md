@@ -1,10 +1,10 @@
 # Vimix Manifesto
 
-###Open Source
+### Open Source
 
 It goes without saying, as you are reading this page on github, that this program is open source (GPL3) and links to several other open source projects (github internal dependencies). The core video playing library is [gstreamer](https://gstreamer.freedesktop.org/), a dynamic community providing a rich set of features for reading and encoding videos, as well as importing live streams from network or devices.
 
-###Video Live
+### Video Live
 
 Although it can save images and record sequences, vimix is made for *live performance*. It is *not* a video editing software. Plenty of professional and open source software do this very well. You might however discover a new way to make videos *on the fly* which is also rich and more spontaneous.
 
@@ -13,7 +13,7 @@ vimix is best used with two computer monitors: one with the user interface, one 
 Audio is *not* controlled in vimix. Videos are played without audio, and no sound mixing is performed.
 Interfacing with other inputs and cooperation with other softwares (e.g. interactive music) is however encouraged and supported via the [OSC](https://en.wikipedia.org/wiki/Open_Sound_Control) protocol.
 
-###Performance real-time computer graphics
+### Performance real-time computer graphics
 
 vimix tries to use *minimal* resources for *maximal* graphical output quality. 
 
@@ -22,7 +22,7 @@ OpenGL and GPU rendering is the barebone of vimix graphics engine. Modern OpenGL
 Real-time GPU graphics can also be very expressive and artistically rich: vimix tries to bring a little help to the artistic community to make this more accessible. Support for [ShaderToy](https://www.shadertoy.com/) is planned. 
 
 
-###Fast and intuitive user interface
+### Fast and intuitive user interface
 
 The user interface favors *easy and direct* operations to complex and detailed features.
 
@@ -30,7 +30,7 @@ As it is rather intended to be used on stage than in the studio, the user action
 
 The use of a graphic tablet is encouraged for the manipulation of the user interface. Drawing tablets with a screen are perfect for the job.
 
-###Multi platform
+### Multi platform
 
 Primarily developed under Linux, vimix can be compiled for Mac OSX. Packages are provided for these two platforms.
 Support for Microsoft Windows should not be a problem; contribution welcome!
