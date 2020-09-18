@@ -8,7 +8,7 @@ Here are the features planned for vimix, in random order (not in order of priori
 * Input from a webpage
 * Input and Output over network with common standards: rtmp, rtp, rtsp, etc.
 * Input and Output over network with [NDI](https://www.ndi.tv/)
-* Output as shared memory / (Syphon](http://syphon.v002.info/)
+* Output as shared memory / [Syphon](http://syphon.v002.info/)
 * Output as an emulated webcam
 * Real-time generation of graphics with GLSL [ShaderToy](https://www.shadertoy.com/) code (with code editor)
 * Real-time filters in GLSL ShaderToy code: provide a set of common filters (gaussian blur, etc.)
