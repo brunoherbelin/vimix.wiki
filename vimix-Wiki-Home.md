@@ -1,6 +1,7 @@
 ## Welcome to the vimix wiki!
 
 The Home page of vimix is <https://brunoherbelin.github.io/vimix/>
+
 Readme and compilation instructions are [here](https://github.com/brunoherbelin/vimix/blob/master/README.md)
 
 _In this wiki, you will find (soon...)_
