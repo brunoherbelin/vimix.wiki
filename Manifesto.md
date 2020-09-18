@@ -6,7 +6,9 @@ It goes without saying, as you are reading this page on github, that this progra
 
 ### Video Live
 
-Although it can save images and record sequences, vimix is made for *live performance*. It is *not* a video editing software. Plenty of professional and open source software do this very well. You might however discover a new way to make videos *on the fly* which is also rich and more spontaneous.
+vimix is made for *live performance* and direct manipulation of scenes with several video clips.
+
+Although it can save images and record sequences, it is *not* a video editing software. Plenty of professional and open source software do this very well. You might however discover a new way to make videos *on the fly* which is also rich and more spontaneous.
 
 vimix is best used with two computer monitors: one with the user interface, one with the visual output. This visual output is intended to be projected to an audience, e.g. during a live show.
 
