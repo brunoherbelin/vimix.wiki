@@ -6,7 +6,7 @@ Readme and compilation instructions are [here](https://github.com/brunoherbelin/
 
 _In this wiki, you will find (soon...)_
 
-- Manifesto: philosophy and goals of vimix
+- [Manifesto](https://github.com/brunoherbelin/vimix/wiki/Manifesto): philosophy and goals of vimix
 - User instructions & description of the user interface 
 - Future plans: list of features and ideas to be implemented, and calls for contribution
 
