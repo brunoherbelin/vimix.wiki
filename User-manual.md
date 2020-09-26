@@ -5,7 +5,7 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_2.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_4.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
 
 ## Geometry View : place and move sources
 
@@ -30,7 +30,7 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_2.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_3.png)
 
 ## Media player : control playback of media
 
