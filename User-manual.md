@@ -31,6 +31,12 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_3.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
+
+## Source configuration panel
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_filters_0.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_filters_1.png)
 
 ## Media player : control playback of media
 
