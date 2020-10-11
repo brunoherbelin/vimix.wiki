@@ -15,8 +15,6 @@ Here are the features planned for vimix, in random order (not in order of priori
 
 # User interface
 
-* Undo/Redo
-* Copy/paste of sources
 * Source View to change UV mapping (crop) and distortions
 * Chrono View to synchronize sources and events
 * Group of sources; manipulated together in Geometry view, and connected in Mixing view
