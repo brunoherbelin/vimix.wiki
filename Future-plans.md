@@ -18,6 +18,8 @@ Here are the features planned for vimix, in random order (not in order of priori
 * Source View to change UV mapping (crop) and distortions
 * Chrono View to synchronize sources and events
 * Group of sources; manipulated together in Geometry view, and connected in Mixing view
+    * In Mixing view: manipulation of sources within a group can be different (all same, central scale, etc.)
+    * In Geometry view: manipulation of sources emulates a global source (bounding box)
 * Library: better UI to browse images and videos (with preview) 
 * Recording of Snapshots of the scene, and restore it on demand (interpolated) 
 * Recording and recall of user action 'snippets'
