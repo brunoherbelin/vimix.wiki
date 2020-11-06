@@ -47,11 +47,14 @@
 ## Stream share : connect vimix on the network (vimix version >= 0.4)
 
 On one computer, open the output window and "Accept connections' 
-![acceptconnection](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png)
+
+<img width="500" alt="acceptconnection" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png">
 
 On another computer in the same network (connected in wifi or ethernet to same router), create a new "Connected" source with the name of the streaming vimix network ID. 
-![createconnectionsource](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
+
+<img width="500" alt="createconnectionsource" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png">
 
 If the connection is lost, enter into the source editing pannel and choose "Reconnect"
+
 <img width="200" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
 
