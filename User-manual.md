@@ -53,4 +53,5 @@ On another computer in the same network (connected in wifi or ethernet to same r
 ![createconnectionsource](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
 
 If the connection is lost, enter into the source editing pannel and choose "Reconnect"
-![reconnectstream](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png)
+<img width="200" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
+
