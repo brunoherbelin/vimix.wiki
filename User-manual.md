@@ -52,9 +52,12 @@ On one computer, open the output window and "Accept connections'
 
 On another computer in the same network (connected in wifi or ethernet to same router), create a new "Connected" source with the name of the streaming vimix network ID. 
 
-<img width="500" alt="createconnectionsource" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png">
+<img width="400" alt="createconnectionsource" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png">
 
 If the connection is lost, enter into the source editing pannel and choose "Reconnect"
 
-<img width="200" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
+<img width="250" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
 
+NB: Make sure your firewall and system accepts incoming connections (e.g. in OSX approve the following)
+
+<img width="250" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
