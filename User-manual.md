@@ -1,5 +1,16 @@
 # vimix Graphical User Manual
 
+## Mixing Interface overview
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
+
+## Create and add sources
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_0.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_1.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
+
 ## Mixing View : control opacity
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_0.png)
