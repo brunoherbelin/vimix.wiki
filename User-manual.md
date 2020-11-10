@@ -70,6 +70,19 @@ If the connection is lost, enter into the source editing pannel and choose "Reco
 <img width="250" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
 
 
-NB: Make sure your firewall and system accepts incoming connections (e.g. in OSX approve the following)
+NB: Make sure your firewall and system accepts incoming connections
+
+OSX Dialog message (Allow to accept)
 
 <img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+
+Ubuntu (Permission panel in snap store)
+
+<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+
+<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+
+
+## Stream share : emulate webcam under linux (v4l2loopback)
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_v4l2.png)
