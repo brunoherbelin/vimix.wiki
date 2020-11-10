@@ -80,8 +80,6 @@ Ubuntu (Permission panel in snap store)
 
 <img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
-
 
 ## Stream share : emulate webcam under linux (v4l2loopback)
 
