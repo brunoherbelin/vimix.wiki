@@ -36,6 +36,17 @@
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_layer_0.png)
 
+
+## Appearance View : crop and adjust texture pattern
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_0.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_1.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_2.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_3.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_4.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_5.png)
+
+
 ## Transition View : smooth session loading
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_0.png)
