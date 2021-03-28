@@ -16,13 +16,14 @@ Please let me know if you would be willing to support me in this effort.
 
 I openned a vimeo channel here https://vimeo.com/vimix
 
+Please send me your screen-recordings of vimix which could help others see how to use it!
+
 ## Programming vimix
 
 Check out the code and start adding features! 
 For now, vimix has a limited list of contributers to keep things simple, but please contact me if you wish to contribute.
 
 
-_Thanks! _
-_Bruno_
+_Thanks!_
 
-Please let me know if you make screen-recordings of vimix which could help others see how to use it!
+_Bruno_
