@@ -3,18 +3,18 @@ Here are the features planned for vimix, in random order (not in order of priori
 # I/O of image streams 
 
 * Input from a set of images (all images in a folder or sequentially numbered)
-* Input from a webpage
+* Input from a webpage ? 
+* Input from phone as webcam (like droidcam)
 * Input and Output over network with [NDI](https://www.ndi.tv/)
 * Output as shared memory / [Syphon](http://syphon.v002.info/)
 * Real-time generation of graphics with GLSL [ShaderToy](https://www.shadertoy.com/) code (with code editor)
 * Real-time filters in GLSL ShaderToy code: provide a set of common filters (gaussian blur, etc.)
+* Export session with relocated videos (zip?)
 
 # User interface
 
-* Chrono View to synchronize sources and events
-* Group of sources; manipulated together in Geometry view, and connected in Mixing view
-    * In Mixing view: manipulation of sources within a group can be different (all same, central scale, etc.)
-    * In Geometry view: manipulation of sources emulates a global source (bounding box)
+* Side-by-side views (allow two views simultaneously)
+* 'Chrono' View to synchronize sources and events
 * Library: better UI to browse images and videos (with preview) 
 * Recording of Snapshots of the scene, and restore it on demand (interpolated) 
 * Recording and recall of user action 'snippets'
@@ -24,14 +24,14 @@ Here are the features planned for vimix, in random order (not in order of priori
 # Interconnections
 
 * OpenSoundControl protocol to control sources remotely (UDP)
-* GPU video decoding (at least for H264)
+* MIDI protocol to sync with other apps
 * GPU video encoding (at least for H264) [done for OSX: TODO for Linux]
 * Video-mapping: from simple correction of the projection geometry to the connection with an external video-mapping software
 
 # User support
 
 * Microsoft Windows compilation and packaging
-* Documentation
-* Video tutorials (Vimeo?)
+* Documentation 
+* More Video tutorials on https://vimeo.com/vimix
 * mutiple language support
- 
+* GPL License headers on all src files
