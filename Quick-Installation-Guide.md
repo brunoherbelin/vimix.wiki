@@ -23,11 +23,11 @@ NB: you can choose to install the **latest/stable** or the **latest/edge** versi
 
 # Mac OSX
 
-# Download
+## Download
 
 Download package from [Github Releases](https://github.com/brunoherbelin/vimix/releases) page.
 
-# Install
+## Install
 
 Open the DMG package, agree to the license and drop the vimix app to your **Applications** folder
 
@@ -36,7 +36,7 @@ Open the DMG package, agree to the license and drop the vimix app to your **Appl
 <img width="400" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg.png">
 
 
-# Set permissions
+## Set permissions
 
 <img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
