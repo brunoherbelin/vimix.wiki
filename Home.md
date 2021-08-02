@@ -13,3 +13,8 @@ _In this wiki, you will find_
 - [User instructions](https://github.com/brunoherbelin/vimix/wiki/User-manual): quick visual starting guide
 
 
+_You can also find_
+
+- Video examples on [vimeo](https://vimeo.com/manage/folders/4016442)
+- Some answers to your questions and a way to report bugs and request features in the [Issues](https://github.com/brunoherbelin/vimix/issues)
+
