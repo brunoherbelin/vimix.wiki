@@ -15,6 +15,6 @@ _In this wiki, you will find_
 
 _You can also find_
 
-- Video examples on [vimeo](https://vimeo.com/manage/folders/4016442)
+- Video examples on [vimeo](https://vimeo.com/vimix)
 - Some answers to your questions and a way to report bugs and request features in the [Issues](https://github.com/brunoherbelin/vimix/issues)
 
