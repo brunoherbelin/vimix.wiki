@@ -4,7 +4,13 @@
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
+
+### Application Settings 
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_2.png)
+
+### The 4 views 
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_3.png)
 
 ## Create and add sources
@@ -27,14 +33,17 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_3.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_4.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_5.png)
 
-## Depth View : bring to front or back
+## Layers View : bring to front or back
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_layer_0.png)
 
+Layers define workspaces linked to the geometry view
 
-## Appearance View : crop and adjust texture pattern
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_5.png)
+
+
+## Texturing View : crop, repeat and apply masks
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_1.png)
