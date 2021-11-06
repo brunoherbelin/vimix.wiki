@@ -5,11 +5,11 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
 
-### Application Settings 
+Application Settings 
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_2.png)
 
-### The 4 views 
+The 4 views 
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_3.png)
 
@@ -17,7 +17,13 @@
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_1.png)
+
+Various types of sources
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
+
+Connecting vimix-to-vimix : stream and connect 
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
 
 ## Mixing View : control opacity
