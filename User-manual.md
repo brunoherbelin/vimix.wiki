@@ -2,29 +2,41 @@
 
 ## Mixing Interface overview
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
+![manual_general_0](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
+![manual_general_1](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
 
 Application Settings 
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_2.png)
+![manual_general_2](https://brunoherbelin.github.io/vimix/images/manual_general_2.png)
 
 The 4 views 
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_3.png)
+![manual_general_3](https://brunoherbelin.github.io/vimix/images/manual_general_3.png)
 
 ## Create and add sources
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_0.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_1.png)
+![manual_newsource_0](https://brunoherbelin.github.io/vimix/images/manual_newsource_0.png)
+![manual_newsource_1](https://brunoherbelin.github.io/vimix/images/manual_newsource_1.png)
 
 Various types of sources
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
+![manual_newsource_2](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
 
-Connecting vimix-to-vimix : stream and connect 
+### Connecting vimix-to-vimix : stream and connect 
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
+![manual_newsource_3](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
+
+If the connection is lost, enter into the source editing panel and choose "Reconnect":
+
+NB: Make sure your system accepts incoming connections:
+
+OSX Dialog message (Allow to accept)
+
+<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+
+Ubuntu (Permission panel in snap store)
+
+<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
 ## Mixing View : control opacity
 
@@ -84,32 +96,6 @@ Layers define workspaces linked to the geometry view
 ## Snapshots: session within a session
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
-
-## Stream share : connect vimix on the network (vimix version >= 0.4)
-
-On one computer, open the output window and "Accept connections' in the Stream menu:
-
-<img width="500" alt="acceptconnection" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png">
-
-On another computer in the same network (connected in wifi or ethernet to same router), create a new "Connected" source with the name of the corresponding stream (vimix network ID):
-
-<img width="400" alt="createconnectionsource" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png">
-
-If the connection is lost, enter into the source editing pannel and choose "Reconnect":
-
-<img width="250" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
-
-
-NB: Make sure your firewall and system accepts incoming connections
-
-OSX Dialog message (Allow to accept)
-
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
-
-Ubuntu (Permission panel in snap store)
-
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
-
 
 ## Stream share : emulate webcam under linux (v4l2loopback)
 
