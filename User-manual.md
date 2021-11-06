@@ -65,7 +65,6 @@ Layers define workspaces linked to the geometry view
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_3.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
 
 ## Source configuration panel
 
@@ -77,6 +76,14 @@ Layers define workspaces linked to the geometry view
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_3.png)
+
+## Record stream
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
+
+## Snapshots: session within a session
+
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
 
 ## Stream share : connect vimix on the network (vimix version >= 0.4)
 
