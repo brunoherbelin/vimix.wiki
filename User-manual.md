@@ -5,6 +5,7 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_2.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_general_3.png)
 
 ## Create and add sources
 
@@ -18,7 +19,6 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixin_2.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
 
 ## Geometry View : place and move sources
 
@@ -27,12 +27,7 @@
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_3.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_4.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_4_2.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_7.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_5.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_6.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_8.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_9.png)
 
 ## Depth View : bring to front or back
 
@@ -64,9 +59,9 @@
 
 ## Media player : control playback of media
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_2.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_media_player_3.png)
 
 ## Stream share : connect vimix on the network (vimix version >= 0.4)
 
