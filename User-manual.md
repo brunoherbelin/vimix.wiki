@@ -52,8 +52,8 @@ Global opacity
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_3.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_4.png)
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_6.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_7.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_6.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_8.png)
 
 # Layers View : bring to front or back
