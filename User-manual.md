@@ -51,12 +51,21 @@ Global opacity
 # Geometry View : place and move sources
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_0.png)
+
+Geometric transformations: translation, scaling, rotation, and crop
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_3.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_4.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_7.png)
+
+Transform multiple sources as a group
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_6.png)
+
+Open the metrics toolbox (from Settings) to set specific values
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_geometry_8.png)
 
 # Layers View : bring to front or back
@@ -73,6 +82,9 @@ Layers define workspaces linked to the geometry view
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_1.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_2.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_3.png)
+
+Add alpha mask to the texture; standard shapes or hand drawn
+
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_4.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_appearance_5.png)
 
