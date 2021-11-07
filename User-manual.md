@@ -1,6 +1,9 @@
 # Mixing Interface overview
 
 ![manual_general_0](https://brunoherbelin.github.io/vimix/images/manual_general_0.png)
+
+Application Menu 
+
 ![manual_general_1](https://brunoherbelin.github.io/vimix/images/manual_general_1.png)
 
 Application Settings 
