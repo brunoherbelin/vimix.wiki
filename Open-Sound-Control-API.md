@@ -12,7 +12,7 @@ Where
 Depending on the `attribute`, the OSC message can be associated with a list of arguments.   
 Arguments for vimix messages are of *always* of type `float`. 
 
-# `output` target
+# The `output` target
 
 The target `output` affects the global output window rendering.
 
@@ -31,7 +31,7 @@ The target `output` affects the global output window rendering.
 > _Mandatory argument_ : the value is used to fade the rendering output between visible (1.0) or black (0.0).    
 > Example; `/vimix/output/fade f 0.5` sets fading to 50%.
 
-# `current` target
+# The `current` target
 
 The target `current` sets which source is active or changes the attribute of the currently active source.   
 
@@ -52,9 +52,9 @@ The target `current` sets which source is active or changes the attribute of the
 
 The `current` target can be used in place of the name or index to identify the **source target** (next section)
 
-# Target a source by name, by index, or the `current` active source
+# Target a source by name, by index, or as `current`
 
-When the target is able to identify a source by name, index, or as `current`, the following attributes are used to modify it.    
+When the target is able to identify a source by its name, by its index, or as the `current` active source, the following attributes are used to modify it.    
 To target a source by name, use the exact string of characters (case sensitive).    
 To target a source by index, use its position (index) in the left source panel (starting at 0). 
 
@@ -69,7 +69,7 @@ If the name or the index are not valid, the call is ignored (see error message i
 
 `/vimix/current/pause` : Set source to Pause
 
-if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
+> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
 > Example; `/vimix/current/pause` set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
 
 `/vimix/current/alpha f {alpha}` : Sets the opacity of the source
