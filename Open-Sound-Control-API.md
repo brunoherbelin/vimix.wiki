@@ -5,12 +5,12 @@ All OSC messages that vimix accepts (in and out) are in the form:
 `/vimix/[target]/[attibute]  {arguments}`
 
 Where 
-* `/vimix` prefix is always present
-* `target` is the object targeted by the message. The sections below detail which target to use.
+* the `/vimix` prefix is always present,
+* `target` is the object targeted by the message. The sections below detail which target to use,
 * `attribute` is the parameter of the target that is affected by the message, as detailed hereafter.
 
 Depending on the `attribute`, the OSC message can be associated with a list of arguments.   
-Arguments for vimix messages are of *always* of type `float`. 
+Arguments for vimix messages are **always** of type `float`. 
 
 # The `output` target
 
@@ -19,12 +19,12 @@ The target `output` affects the global output window rendering.
 `/vimix/output/enable` : Enables the output window
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to enable or disable the output.    
-> Example; `/vimix/output/enable f 0.0` disables the output.
+> Example; `/vimix/output/enable` enables the output, `/vimix/output/enable f 0.0` disables the output.
 
 `/vimix/output/disable` : Disables the output window
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
-> Example; `/vimix/output/disable f 0.0` enables the output.
+> Example; `/vimix/output/disable` disables the output, `/vimix/output/disable f 0.0` enables the output.
 
 `/vimix/output/fading f {alpha}` : Fades the rendering output
 
@@ -38,13 +38,13 @@ The target `current` sets which source is active or changes the attribute of the
 ## Set the active source
 
 `/vimix/current/next` : Set next source as current.   
-(equivalent to pressing [TAB] key in vimix)
+_(equivalent to pressing [TAB] in vimix)_
 
 `/vimix/current/previous` : Set previous source as current.   
-(equivalent to pressing [SHIFT]+[TAB] key in vimix)
+_(equivalent to pressing [SHIFT]+[TAB] in vimix)_
 
 `/vimix/current/[N]` : Set source at index N as current.   
-(equivalent to selecting the source at index N in the left source panel)
+_(equivalent to selecting the source at index N in the left source panel)_
 
 > _Optional argument_ : if a value is passed, it is used for the sending back the status of all sources.
 
@@ -72,12 +72,15 @@ If the name or the index are not valid, the call is ignored (see error message i
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
 > Example; `/vimix/current/pause` set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
 
-`/vimix/current/alpha f {alpha}` : Sets the opacity of the source
+`/vimix/current/replay` : Restart the source to its beginning
+> Example; `/vimix/current/replay` 
+
+`/vimix/current/alpha f {alpha}` : Set the opacity of the source
 
 > _Mandatory argument_ : the value is used set the source opacity between visible (1.0) and transparent (0.0).    
 > Example; `/vimix/output/alpha f 0.5` sets opacity to 50%.
 
-`/vimix/current/tranparency f {alpha}` : Sets the transparency of the source
+`/vimix/current/tranparency f {alpha}` : Set the transparency of the source
 
 > _Mandatory argument_ : the value is used set the source transparency between transparent (1.0) and visible (0.0).    
 > Example; `/vimix/output/transparency f 0.5` sets opacity to 50%.
