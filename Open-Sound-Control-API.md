@@ -6,10 +6,10 @@ The OSC messages that vimix accepts and sends are in the form:
 
 Where 
 * the `/vimix` prefix is always present,
-* `[target]` is the object targeted by the message. The sections below detail which target to use,
-* `[attribute]` is the parameter of the target that is affected by the message, as detailed hereafter.
+* `[target]` is the object targeted by the message,
+* `[attribute]` is the parameter of the target that is affected by the message.
 
-Depending on the `attribute`, the OSC message can be associated with a list of arguments.   
+Depending on the `[attribute]`, the OSC message can be associated with a list of arguments.   
 Arguments for vimix messages are **always** of type `float`. 
 
 # The `output` target
@@ -20,17 +20,17 @@ The possible attributes are:
 #### `enable` : Enables the output window
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to enable or disable the output.    
-> Example; `/vimix/output/enable` enables the output, `/vimix/output/enable f 0.0` disables the output.
+> Example; send `/vimix/output/enable` to enable the output, `/vimix/output/enable f 0.0` to disable the output.
 
 #### `disable` : Disables the output window
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
-> Example; `/vimix/output/disable` disables the output, `/vimix/output/disable f 0.0` enables the output.
+> Example; send `/vimix/output/disable` to disable the output, `/vimix/output/disable f 0.0` to enable the output.
 
 #### `fading` : Fades the rendering output
 
 > _Mandatory argument_ : the value is used to fade the rendering output between visible (1.0) or black (0.0).    
-> Example; `/vimix/output/fade f 0.5` sets fading to 50%.
+> Example; send `/vimix/output/fade f 0.5` to set fading to 50%.
 
 
 # The `current` target
@@ -50,7 +50,7 @@ The target `current` sets which source is active or changes the attribute of the
 #### A number N : Set source at index N as current.   
 
 > _Optional argument_ : if a value is passed, it is used for the sending back the status of all sources.   
-> Example; `/vimix/current/0` sets source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel.
+> Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
 
 ## Change attributes of the active source
 
@@ -63,7 +63,8 @@ To target a source by name, use the exact string of characters (case sensitive).
 To target a source by index, use its position (index) in the left source panel (starting at 0).   
 NB: If the name or the index are not valid, the call is ignored (an error message is logged).
 
-> Example : `/vimix/SrcName/alpha f 1.0` sets alpha of the source named 'SrcName' to 100% opacity     
+> Examples;   
+> `/vimix/SrcName/alpha f 1.0` sets alpha of the source named 'SrcName' to 100% opacity     
 > `/vimix/1/alpha f 1.0` sets alpha of the source at index 1 to 100% opacity     
 > `/vimix/current/alpha f 1.0` sets alpha of the current source to 100% opacity     
 
@@ -74,52 +75,52 @@ When the target is able to identify a source by its name, by its index, or as th
 #### `play` : Set source to Play
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to play or pause the source.   
-> Example; `/vimix/current/play` set the source to play, `/vimix/current/play f 0.0` set the source to pause.
+> Example; send `/vimix/current/play` to set the source to play, `/vimix/current/play f 0.0` set the source to pause.
 
 #### `pause` : Set source to Pause
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
-> Example; `/vimix/current/pause` set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
+> Example; send `/vimix/current/pause` to set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
 
 #### `replay` : Restart the source to its beginning
-> Example; `/vimix/current/replay` 
+> Example; send `/vimix/current/replay` to ask the source to restart
 
-#### `alpha` : Set the opacity of the source (inverse of transparency)
+#### `alpha` : Set the opacity of the source (Mixing view)
 
 > _Mandatory argument_ : the value is used to set the source opacity between visible (1.0) and transparent (0.0).    
-> Example; `/vimix/current/alpha f 0.5` sets opacity to 50%.
+> Example; send `/vimix/current/alpha f 0.3` to set source opacity to 30% (70% transparent).
 
-#### `tranparency` : Set the transparency of the source (inverse of alpha)
+#### `tranparency` : Set the transparency of the source (Mixing view)
 
 > _Mandatory argument_ : the value is used to set the source transparency between transparent (1.0) and visible (0.0).    
-> Example; `/vimix/output/transparency f 0.5` sets opacity to 50%.
+> Example; send `/vimix/output/transparency f 0.3` to set source transparency to 30% (70% opacity).
 
 
 #### `depth` : Set the depth of the source (Layer view)
 
 > _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).
-> Example; `/vimix/output/depth f 6.0` sets depth of the current source to 6.0 (middle of the workspace).
+> Example; send `/vimix/output/depth f 6.0` to set source depth to 6.0 (middle of the workspace).
 
 #### `grab` : Change the position of the source (Geometry view)
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View
-> Example; `/vimix/output/grab f 1.0 1.0` grabs the source towards the upper right.
+> Example; send `/vimix/output/grab f 1.0 1.0` to grab the source towards the upper right.
 
 #### `resize` : Change the size of the source (Geometry view)
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View
-> Example; `/vimix/output/resize f 1.0 1.0` enlarges the source width and height.
-> `/vimix/output/resize f -1.0 -1.0` reduces the source width and height.
+> Example; send `/vimix/output/resize f 1.0 1.0` to enlarge the source width and height,
+> `/vimix/output/resize f -1.0 -1.0` to reduce the source width and height.
 
 
 #### `turn` : Change the angle of the source (Geometry view)
 
 > _Mandatory argument_ : one value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View
-> Example; `/vimix/output/turn f 1.0` turns the source in clockwise direction.
-
+> Example; send `/vimix/output/turn f 1.0` to turn the source in clockwise direction.
+> `/vimix/output/turn f -0.2` to turn the source in counter-clockwise direction, slowly.
 
 #### `reset` : Reset the position, scale and angle of the source (Geometry view)
 
-> Example; `/vimix/output/reset` 
+> Example; send `/vimix/output/reset` to restore source position to the center, scale to its original aspect ratio, and no rotation.
 
 
