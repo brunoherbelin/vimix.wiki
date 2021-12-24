@@ -141,13 +141,13 @@ Possible attributes are;
 
 #### `log` : Forward the message to __vimix__ log window
 
-> Example; sending `/vimix/info/log/hello f 4` allows making sure __vimix__ receives message from this sender: the vimix log should append the following line:
+> Example; sending `/vimix/info/log/hello f 4` allows making sure __vimix__ receives messages from this sender: the vimix log should append the following line:
 
     OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
 
 #### `sync` : Ask vimix to send synchronization information.
 
-> Example; sending `/vimix/info/sync` will ask vimix to send back all status information to the sender.
+> Example; sending `/vimix/info/sync` will ask vimix to send back [all status information](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-synchronisation) to the sender.
 
 #### All other attribute are silently ignored
 
