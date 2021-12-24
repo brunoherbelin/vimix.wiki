@@ -59,7 +59,7 @@ The target `current` sets which source is active or changes the attribute of the
 
 ## Change attributes of the active source
 
-The target `current` can also be used to identify the **source** to modify (see next section).
+The target `current` can also be used to identify the **source** to modify (see [next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#target-a-source-by-name-by-index-or-as-current)).
 
 
 ***
@@ -157,11 +157,12 @@ Possible attributes are;
 
 # Message sent by __vimix__
 
-__vimix__ sends the an OSC bundles of messages back to the sender upon specific requests.
+__vimix__ sends an OSC bundles of messages back to the sender upon specific events.
 
 ## Status bundle of all sources
 
-After receiving a message that changes the current source, __vimix__ sends the status of all sources back to the sender.   
+After receiving a message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/_edit#the-current-target), __vimix__ sends the status of all sources back to the sender.   
+These messages can be used by the OSC client to update the information shown to its user.
 
 > Example; after receiving `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix sends back:
 
@@ -169,8 +170,9 @@ After receiving a message that changes the current source, __vimix__ sends the s
     /vimix/0/alpha f {alpha value}
     /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
     /vimix/1/alpha f {alpha value}
+    
     ... 
-_[etc. for as many source currently available in vimix]_
+    etc., for as many source currently available in vimix
 
 
 > _Optional argument_ : if a value is passed, it should indicate the size of the list of source to return.   
@@ -187,12 +189,12 @@ _[etc. for as many source currently available in vimix]_
     /vimix/2/alpha f 0.0
 
 
-## Status bundle of __vimix__
+## Status bundle of synchronisation
 
-After receiving the message `/vimix/info/sync`, __vimix__ sends the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources) and some information on the output back to the sender.   
+After receiving the message `/vimix/info/sync`, __vimix__ sends the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources) as well as some information on the output back to the sender.   
 
-> _Optional argument_ : if a value is passed, it is transfered to get [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
-> Example; after sending `/vimix/info/sync`, vimix will send back:
+> _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
+> Example; the message bundle on the output status looks like:
 
     /vimix/init/sync 
     /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
