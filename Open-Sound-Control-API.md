@@ -161,7 +161,7 @@ __vimix__ sends the an OSC bundles of messages back to the sender upon specific 
 
 ## Status of all sources
 
-After sending a message to change the current source of vimix, the status of all sources is sent back to the sender.   
+After receiving a message that changes the current source, __vimix__ sends the status of all sources back to the sender.   
 
 > Example; after sending `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix will send back:
 
@@ -186,9 +186,9 @@ After sending a message to change the current source of vimix, the status of all
 
 ## Sync status of __vimix__
 
-After sending the message `/vimix/info/sync` to __vimix__, the [[Status of all sources]] is sent as well as the following bundle:   
+After receiving the message `/vimix/info/sync`, __vimix__ sends the status of all sources and some information on the output back to the sender.   
 
-> _Optional argument_ : if a value is passed, it is passed to .    
+> _Optional argument_ : if a value is passed, it is transfered to Status of all sources.    
 > Example; after sending `/vimix/info/sync`, vimix will send back:
 
     /vimix/init/sync 
