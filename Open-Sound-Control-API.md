@@ -143,7 +143,7 @@ Possible attributes are;
 
 #### sync : Asks vimix to send synchronization information.
 
-#### Any other attribute is ignored
+#### All other attribute are silently ignored
 
 
 ***
