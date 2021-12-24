@@ -1,6 +1,6 @@
 # Overview of vimix OSC messages format
 
-The OSC messages that vimix accepts and sends are in the form:
+The OSC messages that __vimix__ accepts (and sends) are in the form:
 
      /vimix /[target] /[attibute]  {arguments}
 
@@ -10,7 +10,7 @@ Where
 * `[attribute]` is the parameter of the target that is affected by the message.
 
 Depending on the `[attribute]`, the OSC message can be associated with a list of `{arguments}`.   
-Arguments for vimix messages are **always** of type `float`. 
+Arguments for __vimix__ messages are **always** of type `float`. 
 
 ***
 
@@ -46,11 +46,11 @@ The target `current` sets which source is active or changes the attribute of the
 
 #### `next` : Set next source as current.   
 
-> Example; `/vimix/current/next` is equivalent to pressing [TAB] in vimix
+> Example; `/vimix/current/next` is equivalent to pressing [TAB] in __vimix__
 
 #### `previous` : Set previous source as current.   
 
-> Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in vimix
+> Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in __vimix__
 
 #### A number N : Set source at index N as current.   
 
@@ -136,25 +136,46 @@ When the target is able to identify a source by its name, by its index, or as th
 
 # The `info` target
 
-The utility target info can be used to communicate with vimix.   
+The target `info` can be useful to communicate with __vimix__.   
 Possible attributes are;
 
-#### `log` : Forwards the message to vimix log window
+#### `log` : Forward the message to __vimix__ log window
 
-> Example; send `/vimix/info/log/hello f 4` allows to make sure vimix receives message from this sender:
+> Example; sending `/vimix/info/log/hello f 4` allows making sure __vimix__ receives message from this sender: the vimix log should append the following line:
 
     OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
 
-#### `sync` : Asks vimix to send synchronization information.
+#### `sync` : Ask vimix to send synchronization information.
 
-> Example; send `/vimix/info/sync` will ask vimix to send back all status information to the sender.
+> Example; sending `/vimix/info/sync` will ask vimix to send back all status information to the sender.
 
 #### All other attribute are silently ignored
 
-> Example; sending to `/vimix/info/ignore` can be useful to avoid vimix from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
+> Example; sending to `/vimix/info/ignore` can be useful to avoid __vimix__ from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
 
 ***
 
-# Synchronization information sent by vimix
+# Message sent by __vimix__
+
+__vimix__ sends the following OSC bundles of messages back to the sender upon specific events:
+
+## Status of all sources in response to `/vimix/current/i`
+
+After sending `/vimix/current/i` to the source at index `i` as current, the status of all sources is sent back to the sender:
+
+    /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
+    /vimix/0/alpha f {alpha value}
+    /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
+    /vimix/1/alpha f {alpha value}
+    ... 
+
+If the message `/vimix/current/i` is associated with a p
+
+## All status in response to `/vimix/info/sync`
+
+    /vimix/init/sync 
+    /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
+    /vimix/output/fading f {fading value}
 
 
+    /vimix/
