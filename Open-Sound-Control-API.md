@@ -141,10 +141,15 @@ Possible attributes are;
 
 #### `log` : Sends the message to vimix log window
 
-#### sync : Asks vimix to send synchronization information.
+> Example; send `/vimix/info/log/hello f 4` will generate the message "OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1"
+
+#### `sync` : Asks vimix to send synchronization information.
+
+> Example; send `/vimix/info/sync` will ask vimix to send back all status information to the sender.
 
 #### All other attribute are silently ignored
 
+> Example; sending to `/vimix/info/ignore` can be useful to avoid vimix from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
 
 ***
 
