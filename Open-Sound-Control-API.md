@@ -147,6 +147,7 @@ Possible attributes are;
 
 #### `sync` : Ask vimix to send synchronization information.
 
+> _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
 > Example; sending `/vimix/info/sync` will ask vimix to send back [all status information](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-synchronisation) to the sender.
 
 #### All other attribute are silently ignored
@@ -193,7 +194,6 @@ These messages can be used by the OSC client to update the information shown to 
 
 After receiving the message `/vimix/info/sync`, __vimix__ sends the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources) as well as some information on the output back to the sender.   
 
-> _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
 > Example; the message bundle on the output status looks like:
 
     /vimix/init/sync 
