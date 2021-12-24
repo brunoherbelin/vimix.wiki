@@ -159,32 +159,35 @@ Possible attributes are;
 
 __vimix__ sends the an OSC bundles of messages back to the sender upon specific requests.
 
-## Status of all sources
+## Status bundle of all sources
 
 After receiving a message that changes the current source, __vimix__ sends the status of all sources back to the sender.   
 
-> Example; after sending `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix will send back:
+> Example; after receiving `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix sends back:
 
     /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
     /vimix/0/alpha f {alpha value}
     /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
     /vimix/1/alpha f {alpha value}
     ... 
-    [for as many source currently available in vimix]
+_[etc. for as many source currently available in vimix]_
 
 
-> _Optional argument_ : if a value is passed, it should indicate how many source to send status.   
-> Example; after sending `/vimix/current/next f 3`, vimix will send back information about exactly 3 sources:
+> _Optional argument_ : if a value is passed, it should indicate the size of the list of source to return.   
+> 
+> Example; after receiving `/vimix/current/next f 3`, __vimix__ sends back information about exactly 3 sources.   
+> If for instance there are currently only 2 sources in __vimix__, information on the 3rd source is set to 0.0.
+> The bundle of message would be:
 
     /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
     /vimix/0/alpha f {alpha value}
     /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
     /vimix/1/alpha f {alpha value}
-    /vimix/current/2 f { 1.0 if current, 0.0 otherwise}
-    /vimix/1/alpha f {alpha value}
+    /vimix/current/2 f 0.0
+    /vimix/2/alpha f 0.0
 
 
-## Sync status of __vimix__
+## Status bundle of __vimix__
 
 After receiving the message `/vimix/info/sync`, __vimix__ sends the status of all sources and some information on the output back to the sender.   
 
