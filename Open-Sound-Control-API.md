@@ -10,7 +10,7 @@ Where
 * `[attribute]` is the parameter of the target that is affected by the message.
 
 Depending on the `[attribute]`, the OSC message can be associated with a list of `{arguments}`.   
-Arguments for __vimix__ messages are **always** of type `float`. 
+Arguments for __vimix__ messages must be of type `float`. 
 
 ***
 
@@ -157,25 +157,41 @@ Possible attributes are;
 
 # Message sent by __vimix__
 
-__vimix__ sends the following OSC bundles of messages back to the sender upon specific events:
+__vimix__ sends the an OSC bundles of messages back to the sender upon specific requests.
 
-## Status of all sources in response to `/vimix/current/i`
+## Status of all sources
 
-After sending `/vimix/current/i` to the source at index `i` as current, the status of all sources is sent back to the sender:
+After sending a message to change the current source of vimix, the status of all sources is sent back to the sender.   
+
+> Example; after sending `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix will send back:
 
     /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
     /vimix/0/alpha f {alpha value}
     /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
     /vimix/1/alpha f {alpha value}
     ... 
+    [for as many source currently available in vimix]
 
-If the message `/vimix/current/i` is associated with a p
 
-## All status in response to `/vimix/info/sync`
+> _Optional argument_ : if a value is passed, it should indicate how many source to send status.   
+> Example; after sending `/vimix/current/next f 3`, vimix will send back information about exactly 3 sources:
+
+    /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
+    /vimix/0/alpha f {alpha value}
+    /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
+    /vimix/1/alpha f {alpha value}
+    /vimix/current/2 f { 1.0 if current, 0.0 otherwise}
+    /vimix/1/alpha f {alpha value}
+
+
+## Sync status of __vimix__
+
+After sending the message `/vimix/info/sync` to __vimix__, the [[Status of all sources]] is sent as well as the following bundle:   
+
+> _Optional argument_ : if a value is passed, it is passed to .    
+> Example; after sending `/vimix/info/sync`, vimix will send back:
 
     /vimix/init/sync 
     /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
     /vimix/output/fading f {fading value}
 
-
-    /vimix/
