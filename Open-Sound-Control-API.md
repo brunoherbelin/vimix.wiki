@@ -112,13 +112,13 @@ When the target is able to identify a source by its name, by its index, or as th
 #### `grab` : Change the position of the source (Geometry view)
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
-> Example; send `/vimix/output/grab f 1.0 1.0` to grab the source towards the upper right.
+> Example; send `/vimix/output/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).
 
 #### `resize` : Change the size of the source (Geometry view)
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
-> Example; send `/vimix/output/resize f 1.0 1.0` to enlarge the source width and height,   
-> `/vimix/output/resize f -1.0 -1.0` to reduce the source width and height.
+> Example; send `/vimix/output/resize ff 1.0 1.0` to enlarge the source width and height,   
+> `/vimix/output/resize ff -1.0 -1.0` to reduce the source width and height.
 
 
 #### `turn` : Change the angle of the source (Geometry view)
@@ -130,5 +130,24 @@ When the target is able to identify a source by its name, by its index, or as th
 #### `reset` : Reset the position, scale and angle of the source (Geometry view)
 
 > Example; send `/vimix/output/reset` to restore source position to the center, scale to its original aspect ratio, and no rotation.
+
+
+***
+
+# The `info` target
+
+The utility target info can be used to communicate with vimix.   
+Possible attributes are;
+
+#### `log` : Sends the message to vimix log window
+
+#### sync : Asks vimix to send synchronization information.
+
+#### Any other attribute is ignored
+
+
+***
+
+# Synchronization information sent by vimix
 
 
