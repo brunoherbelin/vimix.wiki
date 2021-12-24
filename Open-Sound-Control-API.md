@@ -12,6 +12,9 @@ Where
 Depending on the `[attribute]`, the OSC message can be associated with a list of `{arguments}`.   
 Arguments for __vimix__ messages must be of type `float`. 
 
+If the first part of the OSC address pattern is well-formed, the remaining of the address is silently ignored.   
+If the address pattern cannot be treated successfully, a warning messaged appears in __vimix__ logs.
+
 ***
 
 # The `output` target
