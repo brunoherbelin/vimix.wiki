@@ -92,31 +92,31 @@ When the target is able to identify a source by its name, by its index, or as th
 
 #### `tranparency` : Set the transparency of the source (Mixing view)
 
-> _Mandatory argument_ : the value is used to set the source transparency between transparent (1.0) and visible (0.0).    
+> _Mandatory argument_ : the value is used to set the source transparency between transparent (1.0) and visible (0.0).     
 > Example; send `/vimix/output/transparency f 0.3` to set source transparency to 30% (70% opacity).
 
 
 #### `depth` : Set the depth of the source (Layer view)
 
-> _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).
+> _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).    
 > Example; send `/vimix/output/depth f 6.0` to set source depth to 6.0 (middle of the workspace).
 
 #### `grab` : Change the position of the source (Geometry view)
 
-> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View
+> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
 > Example; send `/vimix/output/grab f 1.0 1.0` to grab the source towards the upper right.
 
 #### `resize` : Change the size of the source (Geometry view)
 
-> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View
-> Example; send `/vimix/output/resize f 1.0 1.0` to enlarge the source width and height,
+> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
+> Example; send `/vimix/output/resize f 1.0 1.0` to enlarge the source width and height,   
 > `/vimix/output/resize f -1.0 -1.0` to reduce the source width and height.
 
 
 #### `turn` : Change the angle of the source (Geometry view)
 
-> _Mandatory argument_ : one value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View
-> Example; send `/vimix/output/turn f 1.0` to turn the source in clockwise direction.
+> _Mandatory argument_ : one value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View    
+> Example; send `/vimix/output/turn f 1.0` to turn the source in clockwise direction.   
 > `/vimix/output/turn f -0.2` to turn the source in counter-clockwise direction, slowly.
 
 #### `reset` : Reset the position, scale and angle of the source (Geometry view)
