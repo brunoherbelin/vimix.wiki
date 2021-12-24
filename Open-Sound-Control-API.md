@@ -2,15 +2,17 @@
 
 The OSC messages that vimix accepts and sends are in the form:
 
-`/vimix/[target]/[attibute]  {arguments}`
+     /vimix /[target] /[attibute]  {arguments}
 
 Where 
 * the `/vimix` prefix is always present,
 * `[target]` is the object targeted by the message,
 * `[attribute]` is the parameter of the target that is affected by the message.
 
-Depending on the `[attribute]`, the OSC message can be associated with a list of arguments.   
+Depending on the `[attribute]`, the OSC message can be associated with a list of `{arguments}`.   
 Arguments for vimix messages are **always** of type `float`. 
+
+***
 
 # The `output` target
 
@@ -31,6 +33,9 @@ The possible attributes are:
 
 > _Mandatory argument_ : the value is used to fade the rendering output between visible (1.0) or black (0.0).    
 > Example; send `/vimix/output/fade f 0.5` to set fading to 50%.
+
+
+***
 
 
 # The `current` target
@@ -55,6 +60,9 @@ The target `current` sets which source is active or changes the attribute of the
 ## Change attributes of the active source
 
 The target `current` can also be used to identify the **source** to modify (see next section).
+
+
+***
 
 
 # Target a source by name, by index, or as `current`
