@@ -139,9 +139,11 @@ When the target is able to identify a source by its name, by its index, or as th
 The utility target info can be used to communicate with vimix.   
 Possible attributes are;
 
-#### `log` : Sends the message to vimix log window
+#### `log` : Forwards the message to vimix log window
 
-> Example; send `/vimix/info/log/hello f 4` will generate the message "OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1"
+> Example; send `/vimix/info/log/hello f 4` allows to make sure vimix receives message from this sender:
+
+    OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
 
 #### `sync` : Asks vimix to send synchronization information.
 
