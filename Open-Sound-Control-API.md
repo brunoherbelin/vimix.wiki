@@ -54,7 +54,7 @@ The target `current` sets which source is active or changes the attribute of the
 
 #### A number N : Set source at index N as current.   
 
-> _Optional argument_ : if a value is passed, it is used for the sending back the status of all sources.   
+> _Optional argument_ : if a value is passed, it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
 > Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
 
 ## Change attributes of the active source
@@ -189,9 +189,9 @@ _[etc. for as many source currently available in vimix]_
 
 ## Status bundle of __vimix__
 
-After receiving the message `/vimix/info/sync`, __vimix__ sends the status of all sources and some information on the output back to the sender.   
+After receiving the message `/vimix/info/sync`, __vimix__ sends the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources) and some information on the output back to the sender.   
 
-> _Optional argument_ : if a value is passed, it is transfered to Status of all sources.    
+> _Optional argument_ : if a value is passed, it is transfered to get [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
 > Example; after sending `/vimix/info/sync`, vimix will send back:
 
     /vimix/init/sync 
