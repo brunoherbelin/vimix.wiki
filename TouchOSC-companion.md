@@ -1,5 +1,7 @@
 # __vimix__ OSCTouch Mk1 Layout
 
+OSCTouch Mk1 is a powerful and configurable OSC client by <https://hexler.net> that can send and receive OSC messages from a tablet or a smartphone (Android or IOS). A dedicated  Layout is available to dialogues in real-time with a __vimix__ program running on your computer.
+
 The Mixing panel allows controlling the output and the alpha of up to 9 sources.
 
 ![osctouch mixing vimix](https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20mixing.jpg)
