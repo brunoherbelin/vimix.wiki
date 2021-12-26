@@ -41,15 +41,15 @@ The possible attributes are:
 > _Optional second argument_ : the value is used to animate the fading mask for the given duration (in milisecond).   
 > Example; send `/vimix/output/fading ff 0.0 500.0` to launch a smooth fade-out animation lasting 500 ms.
 
-#### `fadeout` : Increment fading
+#### `fade-out` : Increment fading
 
-> _Mandatory argument_ : the value is used to __increase__ the fading of the rendering output.    
-> Example; send `/vimix/output/fadeout f 1.0` to increase fading by 0.001 (0.1%).
+> _Mandatory argument_ : the value indicates the percentage of __increase__ of fading applied to the rendering output.    
+> Example; send `/vimix/output/fade-out f 1.0` to increase fading by 1% (+0.01).
 
-#### `fadein` : Decrement fading
+#### `fade-in` : Decrement fading
 
-> _Mandatory argument_ : the value is used to __decrease__ the fading of the rendering output.      
-> Example; send `/vimix/output/fadein f 100.0` to decrease fading by 0.1 (10%).
+> _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
+> Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
 
 
 ***
