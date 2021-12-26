@@ -14,9 +14,9 @@ Tip: to synchronize TouchOSC with vimix (e.g. after loading a session), tap on t
 
 # Getting TouchOSC Mk1
 
-Go to <https://hexler.net/touchosc-mk1> and follow the [instructions to get OSC Touch Mk1](https://hexler.net/touchosc-mk1#get).
+Go to <https://hexler.net/touchosc-mk1> and follow the [instructions to get TouchOSC Mk1](https://hexler.net/touchosc-mk1#get).
 
-/!\  the [Mk1 version of OSCTouch](https://hexler.net/products) is older, but the app is free...
+/!\  Yes, the [Mk1 version of TouchOSC](https://hexler.net/products) is older, but the app is free...
 
 # Setup the __vimix__ TouchOSC Layout
 
