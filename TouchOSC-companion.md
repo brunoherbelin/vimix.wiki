@@ -1,33 +1,47 @@
+# __vimix__ OSCTouch Mk1 Layout
+
+The Mixing panel allows controlling the output and the alpha of up to 9 sources.
+
+![osctouch mixing vimix](https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20mixing.jpg)
+
+The Current source panel allows controlling the vimix source currently selected.
+
+![osctouch mixing vimix](https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20current.jpg)
+
+# Getting OSCTouch Mk1
+
+Go to <https://hexler.net/touchosc-mk1> and follow the [instructions to get OSC Touch Mk1](https://hexler.net/touchosc-mk1#get).
+
+/!\  the [Mk1 version of OSCTouch](https://hexler.net/products) is older, but the app is free...
+
+# Setup the __vimix__ OSCTouch Layout
+
+On your remote device (tablet or phone), go to the github repository of __vimix__ and navigate to the `vimix/rsc/osc/` directory and select the file `vimix.mk1.touchosc`. Download the file.
+
+<https://github.com/brunoherbelin/vimix/blob/master/rsc/osc/vimix.mk1.touchosc>
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%200.png" width="300">
 
+Launch OSCTouch on your remote device. On first launch it is not configured. Select a `Layout`.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%201.png" width="300">
 
+Choose to `Add from File` and navigate to the _folder_ containing your downloaded file.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%202.png" width="300">
-
-
-next
-
-
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%203.png" width="300">
 
+Choose vimix.mk1.touchosc and validate in the list of layouts.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%204.png" width="300">
-
-
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%205.png" width="300">
 
-
-next
-
+Now configure the `OSC` protocol: enter the IP of the Host machine (computer running __vimix__) and set the Ports.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%206.png" width="300">
-
-
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%207.png" width="300">
 
+All good ! `Done` with the setup, ready to play with OSCTouch & __vimix__.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%208.png" width="300">
 
