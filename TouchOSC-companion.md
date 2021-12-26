@@ -1,14 +1,16 @@
 # __vimix__ OSCTouch Mk1 Layout
 
-[OSCTouch Mk1](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion#getting-osctouch-mk1) is a powerful and configurable OSC client by <https://hexler.net> that can send and receive OSC messages from a tablet or a smartphone (Android or IOS). A [dedicated layout)[https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion#getting-osctouch-mk1] is available to dialogues in real-time with a __vimix__ program running on your computer.
+[OSCTouch Mk1](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion#getting-osctouch-mk1) is a powerful and configurable OSC client by <https://hexler.net> that can send and receive OSC messages from a tablet or a smartphone (Android or IOS). A [dedicated layout](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion#setup-the-vimix-osctouch-layout) is available to dialogues in real-time with a __vimix__ program running on your computer.
 
-The Mixing panel allows controlling the output and the alpha of up to 9 sources.
+The `Mixing` panel allows controlling the output and the alpha of up to 9 sources.   
 
 ![osctouch mixing vimix](https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20mixing.jpg)
 
-The Current source panel allows controlling the vimix source currently selected.
+The `Current source` panel allows controlling the vimix source currently selected.
 
 ![osctouch mixing vimix](https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20current.jpg)
+
+Tip: to synchronize OSCTouch with vimix (e.g. after loading a session), tap on the `sync` orange button in the lower-left corner.
 
 # Getting OSCTouch Mk1
 
