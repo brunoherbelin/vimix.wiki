@@ -32,10 +32,24 @@ The possible attributes are:
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
 > Example; send `/vimix/output/disable` to disable the output, `/vimix/output/disable f 0.0` to enable the output.
 
-#### `fading` : Fades the rendering output
+#### `fading` : Apply a fading mask on the rendering output
 
-> _Mandatory argument_ : the value is used to fade the rendering output between visible (1.0) or black (0.0).    
-> Example; send `/vimix/output/fade f 0.5` to set fading to 50%.
+> _Mandatory argument_ : the value is used to configure the fading mask on the rendering output.   
+> A fading of 0.0 does not affect the output, a fading of 1.0 entirely hides the output (black screen).    
+> Example; send `/vimix/output/fading f 0.5` to set fading to 50%.
+
+> _Optional second argument_ : the value is used to animate the fading mask for the given duration (in milisecond).   
+> Example; send `/vimix/output/fading ff 0.0 500.0` to launch a smooth fade-out animation lasting 500 ms.
+
+#### `fadeout` : Increment fading
+
+> _Mandatory argument_ : the value is used to __increase__ the fading of the rendering output.    
+> Example; send `/vimix/output/fadeout f 1.0` to increase fading by 0.001 (0.1%).
+
+#### `fadein` : Decrement fading
+
+> _Mandatory argument_ : the value is used to __decrease__ the fading of the rendering output.      
+> Example; send `/vimix/output/fadein f 100.0` to decrease fading by 0.1 (10%).
 
 
 ***
