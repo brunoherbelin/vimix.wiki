@@ -1,6 +1,6 @@
 # Overview of vimix OSC messages format
 
-The OSC messages that __vimix__ accepts (and sends) are in the form:
+The [OSC](https://en.wikipedia.org/wiki/Open_Sound_Control) messages that __vimix__ accepts (and sends) are in the form:
 
      /vimix /[target] /[attibute]  { arguments }
 
