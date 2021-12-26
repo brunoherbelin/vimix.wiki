@@ -174,15 +174,15 @@ Possible attributes are;
 
 ***
 
-# Message sent by __vimix__
+# Messages sent by __vimix__
 
-__vimix__ sends an OSC bundles of messages back to the sender upon specific events.
+__vimix__ sends an OSC bundle of messages back to the sender upon specific events.
 
 ## Status bundle of Session
 
 After receiving the message `/vimix/session/sync`, __vimix__ sends;
-* the [status of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-output)
-* the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)
+* the [status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-output)
+* the [status bundle of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)
 
 ## Status bundle of Output
 
@@ -212,7 +212,7 @@ These messages can be used by the OSC client to update the information shown to 
 
 > _Optional argument_ : if a value is passed, it should indicate the size of the list of source to return.   
 > 
-> Example; after receiving `/vimix/current/next f 3`, __vimix__ sends back information about exactly 3 sources.   
+> Example; after receiving `/vimix/current/0 f 3`, __vimix__ sends back information about exactly 3 sources.   
 > If for instance there are currently only 2 sources in __vimix__, information on the 3rd source is set to 0.0.
 > The bundle of message would be:
 
