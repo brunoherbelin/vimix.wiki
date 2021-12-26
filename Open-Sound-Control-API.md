@@ -194,7 +194,8 @@ Possible attributes are;
 
 # Messages sent by __vimix__
 
-__vimix__ sends an OSC bundle of messages back to the sender upon specific events.
+__vimix__ sends an OSC bundle of messages back to the sender upon specific events.    
+These messages can then be used by the OSC client to update the information shown to its user.
 
 ## Status bundle of Session
 
@@ -214,10 +215,13 @@ After receiving the message `/vimix/output/sync` or a message to [fade-in or out
 
 ## Status bundle of all sources
 
-After receiving `/vimix/current/sync` or any message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target), __vimix__ sends the status of all sources back to the sender.   
-These messages can be used by the OSC client to update the information shown to its user.
+After receiving `/vimix/current/sync` or any message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target), __vimix__ sends the status of its sources back to the sender.  
 
-> Example; after receiving `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix sends back:
+### Status of the list of sources
+
+A first bundle is send containing the list of sources and their basic status (current yes/no, alpha)
+
+> Example; after receiving `/vimix/current/next`, __vimix__ sends back:
 
     /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
     /vimix/0/alpha f {alpha value}
@@ -228,18 +232,27 @@ These messages can be used by the OSC client to update the information shown to 
     etc., for as many source currently available in vimix
 
 
-> _Optional argument_ : if a value is passed, it should indicate the size of the list of source to return.   
+> _Optional argument_ : if a value is passed to `/vimix/current/sync` or others, it indicates the size of the list of source to return.   
 > 
-> Example; after receiving `/vimix/current/0 f 3`, __vimix__ sends back information about exactly 3 sources.   
+> Example; after receiving `/vimix/current/0 f 3`, __vimix__ sets the source 0 as current and sends back information about exactly 3 sources.
 > If for instance there are currently only 2 sources in __vimix__, information on the 3rd source is set to 0.0.
-> The bundle of message would be:
+> The bundle of message would then be:
 
-    /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
-    /vimix/0/alpha f {alpha value}
-    /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
-    /vimix/1/alpha f {alpha value}
+    /vimix/current/0 f 1.0
+    /vimix/0/alpha f {alpha value of source 0}
+    /vimix/current/1 f 0.0 
+    /vimix/1/alpha f {alpha value of source 1}
     /vimix/current/2 f 0.0
     /vimix/2/alpha f 0.0
 
+### Status details of the current source
 
-## Status bundle of current source
+A second bundle is sent with all attributes of the source currently active
+
+> The bundle of message looks like this:
+
+    /vimix/current/name s { string name of source }
+    /vimix/current/play f { 1.0 if playing, 0.0 otherwise }
+    /vimix/current/depth f { depth value }
+    /vimix/current/alpha f { alpha value }
+
