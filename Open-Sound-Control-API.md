@@ -2,14 +2,14 @@
 
 The OSC messages that __vimix__ accepts (and sends) are in the form:
 
-     /vimix /[target] /[attibute]  {arguments}
+     /vimix /[target] /[attibute]  { arguments }
 
 Where 
 * the `/vimix` prefix is always present,
 * `[target]` is the object targeted by the message,
 * `[attribute]` is the parameter of the target that is affected by the message.
 
-Depending on the `[attribute]`, the OSC message can be associated with a list of `{arguments}`.   
+Depending on the `[attribute]`, the OSC message can be associated with a list of `{ arguments }`.   
 Arguments for __vimix__ messages must be of type `float`. 
 
 If the first part of the OSC address pattern is well-formed, the remaining of the address is silently ignored.   
@@ -160,7 +160,7 @@ The target `session` allows accessing the current session in __vimix__.
 
 #### `version` : Trigger the restore of a version of the session.
 
-> _Mandatory argument_ : the value is used to indicate the index of the version to restore, sorted from the most recent (0) to the oldest.
+> _Mandatory argument_ : the value is used to indicate the index of the version to restore, sorted from the most recent (0) to the oldest.    
 > Example; sending `/vimix/session/version f 0` will restore the last version 
 
 #### `sync` : Request [status bundle of session](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-session).
@@ -209,8 +209,8 @@ After receiving the message `/vimix/output/sync` or a message to [fade-in or out
 
 > The message bundle on the output status looks like:
 
-    /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
-    /vimix/output/fading f {fading value}
+    /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise }
+    /vimix/output/fading f { fading value }
 
 
 ## Status bundle of all sources
@@ -223,10 +223,10 @@ A first bundle is send containing the list of sources and their basic status (cu
 
 > Example; after receiving `/vimix/current/next`, __vimix__ sends back:
 
-    /vimix/current/0 f { 1.0 if current, 0.0 otherwise}
-    /vimix/0/alpha f {alpha value}
-    /vimix/current/1 f { 1.0 if current, 0.0 otherwise}
-    /vimix/1/alpha f {alpha value}
+    /vimix/current/0 f { 1.0 if current, 0.0 otherwise }
+    /vimix/0/alpha f { alpha value of source 0 }
+    /vimix/current/1 f { 1.0 if current, 0.0 otherwise }
+    /vimix/1/alpha f { alpha value of source 1 }
     
     ... 
     etc., for as many source currently available in vimix
@@ -239,9 +239,9 @@ A first bundle is send containing the list of sources and their basic status (cu
 > The bundle of message would then be:
 
     /vimix/current/0 f 1.0
-    /vimix/0/alpha f {alpha value of source 0}
+    /vimix/0/alpha f { alpha value of source 0 }
     /vimix/current/1 f 0.0 
-    /vimix/1/alpha f {alpha value of source 1}
+    /vimix/1/alpha f { alpha value of source 1 }
     /vimix/current/2 f 0.0
     /vimix/2/alpha f 0.0
 
@@ -251,8 +251,8 @@ A second bundle is sent with all attributes of the source currently active
 
 > The bundle of message looks like this:
 
-    /vimix/current/name s { string name of source }
-    /vimix/current/play f { 1.0 if playing, 0.0 otherwise }
+    /vimix/current/name  s { string name of source }
+    /vimix/current/play  f { 1.0 if playing, 0.0 otherwise }
     /vimix/current/depth f { depth value }
     /vimix/current/alpha f { alpha value }
 
