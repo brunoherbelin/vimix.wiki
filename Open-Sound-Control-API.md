@@ -154,23 +154,38 @@ When the target is able to identify a source by its name, by its index, or as th
 
 ***
 
-# The `info` target
+# The `Session` target
 
-The target `info` can be useful to communicate with __vimix__.   
-Possible attributes are;
+The target `session` 
 
-#### `log` : Forward the message to __vimix__ log window
+#### `version` : 
 
-> Example; sending `/vimix/info/log/hello f 4` allows making sure __vimix__ receives messages from this sender: the vimix log should append the following line:
-
-    OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
+> Example; sending `/vimix/session/version f 4` 
 
 #### `sync` : Ask vimix to send synchronization information.
 
 > _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
-> Example; sending `/vimix/info/sync` will ask vimix to send back [all status information](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-synchronisation) to the sender.
 
-#### All other attribute are silently ignored
+
+***
+
+
+# The `info` target
+
+The target `info` can be useful to communicate with __vimix__. It also allows testing if __vimix__ receives messages from this sender.  
+Possible attributes are;
+
+#### `log` : Forward the message to __vimix__ log window
+
+> Example; after receiving `/vimix/info/log/hello f 4` __vimix__ should append the following line in the logs:
+
+    OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
+
+#### `notify` : Forward the message to __vimix__ notification bar and log window
+ 
+> Example; sending `/vimix/info/notify/connected` will pop-up the notification in __vimix__.
+
+#### All other attributes are silently ignored
 
 > Example; sending to `/vimix/info/ignore` can be useful to avoid __vimix__ from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
 
