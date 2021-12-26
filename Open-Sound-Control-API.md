@@ -51,6 +51,7 @@ The possible attributes are:
 > _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
 > Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
 
+#### `sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/_edit#status-bundle-of-output)
 
 ***
 
@@ -177,9 +178,25 @@ Possible attributes are;
 
 __vimix__ sends an OSC bundles of messages back to the sender upon specific events.
 
+## Status bundle of Session
+
+After receiving the message `/vimix/session/sync`, __vimix__ sends;
+* the [status of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-output)
+* the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)
+
+## Status bundle of Output
+
+After receiving the message `/vimix/output/sync` or a message to [fade-in or out](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/_edit#the-output-target), __vimix__ sends some information on the output back to the sender.   
+
+> The message bundle on the output status looks like:
+
+    /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
+    /vimix/output/fading f {fading value}
+
+
 ## Status bundle of all sources
 
-After receiving a message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/_edit#the-current-target), __vimix__ sends the status of all sources back to the sender.   
+After receiving `/vimix/current/sync` or any message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/_edit#the-current-target), __vimix__ sends the status of all sources back to the sender.   
 These messages can be used by the OSC client to update the information shown to its user.
 
 > Example; after receiving `/vimix/current/0`, `/vimix/current/next`, or `/vimix/current/previous`, vimix sends back:
@@ -207,13 +224,4 @@ These messages can be used by the OSC client to update the information shown to 
     /vimix/2/alpha f 0.0
 
 
-## Status bundle of synchronisation
-
-After receiving the message `/vimix/info/sync`, __vimix__ sends the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources) as well as some information on the output back to the sender.   
-
-> Example; the message bundle on the output status looks like:
-
-    /vimix/init/sync 
-    /vimix/output/enable f { 1.0 if enabled, 0.0 otherwise}
-    /vimix/output/fading f {fading value}
-
+## Status bundle of current source
