@@ -143,7 +143,7 @@ When the target is able to identify a source by its name, by its index, or as th
 
 #### `turn` : Change the angle of the source (Geometry view)
 
-> _Mandatory argument_ : one value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View    
+> _Mandatory argument_ : the value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View    
 > Example; send `/vimix/output/turn f 1.0` to turn the source in clockwise direction.   
 > `/vimix/output/turn f -0.2` to turn the source in counter-clockwise direction, slowly.
 
@@ -156,13 +156,14 @@ When the target is able to identify a source by its name, by its index, or as th
 
 # The `Session` target
 
-The target `session` 
+The target `session` allows accessing the current session in __vimix__. 
 
-#### `version` : 
+#### `version` : Trigger the restore of a version of the session.
 
-> Example; sending `/vimix/session/version f 4` 
+> _Mandatory argument_ : the value is used to indicate the index of the version to restore, sorted from the most recent (0) to the oldest.
+> Example; sending `/vimix/session/version f 0` will restore the last version 
 
-#### `sync` : Ask vimix to send synchronization information.
+#### `sync` : Request [status bundle of session](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-session).
 
 > _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
 
