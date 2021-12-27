@@ -22,17 +22,17 @@ If the address pattern cannot be treated successfully, a warning messaged appear
 The target `output` affects the global output window rendering.  
 The possible attributes are:
 
-#### `enable` : Enables the output window
+**`enable` : Enables the output window**
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to enable or disable the output.    
 > Example; send `/vimix/output/enable` to enable the output, `/vimix/output/enable f 0.0` to disable the output.
 
-#### `disable` : Disables the output window
+**`disable` : Disables the output window**
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
 > Example; send `/vimix/output/disable` to disable the output, `/vimix/output/disable f 0.0` to enable the output.
 
-#### `fading` : Apply a fading mask on the rendering output
+**`fading` : Apply a fading mask on the rendering output**
 
 > _Mandatory argument_ : the value is used to configure the fading mask on the rendering output.   
 > A fading of 0.0 does not affect the output, a fading of 1.0 entirely hides the output (black screen).    
@@ -41,20 +41,19 @@ The possible attributes are:
 > _Optional second argument_ : the value is used to animate the fading mask for the given duration (in milisecond).   
 > Example; send `/vimix/output/fading ff 0.0 500.0` to launch a smooth fade-out animation lasting 500 ms.
 
-#### `fade-out` : Increment fading
+**`fade-out` : Increment fading**
 
 > _Mandatory argument_ : the value indicates the percentage of __increase__ of fading applied to the rendering output.    
 > Example; send `/vimix/output/fade-out f 1.0` to increase fading by 1% (+0.01).
 
-#### `fade-in` : Decrement fading
+**`fade-in` : Decrement fading**
 
 > _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
 > Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
 
-#### `sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#status-bundle-of-output)
+**`sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#status-bundle-of-output)**
 
 ***
-
 
 # The `current` target
 
@@ -62,28 +61,26 @@ The target `current` sets which source is active or changes the attribute of the
 
 ## Attributes to change active source
 
-#### `next` : Set next source as current.   
+**`next` : Set next source as current.   **
 
 > Example; `/vimix/current/next` is equivalent to pressing [TAB] in __vimix__
 
-#### `previous` : Set previous source as current.   
+**`previous` : Set previous source as current.  ** 
 
 > Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in __vimix__
 
-#### A number N : Set source at index N as current.   
+**A number `N` : Set source at index N as current.   **
 
 > _Optional argument_ : if a value is passed, it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
 > Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
 
-#### `sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)
+**`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
 ## Change attributes of the active source
 
 The target `current` can also be used to identify the **source** to modify (see [next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#target-a-source-by-name-by-index-or-as-current)).
 
-
 ***
-
 
 # Target a source by name, by index, or as `current`
  
@@ -100,56 +97,57 @@ NB: If the name or the index are not valid, the call is ignored (an error messag
 
 When the target is able to identify a source by its name, by its index, or as the `current` active source, the following attributes are used to modify it.   
 
-#### `play` : Set source to Play
+**`play` : Set source to Play**
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to play or pause the source.   
 > Example; send `/vimix/current/play` to set the source to play, `/vimix/current/play f 0.0` set the source to pause.
 
-#### `pause` : Set source to Pause
+**`pause` : Set source to Pause**
 
 > _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
 > Example; send `/vimix/current/pause` to set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
 
-#### `replay` : Restart the source to its beginning
+**`replay` : Restart the source to its beginning**
+
 > Example; send `/vimix/current/replay` to ask the source to restart
 
-#### `alpha` : Set the opacity of the source (Mixing view)
+**`alpha` : Set the opacity of the source (Mixing view)**
 
 > _Mandatory argument_ : the value is used to set the source opacity between visible (1.0) and transparent (0.0).    
 > Example; send `/vimix/current/alpha f 0.3` to set source opacity to 30% (70% transparent).
 
-#### `tranparency` : Set the transparency of the source (Mixing view)
+**`tranparency` : Set the transparency of the source (Mixing view)**
 
 > _Mandatory argument_ : the value is used to set the source transparency between transparent (1.0) and visible (0.0).     
 > Example; send `/vimix/current/transparency f 0.3` to set source transparency to 30% (70% opacity).
 
-#### `loom` : Change the alpha of the source (Mixing view)
+**`loom` : Change the alpha of the source (Mixing view)**
 
 > _Mandatory argument_ : the value is used to indicate the speed (amplitude) of the change of alpha to apply.  
 > Example; send `/vimix/current/loom f 1.0` to increase the alpha by 1.0 per second (at 60Hz, that makes 1/60th of change per frame)
 
-#### `grab` : Change the position of the source (Geometry view)
+**`grab` : Change the position of the source (Geometry view)**
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
 > Example; send `/vimix/current/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).
 
-#### `resize` : Change the size of the source (Geometry view)
+**`resize` : Change the size of the source (Geometry view)**
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
 > Example; send `/vimix/current/resize ff 1.0 1.0` to enlarge the source width and height,   
 > `/vimix/current/resize ff -1.0 -1.0` to reduce the source width and height.
 
-#### `turn` : Change the angle of the source (Geometry view)
+**`turn` : Change the angle of the source (Geometry view)**
 
 > _Mandatory argument_ : the value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View    
 > Example; send `/vimix/current/turn f 1.0` to turn the source in clockwise direction.   
 > `/vimix/current/turn f -0.2` to turn the source in counter-clockwise direction, slowly.
 
-#### `reset` : Reset the position, scale and angle of the source (Geometry view)
+**`reset` : Reset the position, scale and angle of the source (Geometry view)**
 
 > Example; send `/vimix/current/reset` to restore source position to the center, scale to its original aspect ratio, and no rotation.
 
-#### `depth` : Set the depth of the source (Layer view)
+**`depth` : Set the depth of the source (Layer view)**
 
 > _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).    
 > Example; send `/vimix/current/depth f 6.0` to set source depth to 6.0 (middle of the workspace).
@@ -160,35 +158,33 @@ When the target is able to identify a source by its name, by its index, or as th
 
 The target `session` allows accessing the current session in __vimix__. 
 
-#### `version` : Trigger the restore of a version of the session.
+**`version` : Trigger the restore of a version of the session.**
 
 > _Mandatory argument_ : the value is used to indicate the index of the version to restore, sorted from the most recent (0) to the oldest.    
 > Example; sending `/vimix/session/version f 0` will restore the last version 
 
-#### `sync` : Request [status bundle of session](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-session).
+**`sync` : Request [status bundle of session](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-session).**
 
 > _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
 
-
 ***
-
 
 # The `info` target
 
 The target `info` can be useful to communicate with __vimix__. It also allows testing if __vimix__ receives messages from this sender.  
 Possible attributes are;
 
-#### `log` : Forward the message to __vimix__ log window
+**`log` : Forward the message to __vimix__ log window**
 
 > Example; after receiving `/vimix/info/log/hello f 4` __vimix__ should append the following line in the logs:
 
     OSC: received '/vimix/info/log/hello f 4.00' from 127.0.0.1
 
-#### `notify` : Forward the message to __vimix__ notification bar and log window
+**`notify` : Forward the message to __vimix__ notification bar and log window**
  
 > Example; sending `/vimix/info/notify/connected` will pop-up the notification in __vimix__.
 
-#### All other attributes are silently ignored
+**All other attributes are silently ignored**
 
 > Example; sending to `/vimix/info/ignore` can be useful to avoid __vimix__ from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
 
