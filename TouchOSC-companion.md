@@ -40,7 +40,7 @@ Choose vimix.mk1.touchosc and validate in the list of layouts.
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%204.png" width="300">
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%205.png" width="300">
 
-Now configure the `OSC` protocol: enter the IP of the Host machine (computer running __vimix__) and set the Ports.
+Now configure the `OSC` protocol: enter the IP of the Host machine (computer running __vimix__) and set the Ports. Defaults ports are 7000 (for sending to vimix) and 7001 (for receiving from vimix). You can change them in the Settings panel of __vimix__.
 
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%206.png" width="300">
 <img src="https://github.com/brunoherbelin/vimix/blob/c103b7d88392264c85f9ffe3ecf30fe15d3d435f/docs/images/TouchOSC%20Mk1%20vimix%20tuto%207.png" width="300">
