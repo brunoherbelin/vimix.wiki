@@ -239,64 +239,25 @@ To add a translation, you should enter an `<osc>` XML node containing 2 nodes: `
 	</osc>
 
 > Example 2: Download and install [MIEM Play](https://miem.laras.be/controller/) ([Android](https://play.google.com/store/apps/details?id=com.gwendallv.miemcontroller), [iOS](https://apps.apple.com/fr/app/miem-play/id1451086567)). Run it and set the IP Address and Port to target __vimix__ host.   
-> Using the default session configuration of the app, the following translations will allow controlling source 0 to 5 in __vimix__.   
-> NB: the /vimix/info/ignore is handy to avoid logging other messages as error.
+> Using the default session configuration of the app, the following translations will allow controlling source 0 to 5 in __vimix__.  
 
 	<?xml version="1.0" encoding="UTF-8"?>
-	<!--MIEM translations-->
-	<osc>
-	    <from>/miem/1</from>
-	    <to>/vimix/0/alpha</to>
-	</osc>
-	<osc>
-	    <from>/miem/2</from>
-	    <to>/vimix/1/alpha</to>
-	</osc>
-	<osc>
-	    <from>/miem/3</from>
-	    <to>/vimix/2/alpha</to>
-	</osc>
-	<osc>
-	    <from>/miem/4</from>
-	    <to>/vimix/3/alpha</to>
-	</osc>
-	<osc>
-	    <from>/miem/5</from>
-	    <to>/vimix/4/alpha</to>
-	</osc>
-	<osc>
-	    <from>/miem/6</from>
-	    <to>/vimix/5/alpha</to>
-	</osc>
-	<osc>
-	    <from>/voice</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/voice</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/drums</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/lights</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/reverb</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/synth1</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
-	<osc>
-	    <from>/synth2</from>
-	    <to>/vimix/info/ignore</to>
-	</osc>
+	<osc> <from>/miem/1</from> <to>/vimix/0/alpha</to> </osc>
+	<osc> <from>/miem/2</from> <to>/vimix/1/alpha</to> </osc>
+	<osc> <from>/miem/3</from> <to>/vimix/2/alpha</to> </osc>
+	<osc> <from>/miem/4</from> <to>/vimix/3/alpha</to> </osc>
+	<osc> <from>/miem/5</from> <to>/vimix/4/alpha</to> </osc>
+	<osc> <from>/miem/6</from> <to>/vimix/5/alpha</to> </osc>
+	<osc> <from>/voice</from> <to>/vimix/info/ignore</to> </osc>
+	<osc> <from>/drums</from> <to>/vimix/info/ignore</to> </osc>
+	<osc> <from>/lights</from> <to>/vimix/info/ignore</to> </osc>
+	<osc> <from>/reverb</from> <to>/vimix/info/ignore</to> </osc>
+	<osc> <from>/synth1</from> <to>/vimix/info/ignore</to> </osc>
+	<osc> <from>/synth2</from> <to>/vimix/info/ignore</to> </osc>
 
+Please note:
+* the `/vimix/info/ignore` message is useful here to avoid logging errors for unsupported messages.
+* the layout can be compact as far as the xml syntax is valid
 
 ***
 
