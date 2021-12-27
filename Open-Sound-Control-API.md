@@ -154,7 +154,7 @@ When the target is able to identify a source by its name, by its index, or as th
 
 ***
 
-# The `Session` target
+# The `session` target
 
 The target `session` allows accessing the current session in __vimix__. 
 
@@ -187,6 +187,60 @@ Possible attributes are;
 **All other attributes are silently ignored**
 
 > Example; sending to `/vimix/info/ignore` can be useful to avoid __vimix__ from generating warning messages in case you cannot avoid that your OSC sender sends a message (e.g. some events you want to ignore).
+
+***
+
+# Automatic translation
+
+Because many applications sending OSC have fixed message patterns, it can be useful to convert a messaged received by __vimix__ into a well-formed message that can be used. __vimix__ will thus pre-process all incoming OSC messages using a translation table. The arguments are passed without change.
+
+Users are responsible for entering the translations in the osc.xml configuration file (located in the settings directory; you can access it from the settings panel). 
+
+The default osc.xml dictionary is as follows:
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<!--The OSC translator converts OSC address patterns into other ones.
+	Complete the dictionnary by adding as many <osc> translations as you want.
+	Each <osc> should contain a <from> pattern to translate into a <to> pattern.
+	More at https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API.-->
+	<osc>
+	    <from>/example/osc/message</from>
+	    <to>/vimix/info/log</to>
+	</osc>
+
+To add a translation, you should enter an `<osc>` XML node containing 2 nodes: `<from>` and `<to>`. The OSC address pattern in `<from>` will be translated into the address pattern in `<to>`. 
+
+	<osc>
+	    <from> [ pattern received ] </from>
+	    <to>   [ translation ] </to>
+	</osc>
+
+> Example: Download and install LittleOSC ([Android](https://play.google.com/store/apps/details?id=net.aikelab.littleosc), [iOS](https://apps.apple.com/be/app/littleosc/id1073616352) ). Run it and set the IP Address and Port to target vimix host.   
+> LittleOSC can only send the pre-defined OSC messages `/1/push1`, `/1/push2`, `/1/push3`, and `/1/push4` when one of its button is pressed.   
+> With the translation below, vimix will show/hide the sources 0 to 3 when pressing a button on LittleOSC.
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<!--The OSC translator converts OSC address patterns into other ones.
+	Complete the dictionnary by adding as many <osc> translations as you want.
+	Each <osc> should contain a <from> pattern to translate into a <to> pattern.
+	More at https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API.-->
+	<osc>
+	    <from>/1/push1</from>
+	    <to>/vimix/0/alpha</to>
+	</osc>
+	<osc>
+	    <from>/1/push2</from>
+	    <to>/vimix/1/alpha</to>
+	</osc>
+	<osc>
+	    <from>/1/push3</from>
+	    <to>/vimix/2/alpha</to>
+	</osc>
+	<osc>
+	    <from>/1/push4</from>
+	    <to>/vimix/3/alpha</to>
+	</osc>
+
 
 ***
 
