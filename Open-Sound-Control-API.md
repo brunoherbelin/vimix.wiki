@@ -19,7 +19,7 @@ If the address pattern cannot be treated successfully, a warning messaged appear
 
 # Target a source
  
-To target the source currently active, use the target `current` ([see next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/the-current-target)).   
+To target the source currently active, use the target `current` ([see next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target)).   
 To target a source by name, use the exact string of characters (case sensitive).    
 To target a source by index, use its position (index) in the left source panel (starting at 0).   
 NB: If the name or the index are not valid, the call is ignored (an error message is logged).
@@ -97,20 +97,21 @@ The target `current` sets which source is active or changes the attribute of the
 
 ## Attributes to change active source
 
-**`next` : Set next source as current.   **
+**`next` : Set next source as current.**
 
 > Example; `/vimix/current/next` is equivalent to pressing [TAB] in __vimix__
 
-**`previous` : Set previous source as current.  ** 
+**`previous` : Set previous source as current.** 
 
 > Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in __vimix__
 
-**A number `N` : Set source at index N as current.   **
+**A number `N` : Set source at index N as current.**
 
-> _Optional argument_ : if a value is passed, it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
-> Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
+> Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of __vimix__.
 
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
+
+> _Optional argument_ : if a value is passed (to `sync` or other `current` targets above), it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
 
 ## Change attributes of the active source
 
