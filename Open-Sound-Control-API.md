@@ -90,7 +90,7 @@ When the target is able to identify a source by its name, by its index, or as th
 
 **`lock` : Lock/unlock the source**
 
-> _Mandatory argument_ : the value is used to decide to lock ( > 0.5) or unlock (<0.5) the source.
+> _Mandatory argument_ : the value is used to decide to lock ( > 0.5) or unlock (<0.5) the source.   
 > Example; send `/vimix/current/lock f 0.0` to unlock the current source.
 
 
@@ -333,4 +333,42 @@ A second bundle is sent with several attributes giving the status of the source 
     /vimix/current/play  f { 1.0 if playing, 0.0 otherwise }
     /vimix/current/depth f { depth value }
     /vimix/current/alpha f { alpha value }
+
+
+***
+
+# Testing OSC 
+
+Install package liblo-tools from the [Lightweight OSC library](https://liblo.sourceforge.io/) to obtain the `oscsend` and `oscdump` commands (e.g. run `sudo apt install liblo-tools` under Ubuntu, install from [Homebrew](https://formulae.brew.sh/formula/liblo#default) on OSC).
+
+> Example: sending osc message to vimix on the same machine to change alpha of first source
+
+    oscsend localhost 7000 /vimix/0/alpha f 0
+
+> Example: request sync of sources and read data sent by vimix
+>    
+> 0. Launch __vimix__
+> 1. In one terminal, run `oscdump 7001`   
+> 2. In another terminal, run `oscsend localhost 7000 /vimix/current/sync f 3`
+>     
+> The `oscdump` should print out the following:
+
+    ~$ oscdump 7001
+    e575a8c5.ea38971f /vimix/current/0 f 0.000000
+    e575a8c5.ea38971f /vimix/0/alpha f 0.000000
+    e575a8c5.ea38971f /vimix/current/1 f 0.000000
+    e575a8c5.ea38971f /vimix/1/alpha f 0.000000
+    e575a8c5.ea38971f /vimix/current/2 f 0.000000
+    e575a8c5.ea38971f /vimix/2/alpha f 0.000000
+    e575a8c5.ea3cd9a4 /vimix/current/name s ""
+    e575a8c5.ea3cd9a4 /vimix/current/lock f 0.000000
+    e575a8c5.ea3cd9a4 /vimix/current/play f 0.000000
+    e575a8c5.ea3cd9a4 /vimix/current/depth f 0.000000
+    e575a8c5.ea3cd9a4 /vimix/current/alpha f 0.000000
+
+
+
+
+
+
 
