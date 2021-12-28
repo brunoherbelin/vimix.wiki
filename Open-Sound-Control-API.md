@@ -1,4 +1,4 @@
-# Overview of vimix OSC messages format
+# Overview
 
 The [OSC](https://en.wikipedia.org/wiki/Open_Sound_Control) messages that __vimix__ accepts (and sends) are in the form:
 
@@ -17,73 +17,9 @@ If the address pattern cannot be treated successfully, a warning messaged appear
 
 ***
 
-# The `output` target
-
-The target `output` affects the global output window rendering.  
-The possible attributes are:
-
-**`enable` : Enables the output window**
-
-> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to enable or disable the output.    
-> Example; send `/vimix/output/enable` to enable the output, `/vimix/output/enable f 0.0` to disable the output.
-
-**`disable` : Disables the output window**
-
-> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
-> Example; send `/vimix/output/disable` to disable the output, `/vimix/output/disable f 0.0` to enable the output.
-
-**`fading` : Apply a fading mask on the rendering output**
-
-> _Mandatory argument_ : the value is used to configure the fading mask on the rendering output.   
-> A fading of 0.0 does not affect the output, a fading of 1.0 entirely hides the output (black screen).    
-> Example; send `/vimix/output/fading f 0.5` to set fading to 50%.
-
-> _Optional second argument_ : the value is used to animate the fading mask for the given duration (in milisecond).   
-> Example; send `/vimix/output/fading ff 0.0 500.0` to launch a smooth fade-out animation lasting 500 ms.
-
-**`fade-out` : Increment fading**
-
-> _Mandatory argument_ : the value indicates the percentage of __increase__ of fading applied to the rendering output.    
-> Example; send `/vimix/output/fade-out f 1.0` to increase fading by 1% (+0.01).
-
-**`fade-in` : Decrement fading**
-
-> _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
-> Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
-
-**`sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#status-bundle-of-output)**
-
-***
-
-# The `current` target
-
-The target `current` sets which source is active or changes the attribute of the currently active source.   
-
-## Attributes to change active source
-
-**`next` : Set next source as current.   **
-
-> Example; `/vimix/current/next` is equivalent to pressing [TAB] in __vimix__
-
-**`previous` : Set previous source as current.  ** 
-
-> Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in __vimix__
-
-**A number `N` : Set source at index N as current.   **
-
-> _Optional argument_ : if a value is passed, it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
-> Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
-
-**`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
-
-## Change attributes of the active source
-
-The target `current` can also be used to identify the **source** to modify (see [next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#target-a-source-by-name-by-index-or-as-current)).
-
-***
-
-# Target a source by name, by index, or as `current`
+# Target a source
  
+To target the source currently active, use the target `current` ([see next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/the-current-target)).   
 To target a source by name, use the exact string of characters (case sensitive).    
 To target a source by index, use its position (index) in the left source panel (starting at 0).   
 NB: If the name or the index are not valid, the call is ignored (an error message is logged).
@@ -151,6 +87,72 @@ When the target is able to identify a source by its name, by its index, or as th
 
 > _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).    
 > Example; send `/vimix/current/depth f 6.0` to set source depth to 6.0 (middle of the workspace).
+
+
+***
+
+# The `current` target
+
+The target `current` sets which source is active or changes the attribute of the currently active source.   
+
+## Attributes to change active source
+
+**`next` : Set next source as current.   **
+
+> Example; `/vimix/current/next` is equivalent to pressing [TAB] in __vimix__
+
+**`previous` : Set previous source as current.  ** 
+
+> Example; `/vimix/current/previous` is equivalent to pressing [SHIFT]+[TAB] in __vimix__
+
+**A number `N` : Set source at index N as current.   **
+
+> _Optional argument_ : if a value is passed, it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
+> Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of vimix.
+
+**`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
+
+## Change attributes of the active source
+
+The target `current` can also be used to identify the **source** to modify (see [previous section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#target-a-source)).
+
+***
+
+# The `output` target
+
+The target `output` affects the global output window rendering.  
+The possible attributes are:
+
+**`enable` : Enables the output window**
+
+> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to enable or disable the output.    
+> Example; send `/vimix/output/enable` to enable the output, `/vimix/output/enable f 0.0` to disable the output.
+
+**`disable` : Disables the output window**
+
+> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to disable or enable the output.    
+> Example; send `/vimix/output/disable` to disable the output, `/vimix/output/disable f 0.0` to enable the output.
+
+**`fading` : Apply a fading mask on the rendering output**
+
+> _Mandatory argument_ : the value is used to configure the fading mask on the rendering output.   
+> A fading of 0.0 does not affect the output, a fading of 1.0 entirely hides the output (black screen).    
+> Example; send `/vimix/output/fading f 0.5` to set fading to 50%.
+
+> _Optional second argument_ : the value is used to animate the fading mask for the given duration (in milisecond).   
+> Example; send `/vimix/output/fading ff 0.0 500.0` to launch a smooth fade-out animation lasting 500 ms.
+
+**`fade-out` : Increment fading**
+
+> _Mandatory argument_ : the value indicates the percentage of __increase__ of fading applied to the rendering output.    
+> Example; send `/vimix/output/fade-out f 1.0` to increase fading by 1% (+0.01).
+
+**`fade-in` : Decrement fading**
+
+> _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
+> Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
+
+**`sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#status-bundle-of-output)**
 
 ***
 
@@ -286,9 +288,9 @@ After receiving the message `/vimix/output/sync` or a message to [fade-in or out
 
 After receiving `/vimix/current/sync` or any message that [changes the current source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target), __vimix__ sends the status of its sources back to the sender.  
 
-### Status of the list of sources
+### Bundle list of sources
 
-A first bundle is send containing the list of sources and their basic status (current yes/no, alpha)
+A first bundle is send containing the list of sources and their basic status (`current`, `alpha`)
 
 > Example; after receiving `/vimix/current/next`, __vimix__ sends back:
 
@@ -314,9 +316,9 @@ A first bundle is send containing the list of sources and their basic status (cu
     /vimix/current/2 f 0.0
     /vimix/2/alpha f 0.0
 
-### Status details of the current source
+### Bundle current source
 
-A second bundle is sent with all attributes of the source currently active
+A second bundle is sent with several attributes giving the status of the source currently active.
 
 > The bundle of message looks like this:
 
