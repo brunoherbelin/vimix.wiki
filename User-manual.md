@@ -111,10 +111,3 @@ Add alpha mask to the texture; standard shapes or hand drawn
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
 
-# Snapshots: session within a session
-
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_transition_4.png)
-
-# Stream share : emulate webcam under linux (v4l2loopback)
-
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_v4l2.png)
