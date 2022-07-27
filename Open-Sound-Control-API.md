@@ -108,6 +108,11 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory argument_ : the value is used to decide to lock ( > 0.5) or unlock (<0.5) the source.   
 > Example; send `/vimix/current/lock f 0.0` to unlock the current source.
 
+**`seek` : Set target time of a video (Media source only)**
+
+> _Mandatory argument_ : the value sets the target time to seek to in a video. If the source cannot seek, nothing happens. 
+> Example; send `/vimix/current/seek f 2.0` to seek to frame at t=2.0s in the video.
+
 
 ***
 
