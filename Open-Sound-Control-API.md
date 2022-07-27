@@ -62,16 +62,31 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory argument_ : the value is used to indicate the speed (amplitude) of the change of alpha to apply.  
 > Example; send `/vimix/current/loom f 1.0` to increase the alpha by 1.0 per second (at 60Hz, that makes 1/60th of change per frame)
 
+**`position` : Set the position of the source (Geometry view)**
+
+> _Mandatory arguments_ : two floats are used to indicate the target position to place the source in the Geometry View    
+> Example; send `/vimix/current/position ff 1.0 1.0` to put the source at the upper right corner (+1 in x and +1 in y).
+
 **`grab` : Change the position of the source (Geometry view)**
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
 > Example; send `/vimix/current/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).
+
+**`size` : Set the size of the source (Geometry view)**
+
+> _Mandatory arguments_ : two floats are used to indicate the size of the source in the Geometry View    
+> Example; send `/vimix/current/size ff 1.0 1.0` to set the source width and height to a square
 
 **`resize` : Change the size of the source (Geometry view)**
 
 > _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
 > Example; send `/vimix/current/resize ff 1.0 1.0` to enlarge the source width and height,   
 > `/vimix/current/resize ff -1.0 -1.0` to reduce the source width and height.
+
+**`angle` : Set the angle of the source (Geometry view)**
+
+> _Mandatory argument_ : the value is used to indicate the angle of rotation to apply on the source in the Geometry View    
+> Example; send `/vimix/current/angle f 3.1416` to set the source orientation to 360 degrees (PI).   
 
 **`turn` : Change the angle of the source (Geometry view)**
 
