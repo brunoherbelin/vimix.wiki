@@ -48,9 +48,21 @@ Fast non-configurable bilinear blur
 
 # Custom filter with ShaderToy coding
 
+Select 'Custom shader' in the Clone panel, and Open the editor:
 ![manual_shadertoy_0](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_0.png)
+
+Enter your code and clic 'Build' to recompile the shader:
 ![manual_shadertoy_1](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_1.png)
+
+*Example to create a source with code generating graphics:*
+1. Create a source with appropriate resolution and clone it;
 ![manual_shadertoy_2](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_2.png)
+
+2. Open the Shader code editor
 ![manual_shadertoy_3](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_3.png)
-![manual_shadertoy_4](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_4.png)
+
+3. Go to [ShaderToy website](https://www.shadertoy.com/), select a page and copy the code:
 ![manual_shadertoy_5](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_5.png)
+
+4. Back in the shader editor of vimix, paste the code and hit 'Build' :
+![manual_shadertoy_4](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_4.png)
