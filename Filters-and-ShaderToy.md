@@ -15,8 +15,9 @@ Delay can be up to 2 seconds.
 
 ## Resample
 
-Change the resolution of the input (original source) to a larger or smaller output (rendering of clone)
+Change the resolution of the input (original source) to a larger or smaller output (rendering of clone).
 
+Example of quarter-resolution resampling (divide resolution by four):
 ![manual_filter_downsample](https://brunoherbelin.github.io/vimix/images/manual_filter_downsample.png)
 
 ## Blur
@@ -46,7 +47,7 @@ Fast non-configurable bilinear blur
 ![manual_filter_chain_4](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_4.png)
 ![manual_filter_chain_5](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_5.png)
 
-# Custom filter with ShaderToy coding
+# Custom filter with [ShaderToy](https://www.shadertoy.com/) coding
 
 Select 'Custom shader' in the Clone panel, and Open the editor:
 ![manual_shadertoy_0](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_0.png)
@@ -54,15 +55,37 @@ Select 'Custom shader' in the Clone panel, and Open the editor:
 Enter your code and clic 'Build' to recompile the shader:
 ![manual_shadertoy_1](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_1.png)
 
-*Example to create a source with code generating graphics:*
+**ShaderToy compatibility**
+
+Only single-pass ShaderToy effects are supported (i.e., only one tab in ShaderToy).
+
+The following shader inputs are compatible with vimix:
+
+    vec3      iResolution;           // viewport resolution (in pixels)
+    float     iTime;                 // shader playback time (in seconds)
+    float     iTimeDelta;            // render time (in seconds)
+    int       iFrame;                // shader playback frame
+    vec3      iChannelResolution[2]; // input channels resolution (in pixels)
+    sampler2D iChannel0;             // input channel 0 (texture).
+    sampler2D iChannel1;             // input channel 1 (texture).
+    vec4      iDate;                 // (year, month, day, time in seconds)
+    vec4      iMouse;                // simulate mouse input with sliders
+
+
+**Example to create a source with code generating graphics:**
+
+
 1. Create a source with appropriate resolution and clone it;
 ![manual_shadertoy_2](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_2.png)
 
 2. Open the Shader code editor
 ![manual_shadertoy_3](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_3.png)
 
-3. Go to [ShaderToy website](https://www.shadertoy.com/), select a page and copy the code:
+3. Go to [a ShaderToy filter page](https://www.shadertoy.com/view/fdGBz3) and copy the code:
 ![manual_shadertoy_5](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_5.png)
 
 4. Back in the shader editor of vimix, paste the code and hit 'Build' :
 ![manual_shadertoy_4](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_4.png)
+
+
+
