@@ -100,6 +100,7 @@ Add alpha mask to the texture; standard shapes or hand drawn
 
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_filters_0.png)
 ![screenshot](https://brunoherbelin.github.io/vimix/images/manual_filters_1.png)
+![screenshot](https://brunoherbelin.github.io/vimix/images/manual_filters_2.png)
 
 # Media player : control playback of media
 
