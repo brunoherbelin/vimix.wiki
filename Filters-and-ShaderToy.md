@@ -154,8 +154,9 @@ Example of quarter-resolution resampling:
 ![manual_filter_edge_freichen](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_freichen.png)
 
 **`Threshold` [Scharr filter](https://en.wikipedia.org/wiki/Sobel_operator#Alternative_operators) on a pre-smoothed image (two-pass)**
-![manual_filter_edge_thresholding](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_thresholding.png)
 > Threshold: Affects the level of edge detection for producing black vs. white pixels.
+
+![manual_filter_edge_thresholding](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_thresholding.png)
 
 **`Contour` Subtract the luminance of the blurred image to the sharpened image (two-pass)**
 > Amount: controls the radius of blurring (max 10% of image height).
@@ -164,13 +165,25 @@ Example of quarter-resolution resampling:
 
 ## Alpha
 
-Chromakey
+**`Chromakey` Make pixels transparent based on their color [Hue](https://en.wikipedia.org/wiki/Hue) (also called [green screen](https://en.wikipedia.org/wiki/Chroma_key)) **
+> Threshold: level of discrimination between the pixel color and the key color.
+>
+> Tolerance: how much to attenuate the key color (e.g., make borders less green)
+>
+> Color: RGB of the color to consider transparent (e.g., green)
+
 ![manual_filter_alpha_chromakey](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_chromakey.png)
 
-Lumakey
+**`Lumakey` Make pixels transparent based on their color [Luma](https://en.wikipedia.org/wiki/Luma_(video))**
+> Threshold: level of discrimination between the pixel and black.
+>
+> Tolerance: how much to attenuate black background
+
 ![manual_filter_alpha_lumakey](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_lumakey.png)
 
-Fill transparency
+**`Fill transparency` Make transparent pixels opaque**
+> Color: RGB of to blend using alpha (transparency) of the pixel (i.e., replace transparent by an opaque color background).
+
 ![manual_filter_alpha_fill](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_fill.png)
 
 # Custom filter with [ShaderToy](https://www.shadertoy.com/) coding
