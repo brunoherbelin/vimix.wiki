@@ -6,10 +6,21 @@
 
 # Available filters
 
+All filters are performed in real-time on GPU at every frame (e.g., at 60 FPS).
+
+Depending on your hardware (graphics card in your computer), performance can be highly impacted by filtering (cause low FPS). 
+
+The main factors impacting performance are:
+* resolution of the image (high resolution images are slow to process)
+* two-pass filters are slower than single-pass filters
+* larger values of parameters (e.g., radius, iterations, etc.) means higher GPU usage
+
 ## Delay
 
 Add a delay between time of input (original source) and output (rendering of clone). 
-Delay can be up to 2 seconds.
+> Delay: can be up to 2 seconds (120 frames).
+>
+> /!\ Hardware limitation of delay can be caused by limited RAM available in your graphics card: vimix will report a warning and limit the delay if the GPU does not have enough RAM to buffer the images.
 
 ![manual_filter_delay](https://brunoherbelin.github.io/vimix/images/manual_filter_delay.png)
 
@@ -17,7 +28,13 @@ Delay can be up to 2 seconds.
 
 Change the resolution of the input (original source) to a larger or smaller output (rendering of clone).
 
-Example of quarter-resolution resampling (divide resolution by four):
+**`Double resolution` Extend resolution and apply pixel interpolation with [Catmull-rom](https://www.decarpentier.nl/2d-catmull-rom-in-4-samples) technique (single-pass)**
+
+**`Half resolution` Reduce resolution and apply optimized lowpass 2X downsampling filter (single-pass)**
+
+**`Quarter resolution` Iterate Half resolution on the half resolution (two-pass)**
+
+Example of quarter-resolution resampling:
 ![manual_filter_downsample](https://brunoherbelin.github.io/vimix/images/manual_filter_downsample.png)
 
 ## Blur
