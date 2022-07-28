@@ -143,16 +143,23 @@ Example of quarter-resolution resampling:
 
 ## Edge
 
-Sobel
+**`Sobel` Convolution filter with [Sobel](https://en.wikipedia.org/wiki/Sobel_operator) operator (single-pass, 2 masks)**
+> Factor: Affects the luminance / contrast of the effect.
+
 ![manual_filter_edge_sobel](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_sobel.png)
 
-Freichen
+**`Freichen` Convolution filter with [Frei-Chen](https://www.rastergrid.com/blog/2011/01/frei-chen-edge-detector/) operator (single-pass, 9 masks)**
+> Factor: Affects the luminance / contrast of the effect.
+
 ![manual_filter_edge_freichen](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_freichen.png)
 
-Threshold
+**`Threshold` [Scharr filter](https://en.wikipedia.org/wiki/Sobel_operator#Alternative_operators) on a pre-smoothed image (two-pass)**
 ![manual_filter_edge_thresholding](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_thresholding.png)
+> Threshold: Affects the level of edge detection for producing black vs. white pixels.
 
-Contour
+**`Contour` Subtract the luminance of the blurred image to the sharpened image (two-pass)**
+> Amount: controls the radius of blurring (max 10% of image height).
+
 ![manual_filter_edge_contour](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_contour.png)
 
 ## Alpha
