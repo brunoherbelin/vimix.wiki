@@ -37,6 +37,76 @@ Scattered blur with morphological operator 'closing'
 Fast non-configurable bilinear blur
 ![manual_filter_blur_fast](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_fast.png)
 
+## Sharpen
+
+Unsharp mask
+![manual_filter_sharpen_unsharpmask](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_unsharpmask.png)
+
+Convolution
+![manual_filter_sharpen_convolution](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_convolution.png)
+
+Edge
+![manual_filter_sharpen_edge](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_edge.png)
+
+Black hat
+![manual_filter_sharpen_blackhat](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_blackhat.png)
+
+White hat
+![manual_filter_sharpen_whitehat](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_whitehat.png)
+
+## Smooth and noise
+
+Bilateral
+![manual_filter_smooth_bilateral](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_bilateral.png)
+
+Kuwahara
+![manual_filter_smooth_kuwahara](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_kuwahara.png)
+
+Opening
+![manual_filter_smooth_opening](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_opening.png)
+
+Closing
+![manual_filter_smooth_closing](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_closing.png)
+
+Erosion
+![manual_filter_smooth_erosion](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_erosion.png)
+
+Dilation
+![manual_filter_smooth_dilation](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_dilation.png)
+
+Remove noise
+![manual_filter_smooth_removenoise](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_removenoise.png)
+
+Add noise
+![manual_filter_smooth_add_noise](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_add_noise.png)
+
+Add grain
+![manual_filter_smooth_add_grain](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_add_grain.png)
+
+## Edge
+
+Sobel
+![manual_filter_edge_sobel](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_sobel.png)
+
+Freichen
+![manual_filter_edge_freichen](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_freichen.png)
+
+Threshold
+![manual_filter_edge_thresholding](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_thresholding.png)
+
+Contour
+![manual_filter_edge_contour](https://brunoherbelin.github.io/vimix/images/manual_filter_edge_contour.png)
+
+## Alpha
+
+Chromakey
+![manual_filter_alpha_chromakey](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_chromakey.png)
+
+Lumakey
+![manual_filter_alpha_lumakey](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_lumakey.png)
+
+Fill transparency
+![manual_filter_alpha_fill](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_fill.png)
 
 # Chain multiple filters
 
