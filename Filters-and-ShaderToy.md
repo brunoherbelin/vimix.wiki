@@ -22,26 +22,30 @@ Example of quarter-resolution resampling (divide resolution by four):
 
 ## Blur
 
-**`Gaussian`**
-> Configurable [Gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur) 
+**`Gaussian` Two-pass [Gaussian](https://en.wikipedia.org/wiki/Gaussian_blur) filter **
+> Radius: change the size of the Gaussian kernel (1.0 means 100% of image height)
+> /!\ Large radius highly impact GPU usage
 
 ![manual_filter_blur_gaussian](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_gaussian.png)
 
-**`Scattered`**  
+**`Scattered` Single-pass hashed blur (random dispatch of pixels inside an area)**  
+> Radius: change the size of the hashing area (1.0 means 100% of image height)
+>
+> Iterations: from 0.0 (1 iteration) to 1.0 (30 iterations) for extra shuffling of scattered pixels
+
 ![manual_filter_blur_scattered](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_scattered.png)
 
-**`Opening`** 
-> Scattered blur with morphological operator 'opening'
+**`Opening` Scattered blur with morphological operator [Opening](https://en.wikipedia.org/wiki/Opening_(morphology))** 
+> Radius: change the size of the circular structuring element (1.0 means 100% of image height)
 
 ![manual_filter_blur_opening](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_opening.png)
 
-**`Closing`**
-> Scattered blur with morphological operator 'closing'
+**`Closing` Scattered blur with morphological operator [Closing](https://en.wikipedia.org/wiki/Closing_(morphology))**
+> Radius: change the size of the circular structuring element (1.0 means 100% of image height)
 
 ![manual_filter_blur_closing](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_closing.png)
 
-**`Fast`** 
-> Optimized 5 x 5 non-configurable Gaussian blur
+**`Fast` Speed-optimized 5 x 5 non-configurable Gaussian blur**
 
 ![manual_filter_blur_fast](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_fast.png)
 
