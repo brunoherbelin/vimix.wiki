@@ -96,31 +96,49 @@ Example of quarter-resolution resampling:
 
 ## Smooth and noise
 
-Bilateral
+**`Bilateral` Convolution filter [7x7] kernel with bilinear smoothing (single-pass)**
+> Factor: percent of intensity of effect (1.0 is 100%)
+
 ![manual_filter_smooth_bilateral](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_bilateral.png)
 
-Kuwahara
+**`Kuwahara` Apply [Kuwahara filter](https://en.wikipedia.org/wiki/Kuwahara_filter) to apply smoothing while preserving edge**
+> Radius: size of the kuwahara kernel (1.0 for 10 pixels radius); produces a 'paint' effect with large radius.
+
 ![manual_filter_smooth_kuwahara](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_kuwahara.png)
 
-Opening
+**`Opening`  Performs a morphological [opening](https://en.wikipedia.org/wiki/Opening_(morphology)) (two-pass)**
+> Radius: size of the circular structuring element (1.0 for 10 pixels diameter)
+
 ![manual_filter_smooth_opening](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_opening.png)
 
-Closing
+**`Closing` Performs a morphological [closing](https://en.wikipedia.org/wiki/Opening_(morphology)) (two-pass)**
+> Radius: size of the circular structuring element (1.0 for 10 pixels diameter)
+
 ![manual_filter_smooth_closing](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_closing.png)
 
-Erosion
+**`Erosion` Performs a morphological [erosion](https://en.wikipedia.org/wiki/Erosion_(morphology)) (single-pass)**
+> Radius: size of the circular structuring element (1.0 for 10 pixels diameter)
+
 ![manual_filter_smooth_erosion](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_erosion.png)
 
-Dilation
+**`Dilation` Performs a morphological [dilation](https://en.wikipedia.org/wiki/Dilation_(morphology)) (single-pass)**
+> Radius: size of the circular structuring element (1.0 for 10 pixels diameter)
+
 ![manual_filter_smooth_dilation](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_dilation.png)
 
-Remove noise
+**`Remove noise` Use a specific [smart denoising](https://github.com/BrutPitt/glslSmartDeNoise/) technique**
+> Threshold: affects the amount of denoising.
+
 ![manual_filter_smooth_removenoise](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_removenoise.png)
 
-Add noise
+**`Add noise`  Blends a dynamic pixel noise based on luminance (single-pass)**
+> Amount: affects the amount of noise to add
+
 ![manual_filter_smooth_add_noise](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_add_noise.png)
 
-Add grain
+**`Add grain` Blends a dynamic 'film grain' like color noise (single-pass)**
+> Amount: affects the amount of grain to add
+
 ![manual_filter_smooth_add_grain](https://brunoherbelin.github.io/vimix/images/manual_filter_smooth_add_grain.png)
 
 ## Edge
