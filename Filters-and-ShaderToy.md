@@ -165,7 +165,7 @@ Example of quarter-resolution resampling:
 
 ## Alpha
 
-**`Chromakey` Make pixels transparent based on their color [Hue](https://en.wikipedia.org/wiki/Hue) (also called [green screen](https://en.wikipedia.org/wiki/Chroma_key)) **
+**`Chromakey` Make pixels transparent based on their color [Hue](https://en.wikipedia.org/wiki/Hue) (also called [green screen](https://en.wikipedia.org/wiki/Chroma_key))**
 > Threshold: level of discrimination between the pixel color and the key color.
 >
 > Tolerance: how much to attenuate the key color (e.g., make borders less green)
