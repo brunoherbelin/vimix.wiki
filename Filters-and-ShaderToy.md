@@ -108,15 +108,6 @@ Lumakey
 Fill transparency
 ![manual_filter_alpha_fill](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_fill.png)
 
-# Chain multiple filters
-
-![manual_filter_chain_0](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_0.png)
-![manual_filter_chain_1](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_1.png)
-![manual_filter_chain_2](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_2.png)
-![manual_filter_chain_3](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_3.png)
-![manual_filter_chain_4](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_4.png)
-![manual_filter_chain_5](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_5.png)
-
 # Custom filter with [ShaderToy](https://www.shadertoy.com/) coding
 
 Select 'Custom shader' in the Clone panel, and Open the editor:
@@ -158,4 +149,15 @@ The following shader inputs are compatible with vimix:
 ![manual_shadertoy_4](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_4.png)
 
 
+# Chain multiple filters
+
+Cloning a clone source allows applying a second level of filter on top of the first filtered clone. 
+No limitation in the number of clones or the combination of filters.
+
+![manual_filter_chain_0](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_0.png)
+![manual_filter_chain_1](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_1.png)
+![manual_filter_chain_2](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_2.png)
+![manual_filter_chain_3](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_3.png)
+![manual_filter_chain_4](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_4.png)
+![manual_filter_chain_5](https://brunoherbelin.github.io/vimix/images/manual_filter_chain_5.png)
 
