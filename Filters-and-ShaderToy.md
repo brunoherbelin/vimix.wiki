@@ -22,19 +22,27 @@ Example of quarter-resolution resampling (divide resolution by four):
 
 ## Blur
 
-Gaussian blur
+**`Gaussian`**
+> Configurable [Gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur) 
+
 ![manual_filter_blur_gaussian](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_gaussian.png)
 
-Scattered blur 
+**`Scattered`**  
 ![manual_filter_blur_scattered](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_scattered.png)
 
-Scattered blur with morphological operator 'opening'
+**`Opening`** 
+> Scattered blur with morphological operator 'opening'
+
 ![manual_filter_blur_opening](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_opening.png)
 
-Scattered blur with morphological operator 'closing'
+**`Closing`**
+> Scattered blur with morphological operator 'closing'
+
 ![manual_filter_blur_closing](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_closing.png)
 
-Fast non-configurable bilinear blur
+**`Fast`** 
+> Optimized 5 x 5 non-configurable Gaussian blur
+
 ![manual_filter_blur_fast](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_fast.png)
 
 ## Sharpen
