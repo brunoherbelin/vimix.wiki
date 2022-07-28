@@ -22,48 +22,59 @@ Example of quarter-resolution resampling (divide resolution by four):
 
 ## Blur
 
-**`Gaussian` Two-pass [Gaussian](https://en.wikipedia.org/wiki/Gaussian_blur) filter **
-> Radius: change the size of the Gaussian kernel (1.0 means 100% of image height)
-> /!\ Large radius highly impact GPU usage
+**`Gaussian` Adjustable [Gaussian](https://en.wikipedia.org/wiki/Gaussian_blur) filter (two-pass)**
+> Radius: change the size of the Gaussian kernel (1.0 means half image height)
+>
+> /!\ Large radius highly impacts GPU usage
 
 ![manual_filter_blur_gaussian](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_gaussian.png)
 
-**`Scattered` Single-pass hashed blur (random dispatch of pixels inside an area)**  
-> Radius: change the size of the hashing area (1.0 means 100% of image height)
+**`Scattered` Hashed blur (random dispatch of pixels inside an area) (single-pass)**  
+> Radius: change the size of the hashing area (1.0 means half image height)
 >
 > Iterations: from 0.0 (1 iteration) to 1.0 (30 iterations) for extra shuffling of scattered pixels
 
 ![manual_filter_blur_scattered](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_scattered.png)
 
-**`Opening` Scattered blur with morphological operator [Opening](https://en.wikipedia.org/wiki/Opening_(morphology))** 
-> Radius: change the size of the circular structuring element (1.0 means 100% of image height)
+**`Opening` Scattered blur with morphological operator [Opening](https://en.wikipedia.org/wiki/Opening_(morphology))  (two-pass)** 
+> Radius: change the size of the circular structuring element (1.0 means half image height)
 
 ![manual_filter_blur_opening](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_opening.png)
 
-**`Closing` Scattered blur with morphological operator [Closing](https://en.wikipedia.org/wiki/Closing_(morphology))**
-> Radius: change the size of the circular structuring element (1.0 means 100% of image height)
+**`Closing` Scattered blur with morphological operator [Closing](https://en.wikipedia.org/wiki/Closing_(morphology))  (two-pass)**
+> Radius: change the size of the circular structuring element (1.0 means half image height)
 
 ![manual_filter_blur_closing](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_closing.png)
 
-**`Fast` Speed-optimized 5 x 5 non-configurable Gaussian blur**
+**`Fast` Speed-optimized [5 x 5] non-configurable Gaussian blur (single-pass)**
 
 ![manual_filter_blur_fast](https://brunoherbelin.github.io/vimix/images/manual_filter_blur_fast.png)
 
 ## Sharpen
 
-Unsharp mask
+**`Unsharp mask` Sharpen image with [unsharp masking](https://en.wikipedia.org/wiki/Unsharp_masking) technique (two-pass)**
+> Amount: affects the size and intensity of the effect (how much to enhance the difference between the image and a blurred version).
+
 ![manual_filter_sharpen_unsharpmask](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_unsharpmask.png)
 
-Convolution
+**`Convolution` Apply a [3 x 3] [convolution kernel](https://en.wikipedia.org/wiki/Kernel_(image_processing)) (single-pass)**
+> Amount: affects the blending of sharpen image (how much to multiply image color with sharpen filter)
+
 ![manual_filter_sharpen_convolution](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_convolution.png)
 
-Edge
+**`Edge` Strengthen the contrast at the edges (detected by Laplacian)  (single-pass)**
+> Amount: affects the contrast enhancement (how much to add contrast, i.e., black at the edges in the image)
+
 ![manual_filter_sharpen_edge](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_edge.png)
 
-Black hat
+**`Black hat`  Adds the difference between the closing of the input image and input image  (two-pass)**
+> Radius: Size of the circular morphological operator (0.0 for [3x3] and 1.0 for [10x10] pixels)
+
 ![manual_filter_sharpen_blackhat](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_blackhat.png)
 
-White hat
+**`White hat`  Add the difference between input image and Opening of the image (Top hat) (two-pass)**
+> Radius: Size of the circular morphological operator (0.0 for [3x3] and 1.0 for [10x10] pixels)
+
 ![manual_filter_sharpen_whitehat](https://brunoherbelin.github.io/vimix/images/manual_filter_sharpen_whitehat.png)
 
 ## Smooth and noise
