@@ -76,4 +76,5 @@ To then launch streaming, you should:
 1. clic on the channel you created
 1. hit Play > [PREVIEW mode switches to STREAMING]
 
-![manual_srt_haivision_source](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_source.png)
+![manual_srt_haivision_source](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_source.jpg)
+
