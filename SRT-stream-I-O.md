@@ -8,7 +8,11 @@ The SRT Protocol is open source (on [GitHub](https://github.com/Haivision/srt)),
 
 # SRT in vimix
 
-## Broadcast
+With vimix, you can both broadcast the output to the network, or receive an SRT stream in a source.
+
+![SRT vimix](https://brunoherbelin.github.io/vimix/images/manual_srt_broadcast.png)
+
+## SRT Broadcast Output 
 
 To activate SRT Broadcast of vimix output, select the menu "Stream" and choose "Broadcast SRT" of the Output window;
 
@@ -18,9 +22,9 @@ You can set the network Port for SRT Broadcasting in the Settings panel.
 
 ![SRT Broadcast options](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%202.png)
 
-## Stream source
+## SRT Receiver Stream source
 
-To receive an SRT Broadcast in vimix, create a new source with '+' and select "Connected" and then  "SRT Broadcaster". 
+To receive an SRT stream in vimix, create a new source with '+' and select "Connected" and then  "SRT Broadcaster". 
 
 ![SRT Receive](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%201.png)
 
