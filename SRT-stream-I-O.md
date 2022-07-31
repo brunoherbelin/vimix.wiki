@@ -1,6 +1,6 @@
 # Secure Reliable Transport protocol
 
-The SRT Protocol is originally developed by [Haivision](https://www.haivision.com/products/srt-secure-reliable-transport/) and is now supported by an increasing range of [industrial partners](https://www.srtalliance.org). 
+The SRT Protocol was originally developed by [Haivision](https://www.haivision.com/products/srt-secure-reliable-transport/) and is now supported by an increasing range of [industrial partners](https://www.srtalliance.org). 
 
 > SRT is an open source video transport protocol and technology stack that optimizes video streaming performance across unpredictable networks. With secure streams and simplified firewall traversal, SRT delivers the best quality video over the worst networks.​
 
@@ -16,17 +16,17 @@ There are several open / free resources to send and receive SRT streams. Here ar
 
 # SRT in **vimix**
 
-With **vimix**, you can both broadcast the output to the network, or receive an SRT stream in a source. This allows sending the output of **vimix** to another computer the receiving SRT stream as a source in **vimix**:
+With **vimix**, you can both broadcast the output to the network and receive an SRT stream in a source. This allows sending the output of **vimix** to another computer that is receiving this SRT stream as a source in another instance of **vimix**:
 
 ![SRT vimix](https://brunoherbelin.github.io/vimix/images/manual_srt_broadcast.png)
 
-The way **vimix** implements the Caller-Listener roles is the following
-* The Output SRT broadcast is a Listener; this way, streaming is pending until a Caller establishes the connection. 
-* The SRT Receiver source is a Caller; this way, the streaming is active only when calling an SRT listener is successful. 
+The way **vimix** implements the Caller-Listener roles is the following:
+* _The Output SRT broadcast is a Listener_; this way, streaming is pending until a Caller establishes the connection. 
+* _The SRT Receiver source is a Caller_; this way, the streaming is active only when calling an SRT listener is successful. 
 
 Only the callers have to know the IP of the machine streaming a video;
-* a vimix SRT receiving source must know the IP of the device to call 
-* a device with SRT player must know the IP of the machine running vimix
+* a vimix SRT receiver source must know the IP of the device to call (e.g., another computer or a phone)
+* a device with SRT player must know the IP of the machine running **vimix**
 
 ## SRT Broadcast vimix Output 
 
@@ -35,13 +35,13 @@ To activate SRT Broadcast of **vimix** output, select the menu `Stream` of the O
 ![SRT Broadcast vimix](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%201.png)
 
 You can configure the network `Port` for SRT Broadcasting in the `Settings` panel.
-> TIP: mouse over the icon of broadcast to show a tooltip with the full SRT URL to connect to vimix.
+> TIP: mouse over the icon on the left of the Port field to show a tooltip with the full SRT URL of **vimix**.
 
 ![SRT Broadcast options](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%202.png)
 
 ## SRT Receiver Stream source
 
-To receive an SRT stream in **vimix**, create a new source with `+` and select `Connected` and then  `SRT Broadcaster`. 
+To receive an SRT stream in **vimix**, create a new source with `+`, select `Connected` source, and choose `SRT Broadcaster`. 
 
 ![SRT Receive](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%201.png)
 
@@ -50,9 +50,11 @@ After pressing `Call`, an SRT Receiver is established:
 
 ![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%202.png)
 
-If the connection succeeded, `Create` the source to add it to **vimix**:
+If the connection succeeded, clic `Create` to add the source into **vimix**:
 
 ![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%203.png)
+
+If the connection did not succeed, a timeout message will be displayed (possible causes: the listener can be offline, the IP is wrong or the Port is incorrect).
 
 # SRT Broadcast from a phone or a tablet
 
@@ -86,7 +88,7 @@ On vimix side, create an SRT receiver source with the IP of the device (e.g., he
 
 ## [Larix Screencaster](https://softvelum.com/larix/) by Softvelum
 
-[Larix Screencaster](https://softvelum.com/larix/) streams the image displayed on a phone or a tablet (screen capture).
+[Larix Screencaster](https://softvelum.com/larix/) streams the image displayed on screen (screen capture).
 
 Setup of Screencaster is identical to the one of the Broadcaster above. 
 
