@@ -109,16 +109,25 @@ To then launch streaming, do the following:
 
 Here are some solutions for receiving the output of **vimix** on a phone or a tablet (Android or iOS). 
 
+To display the output of **vimix**, first make sure you have enabled SRT Broadcast vimix Output.
+
 ## [Larix Player](https://softvelum.com/player/) by Softvelum
 
 [Larix Player](https://softvelum.com/player/) connects to an SRT stream and displays the video.
 
-To display the output of **vimix**, first make sure you have enabled SRT Broadcast vimix Output.
-
-Then add a stream with `+`, enter the URL starting with `srt://`, select `Caller` SRT Mode and SAVE.
+Add a stream with `+`, enter the URL starting with `srt://`, select `Caller` SRT Mode and SAVE.
 
 ![manual_srt_laryx_player_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player_config.png)
 
 Open the stream you created; it will be displayed full screen on your device:
 
 ![manual_srt_laryx_player](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player.png)
+
+## [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) by Haivision
+
+To play an SRT stream with [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/), follow these steps:
+1. Select `Play an SRT Stream` from the main menu
+1. Enter the SRT URL in the address, e.g., `str://192.168.0.20:7070`
+1. Hit `Play`
+
+![manual_srt_haivision_broadcast](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_broadcast.jpg)
