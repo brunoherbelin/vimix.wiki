@@ -42,28 +42,31 @@ If the connection succeeded, `Create` the source to add it to **vimix**:
 
 ![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%203.png)
 
-# SRT Broadcaster from a phone or a tablet
+# SRT Broadcast from a phone or a tablet
 
-Here are some solutions for streaming the camera image from a phone or a tablet. 
+Here are some solutions for streaming the camera image from a phone or a tablet (Android or iOS). 
 
 ## [Larix Broadcaster](https://softvelum.com/larix/) by Softvelum
 
-After installing [Larix Broadcaster](https://softvelum.com/larix/), setup a stream to broadcast the camera video stream:
+After installing [Larix Broadcaster](https://softvelum.com/larix/), setup a `Connection` to broadcast the camera video stream:
+ * Enter a name (e.g., "vimix")
  * Enter the URL 
     *  start with `srt://`
     *  sets the IP : for accepting calls from anyone, use IP `0.0.0.0`.
     *  enter a column `:` followed by a Port number, e.g., `:7071`
- * Use SRT Sender mode `Listener` to wait for calls from vimix
+ * Select SRT Sender mode `Listener` to wait for calls from **vimix**
+
+> TIP: the app lists for you the valid IP addresses for calling this connection (here, it shows the IP address of the device in local network is "192.168.0.19").
 
 ![manual_srt_laryx_broadcast_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_broadcast_config.png)
 
-Validate the configuration and return to the main app window; press the Record button (red circle). 
+Save the configuration and return to the main app window. The connection settings are stored and can be activated / deactivated; the active connection for streaming is indicated in lower-left corner.
 
-NB: The active setting for streaming is indicated in lower-left corner.
+Press the Record button (red circle) to start the streaming (i.e., listen to incoming calls).
 
 ![manual_srt_laryx_broadcast](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_broadcast.png)
 
-On vimix side, create an SRT receiver source with the IP of the device (e.g., here my phone has IP `192.168.0.19` in my home network) and the Port selected in Laryx app (e.g., `:7071`, see above).
+On vimix side, create an SRT receiver source with the IP of the device (e.g., here IP is "192.168.0.19" in local network) and the Port selected in Laryx app (e.g., `7071`, see above).
 
 ![manual_srt_laryx_receive](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_receive.png)
 
@@ -73,12 +76,16 @@ Setting-up streaming with [Haivision Play Pro](https://www.haivision.com/product
 1. `Configure your Services` (from the main menu)
 1. `Add Services`
 1. `Setup a local lineup channel list` (choose a name and a logo)
-1. `Add a Channel`: with function [STREAM], Protocol [SRT], Mode [Listener] and Port (e.g., you can leave default 5000, or put 7071 as above).
+1. `Add a Channel`: with function [STREAM], Protocol [SRT], Mode [Listener] and Port (e.g., `7071`).
 
-To then launch streaming, you should:
+To then launch streaming, do the following:
 1. `Go to the Browser` (from the main menu)
-1. clic on the channel you created
-1. hit Play > [PREVIEW mode switches to STREAMING]
+1. Select the channel you created
+1. hit Play > : [PREVIEW] mode switches to [STREAMING]
 
 ![manual_srt_haivision_source](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_source.jpg)
+
+# SRT Player on a phone or a tablet
+
+Here are some solutions for receiving the output of **vimix** on a phone or a tablet (Android or iOS). 
 
