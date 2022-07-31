@@ -7,8 +7,8 @@ The SRT Protocol is originally developed by [Haivision](https://www.haivision.co
 The SRT Protocol is open source (on [GitHub](https://github.com/Haivision/srt)), and integrated in [GStreamer Bad Plugins](https://gstreamer.freedesktop.org/documentation/srt/index.html?gi-language=c). 
 
 There are several open / free resources to send and receive SRT streams. Here are the ones I tested:
-* [Softvelum](https://softvelum.com/srt/)
-* [Haivision](https://www.haivision.com/products/player-set-top-boxes/)
+* [Softvelum](https://softvelum.com/srt/); player, camera broadcaster, and screencaster (well [documented](https://softvelum.com/larix/docs/)).
+* [Haivision](https://www.haivision.com/products/player-set-top-boxes/); Haivision PlayPro allows both streaming and playing in a single app.
 
 ## Caller and Listener
 
@@ -21,9 +21,12 @@ With **vimix**, you can both broadcast the output to the network, or receive an 
 ![SRT vimix](https://brunoherbelin.github.io/vimix/images/manual_srt_broadcast.png)
 
 The way **vimix** implements the Caller-Listener roles is the following
-* The Output SRT broadcast is a Listener; this way, streaming is pending until a Caller establishes the connection. Only the caller has to know the IP and Port of vimix.
-* The SRT Receiver source is a Caller; this way, the streaming is active only when the calling a SRT listener is successful. 
+* The Output SRT broadcast is a Listener; this way, streaming is pending until a Caller establishes the connection. 
+* The SRT Receiver source is a Caller; this way, the streaming is active only when calling an SRT listener is successful. 
 
+Only the callers have to know the IP of the machine streaming a video;
+* a vimix SRT receiving source must know the IP of the device to call 
+* a device with SRT player must know the IP of the machine running vimix
 
 ## SRT Broadcast vimix Output 
 
@@ -32,6 +35,7 @@ To activate SRT Broadcast of **vimix** output, select the menu `Stream` of the O
 ![SRT Broadcast vimix](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%201.png)
 
 You can configure the network `Port` for SRT Broadcasting in the `Settings` panel.
+> TIP: mouse over the icon of broadcast to show a tooltip with the full SRT URL to connect to vimix.
 
 ![SRT Broadcast options](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%202.png)
 
@@ -52,11 +56,13 @@ If the connection succeeded, `Create` the source to add it to **vimix**:
 
 # SRT Broadcast from a phone or a tablet
 
-Here are some solutions for streaming the camera image from a phone or a tablet (Android or iOS). 
+Here are some solutions for streaming from a phone or a tablet (Android or iOS). 
 
 ## [Larix Broadcaster](https://softvelum.com/larix/) by Softvelum
 
-After installing [Larix Broadcaster](https://softvelum.com/larix/), setup a `Connection` to broadcast the camera video stream:
+[Larix Broadcaster](https://softvelum.com/larix/) streams the image of the camera, like a remote webcam.
+
+To setup a `Connection`, enter `Settings`, `Connection`, `New connection`:
  * Enter a name (e.g., "vimix")
  * Enter the URL 
     *  start with `srt://`
@@ -78,6 +84,12 @@ On vimix side, create an SRT receiver source with the IP of the device (e.g., he
 
 ![manual_srt_laryx_receive](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_receive.png)
 
+## [Larix Screencaster](https://softvelum.com/larix/) by Softvelum
+
+[Larix Screencaster](https://softvelum.com/larix/) streams the image displayed on a phone or a tablet (screen capture).
+
+Setup of Screencaster is identical to the one of the Broadcaster above. 
+
 ## [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) by Haivision
 
 Setting-up streaming with [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) requires the following steps:
@@ -97,3 +109,16 @@ To then launch streaming, do the following:
 
 Here are some solutions for receiving the output of **vimix** on a phone or a tablet (Android or iOS). 
 
+## [Larix Player](https://softvelum.com/player/) by Softvelum
+
+[Larix Player](https://softvelum.com/player/) connects to an SRT stream and displays the video.
+
+To display the output of **vimix**, first make sure you have enabled SRT Broadcast vimix Output.
+
+Then add a stream with `+`, enter the URL starting with `srt://`, select `Caller` SRT Mode and SAVE.
+
+![manual_srt_laryx_player_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player_config.png)
+
+Open the stream you created; it will be displayed full screen on your device:
+
+![manual_srt_laryx_player](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player.png)
