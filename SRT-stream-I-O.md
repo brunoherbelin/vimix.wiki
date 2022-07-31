@@ -10,12 +10,20 @@ There are several open / free resources to send and receive SRT streams. Here ar
 * [Softvelum](https://softvelum.com/srt/)
 * [Haivision](https://www.haivision.com/products/player-set-top-boxes/)
 
+## Caller and Listener
+
+[The Caller-Listener Handshake](https://github.com/Haivision/srt/blob/master/docs/features/handshake.md#the-caller-listener-handshake) defines how two processes agree to establish an SRT connection; the Caller is the Initiator of the connection, and the Listener is the Responder. Caller and Listener roles are independent of the direction of streaming, i.e. the sender of a video (streamer) could be Caller or Listener, depending on the established roles.
 
 # SRT in **vimix**
 
 With **vimix**, you can both broadcast the output to the network, or receive an SRT stream in a source. This allows sending the output of **vimix** to another computer the receiving SRT stream as a source in **vimix**:
 
 ![SRT vimix](https://brunoherbelin.github.io/vimix/images/manual_srt_broadcast.png)
+
+The way **vimix** implements the Caller-Listener roles is the following
+* The Output SRT broadcast is a Listener; this way, streaming is pending until a Caller establishes the connection. Only the caller has to know the IP and Port of vimix.
+* The SRT Receiver source is a Caller; this way, the streaming is active only when the calling a SRT listener is successful. 
+
 
 ## SRT Broadcast vimix Output 
 
