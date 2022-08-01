@@ -37,7 +37,7 @@ OpenGL and GPU rendering is the barebone of __vimix__ graphics engine. OpenGL GP
 
 Hardware GPU decoding of videos is supported through g-streamer plugins; binary releases under OSX use hardware acceleration native Apple Video Toolbox, and locally compiled Linux binaries support NVidia decoders (unfortunately, the snap package uses an ancient version of GStreamer without this support).
 
-Real-time GPU graphics can also be very expressive and artistically rich: __vimix__ tries to bring a little help to the artistic community to make this more accessible. Support for [ShaderToy](https://www.shadertoy.com/) is planned. 
+Real-time GPU graphics can also be very expressive and artistically rich: __vimix__ tries to bring a little help to the artistic community to make this more accessible thanks to the support of [ShaderToy](https://www.shadertoy.com/). Live GLSL coding opens new horizons...
 
 # Multi platform
 
