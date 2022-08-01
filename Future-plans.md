@@ -25,8 +25,9 @@ Sources can be locked and reordered freely in the panel.
 
 Play vimix like an instrument, either using input mapping (e.g., keyboard) or with Open Sound Control. The vimix API is available for network OSC commands, and a TouchOSC layout allows remote control from a tablet. 
 Ready for stage with general suspend of the output and video broadcast in SRT.
-Iterative creation process with versionning of the session, and re-injecting the output after a 'save & continue' of the recording.
+Iterative creation process with versioning of the session, and re-injecting the output after a 'save & continue' of the recording.
 User interface improvements for fast access to workspace (clear view with ESC, identify sources with their initials, etc.)
+Real-time generation of graphics with GLSL [ShaderToy](https://www.shadertoy.com/) code (with code editor) and a set of common GPU filters (gaussian blur, etc.)
 
 # Future plans
 
@@ -35,21 +36,22 @@ Here are some features planned for vimix, in random order (not in order of prior
 ## I/O of image streams 
 
 * Input from a webpage ? 
-* Input from phone as webcam (like droidcam)
-* Input and Output over network with [NDI](https://www.ndi.tv/)
+* Text source ?
+* ~~Input from phone as webcam (like droidcam)~~ : replaced by [SRT](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
+* ~~Input and Output over network with [NDI](https://www.ndi.tv/)~~ : replaced by [SRT](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 * Output as shared memory / [Syphon](http://syphon.v002.info/)
-* Real-time generation of graphics with GLSL [ShaderToy](https://www.shadertoy.com/) code (with code editor)
-* Real-time filters in GLSL ShaderToy code: provide a set of common filters (gaussian blur, etc.)
 * Export session with relocated videos (zip?)
 
 ## User interface
 
 * Side-by-side views (allow two views simultaneously)
+* 'Draft' Mode : actions are not applied live, pending the release (smooth or abrupt)
 * 'Chrono' View to synchronize sources and events
+* 'Time machine' View to navigate in history of events
 * Library: better UI to browse images and videos (with preview) 
+* Repair broken session / offer actions to repair broken source (e.g. missing file)
 * Recording and recall of user action 'snippets'
 * Recording and replay of user input: record a (potentially long, 1h or more) live session and replay it (slow or on another computer), e.g. for video encoding afterwards
-
 
 ## Interconnections
 
@@ -61,5 +63,5 @@ Here are some features planned for vimix, in random order (not in order of prior
 * Microsoft Windows compilation and packaging
 * More Documentation 
 * More Video tutorials on https://vimeo.com/vimix
-* Mutiple language support
+* Multiple language support
 
