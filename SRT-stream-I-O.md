@@ -100,6 +100,14 @@ On vimix side, create an SRT receiver source with the IP of the device (e.g., he
 
 Setup of Screencaster is identical to the one of the Broadcaster above. 
 
+![manual_srt_laryx_screencast_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_screencast_config.png)
+
+The image on screen (here a phone under Android) can then be an SRT source in vimix. 
+> Be careful; all what you do, including typing pin code, is displayed!
+
+![manual_laryxscreencast_receive](https://brunoherbelin.github.io/vimix/images/manual_laryxscreencast_receive.png)
+
+
 ## [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) by Haivision
 
 Setting-up streaming with [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) requires the following steps:
