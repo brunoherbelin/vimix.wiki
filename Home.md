@@ -4,10 +4,7 @@ The Home page of vimix is <https://brunoherbelin.github.io/vimix/>
 
 Readme and compilation instructions are [here](https://github.com/brunoherbelin/vimix/blob/master/README.md)
 
-_vimix documentation is organized in multiple wiki pages_
-
-Browse with the menu or search.
-
+_vimix documentation is organized in multiple wiki pages_ (see right or bottom panel).
 
 _You can also find_
 
