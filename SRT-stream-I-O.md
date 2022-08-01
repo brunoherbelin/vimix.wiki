@@ -14,6 +14,10 @@ There are several open / free resources to send and receive SRT streams. Here ar
 
 [The Caller-Listener Handshake](https://github.com/Haivision/srt/blob/master/docs/features/handshake.md#the-caller-listener-handshake) defines how two processes agree to establish an SRT connection; the Caller is the Initiator of the connection, and the Listener is the Responder. Caller and Listener roles are independent of the direction of streaming, i.e. the sender of a video (streamer) could be Caller or Listener, depending on the established roles.
 
+## Latency
+
+SRT protocol ensures a reliable transfer of images thanks to a mechanisms of latency buffer on both sender and receiver sides; in short, with a latency of e.g., 1 second, the protocol has 1 second to send, receive, check, request again packets that are broken or incomplete, re-send, re-receive and re-check the correct reception of all packets before displaying the images. A long latency gives time to have perfect images.  For [live transmission](https://github.com/Haivision/srt/blob/master/docs/API/API.md#transmission-method-live), a minimal latency of 120ms is recommended.
+
 # SRT in **vimix**
 
 With **vimix**, you can both broadcast the output to the network and receive an SRT stream in a source. This allows sending the output of **vimix** to another computer that is receiving this SRT stream as a source in another instance of **vimix**:
@@ -27,6 +31,8 @@ The way **vimix** implements the Caller-Listener roles is the following:
 Only the callers have to know the IP of the machine streaming a video;
 * a vimix SRT receiver source must know the IP of the device to call (e.g., another computer or a phone)
 * a device with SRT player must know the IP of the machine running **vimix**
+
+**vimix** sets the Latency to 200 ms on both sides.
 
 ## SRT Broadcast vimix Output 
 
