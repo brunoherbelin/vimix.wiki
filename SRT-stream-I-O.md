@@ -125,6 +125,8 @@ To display the output of **vimix**, first make sure you have enabled SRT Broadca
 
 Add a stream with `+`, enter the URL starting with `srt://`, select `Caller` SRT Mode and SAVE.
 
+> TIP: Choose "Don't set" to let SRT establish the latency in sync with **vimix** broadcast. Buffering can also be not too long (e.g., 500ms) for live streaming.
+
 ![manual_srt_laryx_player_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player_config.png)
 
 Open the stream you created; it will be displayed full screen on your device:
