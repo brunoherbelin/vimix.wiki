@@ -1,2 +1,23 @@
+
+[Installatin guide](https://github.com/brunoherbelin/vimix/wiki/Quick-Installation-Guide)
+
 [User Manual](https://github.com/brunoherbelin/vimix/wiki/User-manual)
-[Advanced features](https://github.com/brunoherbelin/vimix/wiki/Advanced-features)
+
+> [Advanced features](https://github.com/brunoherbelin/vimix/wiki/Advanced-features)
+
+[Filters and Shadertoy](https://github.com/brunoherbelin/vimix/wiki/Filters-and-ShaderToy)
+
+[SRT network streaming](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
+
+Open Sound Control
+> [API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
+>
+> [Tablet app](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion)
+
+About vimix
+
+> [Manifesto](https://github.com/brunoherbelin/vimix/wiki/Manifesto)
+>
+> [Future plans](https://github.com/brunoherbelin/vimix/wiki/Future-plans)
+>
+> [Help Needed](https://github.com/brunoherbelin/vimix/wiki/Help-needed)
