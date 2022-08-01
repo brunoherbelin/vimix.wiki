@@ -23,21 +23,9 @@ Various types of sources
 
 ![manual_newsource_2](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
 
-## Connecting vimix-to-vimix : stream and connect 
-
-![manual_newsource_3](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
-
-If the connection is lost, enter into the source editing panel and choose "Reconnect":
-
-NB: Make sure your system accepts incoming connections:
-
-OSX Dialog message (Allow to accept)
-
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
-
-Ubuntu (Permission panel in snap store)
-
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+:information_source: You can also create sources that connect do network video streams
+* [vimix-to-vimix on local network](https://github.com/brunoherbelin/vimix/wiki/Advanced-features)
+* [SRT receiver](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 
 # Mixing View : control opacity
 
