@@ -76,7 +76,9 @@ To setup a `Connection`, enter `Settings`, `Connection`, `New connection`:
     *  start with `srt://`
     *  sets the IP : for accepting calls from anyone, use IP `0.0.0.0`.
     *  enter a column `:` followed by a Port number, e.g., `:7071`
- * Select SRT Sender mode `Listener` to wait for calls from **vimix**
+ * Set Mode to `Video only`
+ * Select SRT Sender mode `Listener` 
+ * You set a latency; use 200ms to match **vimix** broadcast latency.
 
 > TIP: the app lists for you the valid IP addresses for calling this connection (here, it shows the IP address of the device in local network is "192.168.0.19").
 
