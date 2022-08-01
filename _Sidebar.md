@@ -4,10 +4,10 @@
 [User Manual](https://github.com/brunoherbelin/vimix/wiki/User-manual)
 
 > [Advanced features](https://github.com/brunoherbelin/vimix/wiki/Advanced-features)
-
-[Filters and Shadertoy](https://github.com/brunoherbelin/vimix/wiki/Filters-and-ShaderToy)
-
-[SRT network streaming](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
+>
+> [Filters and Shadertoy](https://github.com/brunoherbelin/vimix/wiki/Filters-and-ShaderToy)
+> 
+> [SRT network streaming](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 
 Open Sound Control
 > [API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
