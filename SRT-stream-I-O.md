@@ -32,7 +32,7 @@ Only the callers have to know the IP of the machine streaming a video;
 * a vimix SRT receiver source must know the IP of the device to call (e.g., another computer or a phone)
 * a device with SRT player must know the IP of the machine running **vimix**
 
-**vimix** sets the Latency to 200 ms on both sides.
+**vimix** sets the Latency to 125 ms on both sides.
 
 ## SRT Broadcast vimix Output 
 
