@@ -21,6 +21,18 @@ Ubuntu (Permission panel in snap store)
 
 ## Session Group
 
+![manual_group_sources_0](https://brunoherbelin.github.io/vimix/images/manual_group_sources_0.png)
+
+![manual_group_sources_1](https://brunoherbelin.github.io/vimix/images/manual_group_sources_1.png)
+
+![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
+
+![manual_group_sources_3](https://brunoherbelin.github.io/vimix/images/manual_group_sources_3.png)
+
+![manual_group_sources_4](https://brunoherbelin.github.io/vimix/images/manual_group_sources_4.png)
+
+![manual_group_sources_5](https://brunoherbelin.github.io/vimix/images/manual_group_sources_5.png)
+
 ## Session File Source
 
 # Versioning 
