@@ -30,9 +30,22 @@ Ubuntu Settings (panel 'Applications' in Ubuntu settings):
 <img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
 
-# Group multiple sources as one 
+# Group of sources
+
+## Session File Source
+
+If you create a source from a session file (*.mix), the source will render the session as if it was opened in vimix.  
+> TIP You can also drag&drop a .mix file into the workspace to create a session file source.
+
+![20220804214647753_vmixcapture](https://user-images.githubusercontent.com/60393189/182942773-7d9ab2f6-3d43-4d07-8e89-23b59dc21d79.png)
+
+Special actions on a session source allow to:
+- import all sources in the .mix file into the current session
+- open the session as current (replace current session)
 
 ## Session Group
+
+
 
 ![manual_group_sources_0](https://brunoherbelin.github.io/vimix/images/manual_group_sources_0.png)
 
