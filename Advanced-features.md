@@ -39,23 +39,25 @@ If you create a source from a session file (*.mix), the source will render the s
 
 ![20220804214647753_vmixcapture](https://user-images.githubusercontent.com/60393189/182942773-7d9ab2f6-3d43-4d07-8e89-23b59dc21d79.png)
 
-Special actions on a session source allow to:
-- import all sources in the .mix file into the current session
+Special actions on a session source are:
+- import all sources from the .mix file into the current session
 - open the session as current (replace current session)
 
 ## Session Group
 
-
-
-![manual_group_sources_0](https://brunoherbelin.github.io/vimix/images/manual_group_sources_0.png)
+From any view, you can combine all active sources into one Group: 
 
 ![manual_group_sources_1](https://brunoherbelin.github.io/vimix/images/manual_group_sources_1.png)
 
+:information_source: Note that the global output is not affected by the grouping operation.
+
 ![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
 
-![manual_group_sources_3](https://brunoherbelin.github.io/vimix/images/manual_group_sources_3.png)
+From the Layers view, you can combine multiple consecutive sources into one Group:
 
 ![manual_group_sources_4](https://brunoherbelin.github.io/vimix/images/manual_group_sources_4.png)
+
+:information_source: The global output might, depending on blending of sources, be affected by the grouping operation.
 
 ![manual_group_sources_5](https://brunoherbelin.github.io/vimix/images/manual_group_sources_5.png)
 
