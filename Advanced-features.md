@@ -1,20 +1,33 @@
 # Share vimix on local network
 
-## Connecting vimix-to-vimix : stream and connect 
+When connected to a local network, all instances of **vimix** can communicate together, e.g., streaming their output to another **vimix** running on another computer.
 
 ![manual_newsource_3](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
 
-If the connection is lost, enter into the source editing panel and choose "Reconnect":
+To enable streaming of the output to other **vimix**, enable 'Share on local network' from the output window:
 
-NB: Make sure your system accepts incoming connections:
+![Screenshot-stream-out](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png)
 
-OSX Dialog message (Allow to accept)
+To receive the stream into another **vimix**, create a 'Connected' source and select the name of the **vimix** stream: 
+> TIP: if the connection is lost, clic "Reconnect" on the source panel.
 
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+![Screenshot-stream-open](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
 
-Ubuntu (Permission panel in snap store)
+If you try to create a connected source but the distant **vimix** did not enable sharing on local network, a warning will indicate to do so: 
 
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+<img width="500" alt="Screenshot-stream-confirm" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
+
+## Permissions of network I/O is required in your system
+
+Importantly, the system settings of **vimix** should allow the app to access to the network:
+
+OSX Dialog message (Allow to accept):
+
+<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+
+Ubuntu Settings (panel 'Applications' in Ubuntu settings):
+
+<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
 
 # Group multiple sources as one 
