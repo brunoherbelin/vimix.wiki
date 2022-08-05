@@ -66,8 +66,19 @@ The grouping puts the selected sources (consecutive in Layers view) into one gro
 
 ![manual_group_sources_5](https://brunoherbelin.github.io/vimix/images/manual_group_sources_5.png)
 
+# Ordering sources
+
+![manual_order_sources](https://brunoherbelin.github.io/vimix/images/manual_order_sources.png)
 
 # Versioning 
+
+Saving versions inside a sessions keeps a record of the status at different stages, enabling to restore previous versions at any time. To save a version, do `Save & Keep version` from the `Version` section of the `Current session` left panel:
+
+![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_0.png)
+
+To restore a version, double-click on the version name.
+
+:information_source: To automatic save a version each time the session is saved (File / Save, Ctrl + S), enable the `Iterative saving` option that is next to the list of versions.
 
 # Inputs Mapping
 
