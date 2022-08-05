@@ -4,12 +4,12 @@ When connected to a local network, all instances of **vimix** can communicate to
 
 ![manual_newsource_3](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
 
-To enable streaming of the output to other **vimix**, enable 'Share on local network' from the output window:
+To allow streaming of the output to other **vimix**, enable `Share on local network` from the output window:
 
 ![Screenshot-stream-out](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png)
 
-To receive the stream into another **vimix**, create a 'Connected' source and select the name of the **vimix** stream: 
-> TIP: if the connection is lost, clic "Reconnect" on the source panel.
+To receive the stream into another **vimix**, create a `Connected` source and select the name of the **vimix** stream
+> TIP: if the connection is lost, clic `Reconnect` on the source panel.
 
 ![Screenshot-stream-open](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
 
@@ -25,7 +25,7 @@ OSX Dialog message (Allow to accept):
 
 <img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
-Ubuntu Settings (panel 'Applications' in Ubuntu settings):
+Ubuntu Settings (allow access to network in panel 'Applications' of Ubuntu settings):
 
 <img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
@@ -34,22 +34,25 @@ Ubuntu Settings (panel 'Applications' in Ubuntu settings):
 
 ## Session File Source
 
-If you create a source from a session file (*.mix), the source will render the session as if it was opened in vimix.  
+If you create a source from a session file (*.mix), the _session source_ will render the session as if it was opened in **vimix**.  
 > TIP You can also drag&drop a .mix file into the workspace to create a session file source.
 
 ![20220804214647753_vmixcapture](https://user-images.githubusercontent.com/60393189/182942773-7d9ab2f6-3d43-4d07-8e89-23b59dc21d79.png)
 
 Special actions on a session source are:
-- import all sources from the .mix file into the current session
-- open the session as current (replace current session)
+- `Import` all sources from the .mix file into the current session
+- `Open` the session as current (close current session)
 
 ## Session Group
 
-From any view, you can combine all active sources into one Group: 
+From any view, you can `group active sources` from **vimix** `File` menu: 
 
 ![manual_group_sources_1](https://brunoherbelin.github.io/vimix/images/manual_group_sources_1.png)
 
+The grouping puts all the sources that were active (inside the Mixing circle) into one group.
+
 :information_source: Note that the global output is not affected by the grouping operation.
+:arrow_backward: The reverse operation is `Expand` the group into sources.
 
 ![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
 
@@ -57,11 +60,12 @@ From the Layers view, you can combine multiple consecutive sources into one Grou
 
 ![manual_group_sources_4](https://brunoherbelin.github.io/vimix/images/manual_group_sources_4.png)
 
-:information_source: The global output might, depending on blending of sources, be affected by the grouping operation.
+The grouping puts the selected sources (consecutive in Layers view) into one group.
+
+:information_source: The global output might, depending on the blending of sources, be affected by the grouping operation.
 
 ![manual_group_sources_5](https://brunoherbelin.github.io/vimix/images/manual_group_sources_5.png)
 
-## Session File Source
 
 # Versioning 
 
