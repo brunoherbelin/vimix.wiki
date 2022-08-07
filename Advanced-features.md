@@ -45,14 +45,14 @@ Special actions on a session source are:
 
 ## Session Group
 
-From any view, you can `group active sources` from **vimix** `File` menu: 
+From any view, you can `Group active sources` from **vimix** `File` menu: 
 
 ![manual_group_sources_1](https://brunoherbelin.github.io/vimix/images/manual_group_sources_1.png)
 
 The grouping puts all the sources that were active (inside the Mixing circle) into one group.
 
 :information_source: Note that the global output is not affected by the grouping operation.
-:arrow_backward: The reverse operation is `Expand` the group into sources.
+:arrow_backward: The reverse operation is to `Expand` the group into sources.
 
 ![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
 
@@ -68,15 +68,21 @@ The grouping puts the selected sources (consecutive in Layers view) into one gro
 
 # Ordering sources
 
+The icons of sources (with initials) on the left bar of **vimix** can be re-ordered for convenience. The order of icons does not affect the rendering in any way.
+
 ![manual_order_sources](https://brunoherbelin.github.io/vimix/images/manual_order_sources.png)
 
 # Versioning 
 
-Saving versions inside a sessions keeps a record of the status at different stages, enabling to restore previous versions at any time. To save a version, do `Save & Keep version` from the `Version` section of the `Current session` left panel:
+Saving versions inside a session keeps a record of its status at different stages, enabling to come back to previous versions at any time. 
+
+**To save a version**, do `Save & Keep version` from the `Version` section of the `Current session` left panel:
 
 ![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_0.png)
 
-To restore a version, double-click on the version name.
+**To restore a version**, double-click on the version name:
+
+![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_1.png)
 
 :information_source: To automatic save a version each time the session is saved (File / Save, Ctrl + S), enable the `Iterative saving` option that is next to the list of versions.
 
