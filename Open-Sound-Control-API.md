@@ -322,25 +322,28 @@ A first bundle is send containing the list of sources and their basic status (`c
 
     /vimix/current/0 f { 1.0 if current, 0.0 otherwise }
     /vimix/0/alpha f { alpha value of source 0 }
+    /vimix/0/name s { name of source 0 }
     /vimix/current/1 f { 1.0 if current, 0.0 otherwise }
-    /vimix/1/alpha f { alpha value of source 1 }
-    
+    /vimix/1/alpha f { alpha value of source 1 }    
+    /vimix/1/name s { name of source 1 }
     ... 
     etc., for as many source currently available in vimix
-
 
 > _Optional argument_ : if a value is passed to `/vimix/current/sync` or others, it indicates the size of the list of source to return.   
 > 
 > Example; after receiving `/vimix/current/0 f 3`, __vimix__ sets the source 0 as current and sends back information about exactly 3 sources.
-> If for instance there are currently only 2 sources in __vimix__, information on the 3rd source is set to 0.0.
+> If for instance there are currently only 2 sources in __vimix__, information sent for the (non existing) 3rd source has default values.
 > The bundle of message would then be:
 
     /vimix/current/0 f 1.0
     /vimix/0/alpha f { alpha value of source 0 }
+    /vimix/0/name s { name of source 0 }
     /vimix/current/1 f 0.0 
     /vimix/1/alpha f { alpha value of source 1 }
+    /vimix/1/name s { name of source 1 }
     /vimix/current/2 f 0.0
     /vimix/2/alpha f 0.0
+    /vimix/2/name f ""
 
 ### Bundle current source
 
