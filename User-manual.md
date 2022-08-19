@@ -23,7 +23,7 @@ Various types of sources
 
 ![manual_newsource_2](https://brunoherbelin.github.io/vimix/images/manual_newsource_2.png)
 
-:information_source: You can also create sources that connect do network video streams
+:information_source: You can also create sources that connect to network video streams
 * [vimix-to-vimix on local network](https://github.com/brunoherbelin/vimix/wiki/Advanced-features)
 * [SRT receiver](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 
@@ -98,5 +98,32 @@ Add alpha mask to the texture; standard shapes or hand drawn
 
 # Record output stream
 
-![screenshot](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
+Recording of **vimix** output generates a video file from the live mix. It is triggered and controlled from the `Record` menu of the `Output window`.
 
+![recording output](https://brunoherbelin.github.io/vimix/images/manual_mixing_4.png)
+
+The options of recording are;
+
+* `Path` : Folder where the video file will be stored.
+* `Filename` : Video file name can either be the session filename prefixed by date and time, or the session filename followed by a number.
+* `Duration` : How long to record, from 1 second to 'Until stopped'.
+* `Trigger` : Start recording after a few seconds (to get ready) or immediately. 
+
+Video recording live is a GPU and CPU intensive process (image capture, color conversion, encoding in video codec, saving to hard-drive). The recording `Settings` allow you to adjust to your hardware capabilities;
+
+* `Codec` : Video file internal format; this affects quality and recording speed. H264 are the fastest (and GPU accelerated). Others offer a better image quality preservation but are slower.
+* `Framerate` : Frame rate of the video; 15, 25 or 30 FPS (the higher, the more to encode).
+* `Buffer` : How much RAM you wish to allocate for the recording buffer: large buffer allows storing in RAM some seconds of rendering to give time for the computer to encode the video in the background (after recording stopped). 
+* `Priority` : If the buffer gets full, it can happen that the recording gets delayed from the real time; vimix can either give **priority** to maintain a _constant framerate_ in the produced video (the duration is altered), or to ensure frame timestamps and _duration are correct_  (the framerate is altered). 
+
+![recording options](https://brunoherbelin.github.io/vimix/images/manual_recording_0.png)
+
+During recording, all normal operations in **vimix** are possible. The output window shows the indication of recording duration.
+
+![recording options](https://brunoherbelin.github.io/vimix/images/manual_recording_1.png)
+
+After recording, you can immediately re-inject the produced video into **vimix**. 
+
+**Insert** a source with `+`; the source type `File` with the list of `Recent recordings` appears by default after a new recording (i.e. the `auto-preload` option is enabled)
+
+![recording options](https://brunoherbelin.github.io/vimix/images/manual_recording_2.png)
