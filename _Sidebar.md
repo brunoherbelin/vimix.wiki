@@ -1,5 +1,5 @@
 
-[Installatin guide](https://github.com/brunoherbelin/vimix/wiki/Quick-Installation-Guide)
+[Installation guide](https://github.com/brunoherbelin/vimix/wiki/Quick-Installation-Guide)
 
 [User Manual](https://github.com/brunoherbelin/vimix/wiki/User-manual)
 
