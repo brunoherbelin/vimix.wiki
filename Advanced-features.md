@@ -52,6 +52,7 @@ From any view, you can `Group active sources` from **vimix** `File` menu:
 The grouping puts all the sources that were active (inside the Mixing circle) into one group.
 
 :information_source: Note that the global output is not affected by the grouping operation.
+
 :arrow_backward: The reverse operation is to `Expand` the group into sources.
 
 ![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
@@ -85,6 +86,19 @@ Saving versions inside a session keeps a record of its status at different stage
 ![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_1.png)
 
 :information_source: To automatic save a version each time the session is saved (File / Save, Ctrl + S), enable the `Iterative saving` option that is next to the list of versions.
+
+# Image sequence
+
+Creating a source from a sequence of images is done inserting a source of type `Sequence`. Simply open multiple images in one folder (multiple file selection) and validate. 
+
+![manual_sequence](https://brunoherbelin.github.io/vimix/images/manual_sequence_0.png)
+
+* If the list of filenames is correctly numbered in sequence (e.g. 'image01.png', 'image02.png', etc. up to 'image99.png') then an image sequence source can be created directly (option B above).
+* If the list of filenames does not allow **vimix** to make a numbered sequence, it still allows to make a video out of the list of filenames as listed in the dialog, typically in alphabetical order (option A above).
+
+When making a video out of a list of filenames, the encoding takes a bit of time and the dialog closes when finished. A source with the produced video recording can then be created:
+
+![manual_sequence](https://brunoherbelin.github.io/vimix/images/manual_sequence_1.png)
 
 # Inputs Mapping
 
