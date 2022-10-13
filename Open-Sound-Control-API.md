@@ -64,24 +64,32 @@ When the target is able to identify a source by its name, by its index, or as th
 
 **`position` : Set the position of the source (Geometry view)**
 
-> _Mandatory arguments_ : two floats are used to indicate the target position to place the source in the Geometry View    
-> Example; send `/vimix/current/position ff 1.0 1.0` to put the source at the upper right corner (+1 in x and +1 in y).
+> _Mandatory arguments_ : two floats `ff` are used to indicate the target position to place the source in the Geometry View.    
+> Example; send `/vimix/current/position ff 1.0 1.0` to put the source at the upper right corner (+1 in x and +1 in y).    
+> To set only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.    
+> Example; send `/vimix/current/position Nf 1.0` to set the Y coordinate to 1.0 without affecting X.   
 
 **`grab` : Change the position of the source (Geometry view)**
 
-> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
-> Example; send `/vimix/current/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).
+> _Mandatory arguments_ : two floats `ff` are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
+> Example; send `/vimix/current/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).    
+> To change only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.     
+> Example; send `/vimix/current/grab Nf 1.0` to grab in the Y direction without affecting X.
 
 **`size` : Set the size of the source (Geometry view)**
 
-> _Mandatory arguments_ : two floats are used to indicate the size of the source in the Geometry View    
-> Example; send `/vimix/current/size ff 1.0 1.0` to set the source width and height to a square
+> _Mandatory arguments_ : two floats `ff` are used to indicate the size of the source in the Geometry View    
+> Example; send `/vimix/current/size ff 1.0 1.0` to set the source width and height to a square    
+> To set only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.    
+> Example; send `/vimix/current/size Nf 1.0` to set the height to 1.0 without affecting the width.   
 
 **`resize` : Change the size of the source (Geometry view)**
 
-> _Mandatory arguments_ : two floats are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
+> _Mandatory arguments_ : two floats `ff` are used to indicate the speed (direction and amplitude) of scaling to change the size of the source in the Geometry View    
 > Example; send `/vimix/current/resize ff 1.0 1.0` to enlarge the source width and height,   
-> `/vimix/current/resize ff -1.0 -1.0` to reduce the source width and height.
+> `/vimix/current/resize ff -1.0 -1.0` to reduce the source width and height.    
+> To change only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.    
+> Example; send `/vimix/current/resize Nf 1.0` to enlarge the height without affecting the width.   
 
 **`angle` : Set the angle of the source (Geometry view)**
 
