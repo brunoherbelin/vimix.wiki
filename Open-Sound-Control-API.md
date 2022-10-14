@@ -121,6 +121,41 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory argument_ : the value sets the target time to seek to in a video. If the source cannot seek, nothing happens. 
 > Example; send `/vimix/current/seek f 0.5` to seek to frame at t=50% of the video duration.
 
+**`brightness` : Set the brightness of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source brightness between -1.0 and +1.0.    
+> Example; send `/vimix/current/brightness f 1.0` to set contrast to maximum.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/brightness ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach maximum contrast.
+
+**`contrast` : Set the contrast of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source contrast between -1.0 and +1.0.    
+> Example; send `/vimix/current/contrast f 0.0` to reset contrast to no change.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/contrast ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach maximum contrast.
+
+**`saturation` : Set the saturation of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source saturation between -1.0 (grayscale) and +1.0.    
+> Example; send `/vimix/current/saturation f -1.0` to change to grayscale.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/saturation ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach maximum saturation.
+
+**`hue` : Set the hue shift of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source color hue shift between 0.0 (disabled) and 1.0.    
+> Example; send `/vimix/current/hue f 0.5` to change hue to the opposite (50%).    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/hue ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to go through all hue.
+
+**`threshold` : Set the brightness of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source threshold between 0.0 (disabled) and 1.0.    
+> Example; send `/vimix/current/threshold f 0.5` to set threshold.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/threshold ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach threshold.
+
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
 > Example; send `/vimix/0/sync` to request response bundle status of source 0. Works with source name and id.
