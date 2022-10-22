@@ -231,7 +231,7 @@ The possible attributes are:
 
 # The `session` target
 
-The target `session` allows accessing the current session in __vimix__. 
+The target `session` allows accessing the session in __vimix__. 
 
 **`version` : Trigger the restore of a version of the session.**
 
@@ -241,6 +241,21 @@ The target `session` allows accessing the current session in __vimix__.
 **`sync` : Request [status bundle of session](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-session).**
 
 > _Optional argument_ : if a value is passed, it is transferred to get the [status of sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).    
+
+**`open` : Trigger the loading of a `.mix` session file**
+
+> _Mandatory argument_ : the filename to open, with absolute file path.    
+> Example; send `/vimix/session/load s /home/username/mysession.mix` to open the session file.    
+> _Optional argument_ : duration, in seconds, of the loading transition.    
+
+**`close` : Trigger the closing of the current session**
+ 
+> _Optional argument_ : duration, in seconds, of the closing transition.   
+> Example; send `/vimix/session/close f 2.0` to trigger a smooth transition to black of 2 second before closing the session.      
+
+**`save` : Trigger the saving of the current session**
+
+> Example; send `/vimix/session/save` to save the session.     
 
 ***
 
