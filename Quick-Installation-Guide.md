@@ -6,6 +6,8 @@ Recommended for latest releases:
 
 [![Get it from flathub](https://flathub.org/assets/badges/flathub-badge-en.svg)](https://flathub.org/apps/details/io.github.brunoherbelin.Vimix)
 
+[:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
+
 Alternatives with slower release frequency:
 
     ~$ sudo apt install vimix
