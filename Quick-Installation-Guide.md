@@ -2,42 +2,46 @@
 
 ## Install
 
-Install from the snapstore:
+Recommended for latest releases:
+
+[![Get it from flathub](https://flathub.org/assets/badges/flathub-badge-en.svg)](https://flathub.org/apps/details/io.github.brunoherbelin.Vimix)
+
+Alternatives with slower release frequency:
+
+    ~$ sudo apt install vimix
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/vimix)
 
-Install from the command line:
 
-`~$ snap install vimix`
+## Install from Ubuntu Software app 
 
-Install from Ubuntu Software app (search for 'vimix'):
+Search for 'vimix' in the software explorer and choose the origin (Flathub, snap or Ubuntu) 
 
-<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
+<img width="500" alt="sofwareubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
 
-NB: you can choose to install the **latest/stable** or the **latest/edge** version.
 
-## Set permissions
+## Set App permissions
 
-<img width="400" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+<img width="400" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
 
 # Mac OSX
 
 ## Download
 
-Download package from [Github Releases](https://github.com/brunoherbelin/vimix/releases) page.
+Download latest package from [Github Releases](https://github.com/brunoherbelin/vimix/releases) page.
 
 ## Install
 
 Open the DMG package, agree to the license and drop the vimix app to your **Applications** folder
 
-<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg license.png">
+<img width="500" alt="osxlicense" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg license.png">
 
-<img width="400" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg.png">
+<img width="400" alt="osxdmg" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg.png">
 
 
 ## Set permissions
 
-<img width="300" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+<img width="300" alt="osxpermissions" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
 (Allow to accept)
