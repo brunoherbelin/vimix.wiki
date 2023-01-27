@@ -18,6 +18,8 @@ If the address pattern cannot be treated successfully, a warning messaged appear
 ***
 
 # Target a source
+
+## Several ways to identify the source target
  
 To target the source currently active, use the target `current` ([see next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target)).   
 To target a source by name, use the exact string of characters (case sensitive).    
@@ -160,6 +162,24 @@ When the target is able to identify a source by its name, by its index, or as th
 
 > Example; send `/vimix/0/sync` to request response bundle status of source 0. Works with source name and id.
 
+***
+
+# Target multiple sources
+
+All above attribute changes on one targeted source can also be applied to multiple sources with one single OSC message by targeting all sources, the current selection of sources, or a saved selection in player.
+
+## Target `all` sources
+
+The target `all` applies the attribute change to all sources in the session.   
+> Example; `/vimix/all/alpha f 0.0` sets alpha of all sources to 0% opacity     
+
+## Target a `selection` of sources
+
+The target `selection` applies the attribute change to currently selected sources in user interface (i.e. user selected).   
+> Example; `/vimix/selection/alpha f 0.0` sets alpha of selected sources to 0% opacity     
+
+The  target `selection` can be suffixed with `#` and a number to identify the selections stored in the Player. 
+> Example; `/vimix/selection#1/alpha f 0.0` sets alpha of all sources in the stored `selection #1` to 0% opacity     
 
 ***
 
