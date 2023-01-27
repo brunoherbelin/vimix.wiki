@@ -178,8 +178,8 @@ The target `all` applies the attribute change to all sources in the session.
 The target `selection` applies the attribute change to currently selected sources in user interface (i.e. user selected).   
 > Example; `/vimix/selection/alpha f 0.0` sets alpha of selected sources to 0% opacity     
 
-The  target `selection` can be suffixed with `#` and a number to identify the selections stored in the Player. 
-> Example; `/vimix/selection#1/alpha f 0.0` sets alpha of all sources in the stored `selection #1` to 0% opacity     
+The  target `selection` can be suffixed with `#` and a number to identify the selections stored in the [media Player](https://github.com/brunoherbelin/vimix/wiki/User-manual#media-player--control-playback-of-media). 
+> Example; `/vimix/selection#1/play` Plays all sources of the stored `selection #1`     
 
 ***
 
