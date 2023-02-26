@@ -26,6 +26,14 @@ Search for 'vimix' in the software explorer and choose the origin (Flathub, snap
 
 <img width="400" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
+## Troubleshoot
+
+### Q: vimix crashes on launch / does not launch
+A: Try to reset vimix settings by removing the config file:
+
+    rm -r ~/.config/vimix/
+
+
 
 # Mac OSX
 
@@ -47,3 +55,8 @@ Open the DMG package, agree to the license and drop the vimix app to your **Appl
 <img width="300" alt="osxpermissions" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
 (Allow to accept)
+
+
+
+
+
