@@ -23,12 +23,12 @@ If the address pattern cannot be treated successfully, a warning messaged appear
  
 To target the source currently active, use the target `current` ([see next section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target)).   
 To target a source by name, use the exact string of characters (case sensitive).    
-To target a source by index, use its position (index) in the left source panel (starting at 0).   
+To target a source by `#` + index, use its position (index) in the left source panel (starting at #0).   
 NB: If the name or the index are not valid, the call is ignored (an error message is logged).
 
 > Examples;   
 > `/vimix/SrcName/alpha f 1.0` sets alpha of the source named 'SrcName' to 100% opacity     
-> `/vimix/1/alpha f 1.0` sets alpha of the source at index 1 to 100% opacity     
+> `/vimix/#1/alpha f 1.0` sets alpha of the source at index #1 to 100% opacity     
 > `/vimix/current/alpha f 1.0` sets alpha of the current source to 100% opacity     
 
 ## Attributes to control a source
@@ -168,18 +168,18 @@ When the target is able to identify a source by its name, by its index, or as th
 
 All above attribute changes on one targeted source can also be applied to multiple sources with one single OSC message by targeting all sources, the current selection of sources, or a saved selection in player.
 
-## Target `all` sources
+## Target `all` or a `selection` of sources
 
 The target `all` applies the attribute change to all sources in the session.   
 > Example; `/vimix/all/alpha f 0.0` sets alpha of all sources to 0% opacity     
 
-## Target a `selection` of sources
-
 The target `selection` applies the attribute change to currently selected sources in user interface (i.e. user selected).   
 > Example; `/vimix/selection/alpha f 0.0` sets alpha of selected sources to 0% opacity     
 
-The  target `selection` can be suffixed with `#` and a number to identify the selections stored in the [media Player](https://github.com/brunoherbelin/vimix/wiki/User-manual#media-player--control-playback-of-media). 
-> Example; `/vimix/selection#1/play` Plays all sources of the stored `selection #1`     
+## Target a `batch#` of sources
+
+The  target `batch` suffixed with `#` and a number to identify the batch stored in the [media Player](https://github.com/brunoherbelin/vimix/wiki/User-manual#media-player--control-playback-of-media). 
+> Example; `/vimix/batch#1/play` Plays all sources of the stored `batch #1`     
 
 ***
 
