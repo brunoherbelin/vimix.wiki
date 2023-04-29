@@ -2,17 +2,15 @@
 
 ## Install
 
-Install flatpak:
+Install Flatpak:
 
-[![Get it from flathub](https://flathub.org/assets/badges/flathub-badge-i-en.svg)](https://flathub.org/apps/details/io.github.brunoherbelin.Vimix)
+<a href=https://flathub.org/apps/details/io.github.brunoherbelin.Vimix><img width="200" alt="Get vimix on flatpak" src="https://flathub.org/assets/badges/flathub-badge-i-en.svg"></a> [:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
 
     ~$ flatpak install flathub io.github.brunoherbelin.Vimix
 
-[:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
-
 Install Snap:
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/vimix)
+<a href=https://snapcraft.io/vimix><img width="200" alt="Get vimix on Snap store" src="https://snapcraft.io/static/images/badges/en/snap-store-white.svg"></a>
 
     ~$ snap install vimix
 
@@ -23,17 +21,16 @@ Install the Debian Ubuntu package (outdated):
 
 ## Install from Ubuntu Software app 
 
-Search for 'vimix' in the software explorer and choose the origin (Snap (left) or Flatpak (right)) .
+Search for 'vimix' in the software explorer and choose the origin, Snap (left) or Flatpak (right).
 
-<img width="500" alt="sofwareubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
+<img width="900" alt="sofwareubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
 
 
 ## Set App permissions
 
-
 For snap of deb packages, permissions are set in the system Settings (left). For Flatpak, install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) to adjust permissions (right):
 
-<img width="400" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+<img width="900" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
 NB: the snap does not allow to enable Shared Memory (if you need SHM, install deb or flatpak package, or compile from source).
 
