@@ -65,7 +65,7 @@ If the connection did not succeed, a timeout message will be displayed (possible
 
 # SRT with command line (gstreamer and ffmpeg)
 
-## Receive an SRT Stream from vimix 
+## Receive an SRT Stream from **vimix** 
 
 Given the `<ip>` of the machine running vimix (e.g. replace `<ip>` by 127.0.0.1 for testing on the same localhost), launch these commands to open a window receiving the SRT stream (see above to activate)
 
@@ -79,14 +79,16 @@ ffmpeg;
 
 ## Send an SRT Stream to vimix
 
+Examples sending test patterns to **vimix**
+
 gstreamer;
 
-    gst-launch-1.0 -v videotestsrc ! video/x-raw, height=360, width=640 ! videoconvert ! x264enc tune=zerolatency ! video/x-h264, profile=high ! mpegtsmux ! srtsink uri=srt://<ip>:7070
-    
+    gst-launch-1.0 -v videotestsrc ! video/x-raw, height=360, width=640 ! videoconvert ! x264enc tune=zerolatency ! video/x-h264, profile=high ! mpegtsmux ! srtsink localport=7070 mode=listener 
+
 
 ffmpeg;
 
-    ffmpeg -i ~/Videos/HD_test.mp4 -f h264 "srt://<ip>:7070?mode=listener&latency=200"
+    ffmpeg -i ~/Videos/HD_test.mp4 -an -c:v libx264 -f mpegts "srt://:7070?mode=listener&transtype=live&timeout=100000"
 
 
 # SRT Broadcast from a phone or a tablet
