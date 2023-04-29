@@ -113,8 +113,8 @@ Here is a quick HOWTO for **vimix**.
 ## Send SRT stream from OBS
 
  - In `Settings` of **OBS**, set 'Stream' to `Custom` Service, and set Server to `srt://<ip>:<port>?mode=listener` (e.g. `srt://127.0.0.1:port?mode=listener`)
- - Activate 'Start Streaming' in **OBS**
- - Create a `Connected` Source, with stream 'SRT Broadcaster'; set `<ip>` and `<port>` accordingly and press `Call` to create the source (see above).
+ - Activate `Start Streaming` in **OBS**
+ - Create a `Connected` Source in **vimix**, with stream 'SRT Broadcaster'; set `<ip>` and `<port>` and press `Call` to create the source (see above).
 
 # SRT Broadcast from a phone or a tablet
 
