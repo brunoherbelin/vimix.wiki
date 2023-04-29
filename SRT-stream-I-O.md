@@ -36,12 +36,13 @@ Only the callers have to know the IP of the machine streaming a video;
 
 ## SRT Broadcast vimix Output 
 
-To activate SRT Broadcast of **vimix** output, select the menu `Stream` of the Output window and choose `Broadcast SRT`;
+To activate SRT Broadcast of **vimix**, select the menu `Stream` of the Display window and choose `SRT Broadcast`;
 
 ![SRT Broadcast vimix](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%201.png)
 
-You can configure the network `Port` for SRT Broadcasting in the `Settings` panel.
-> TIP: mouse over the icon on the left of the Port field to show a tooltip with the full SRT URL of **vimix**.
+> TIP: mouse over the icon on the SRT Active Stream to show a tooltip with the full SRT URL of **vimix**; clic to copy URL to clipboard.
+
+You can configure the network `Port` for SRT Broadcasting in the `Settings` panel;
 
 ![SRT Broadcast options](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%202.png)
 
@@ -61,6 +62,32 @@ If the connection succeeded, clic `Create` to add the source into **vimix**:
 ![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%203.png)
 
 If the connection did not succeed, a timeout message will be displayed (possible causes: the listener can be offline, the IP is wrong or the Port is incorrect).
+
+# SRT with command line (gstreamer and ffmpeg)
+
+## Receive an SRT Stream from vimix 
+
+Given the `<ip>` of the machine running vimix (e.g. replace `<ip>` by 127.0.0.1 for testing on the same localhost), launch these commands to open a window receiving the SRT stream (see above to activate)
+
+gstreamer;
+
+    gst-launch-1.0 srtsrc uri=srt://<ip>:7070 ! decodebin ! videoconvert ! autovideosink
+
+ffmpeg;
+
+    ffplay -i "srt://<ip>:7070?mode=caller&latency=200"
+
+## Send an SRT Stream to vimix
+
+gstreamer;
+
+    gst-launch-1.0 -v videotestsrc ! video/x-raw, height=360, width=640 ! videoconvert ! x264enc tune=zerolatency ! video/x-h264, profile=high ! mpegtsmux ! srtsink uri=srt://<ip>:7070
+    
+
+ffmpeg;
+
+    ffmpeg -i ~/Videos/HD_test.mp4 -f h264 "srt://<ip>:7070?mode=listener&latency=200"
+
 
 # SRT Broadcast from a phone or a tablet
 
