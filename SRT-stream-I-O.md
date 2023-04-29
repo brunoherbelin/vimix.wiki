@@ -10,6 +10,8 @@ There are several open / free resources to send and receive SRT streams. Here ar
 * [Softvelum](https://softvelum.com/srt/); player, camera broadcaster, and screencaster (well [documented](https://softvelum.com/larix/docs/)).
 * [Haivision](https://www.haivision.com/products/player-set-top-boxes/); Haivision PlayPro allows both streaming and playing in a single app.
 
+The [SRT Cookbook](https://srtlab.github.io/srt-cookbook/index.html) gives more info.
+
 ## Caller and Listener
 
 [The Caller-Listener Handshake](https://github.com/Haivision/srt/blob/master/docs/features/handshake.md#the-caller-listener-handshake) defines how two processes agree to establish an SRT connection; the Caller is the Initiator of the connection, and the Listener is the Responder. Caller and Listener roles are independent of the direction of streaming, i.e. the sender of a video (streamer) could be Caller or Listener, depending on the established roles.
@@ -88,7 +90,13 @@ gstreamer;
 
 ffmpeg;
 
-    ffmpeg -i ~/Videos/HD_test.mp4 -an -c:v libx264 -f mpegts "srt://:7070?mode=listener&transtype=live&timeout=100000"
+    for i in {1..2}; do ffmpeg -f lavfi -re -i smptebars=duration=600:size=1280x720:rate=30 -c:v libx264 -f mpegts "srt://:7070?mode=listener&transtype=live"; done
+
+_Note: the `for i in {1..2};`  is a hack to run the ffmpeg command twice in a row; vimix indeed first launches a query SRT stream to get the resolution and options, and secondly launches the creation of the source with the obtained parameters._
+
+Play a video indefinitely (`stream_loop`)
+
+    for i in {1..2}; do ffmpeg -stream_loop -1 -i ~/Videos/test.mp4 -an -c:v libx264 -f mpegts "srt://:7070?mode=listener&transtype=live"; done
 
 
 # SRT Broadcast from a phone or a tablet
