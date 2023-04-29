@@ -100,7 +100,7 @@ Play a video indefinitely (`stream_loop`)
 
 # SRT in OBS studio
 
-The [SRT Cookbook explains in details how to setup SRT in OBS](https://obsproject.com/wiki/Streaming-With-SRT-Or-RIST-Protocols). 
+The [OBS documentation explains in details how to setup SRT](https://obsproject.com/wiki/Streaming-With-SRT-Or-RIST-Protocols). 
 Here is a quick HOWTO for **vimix**.
 
 ## Receive vimix SRT stream in OBS
