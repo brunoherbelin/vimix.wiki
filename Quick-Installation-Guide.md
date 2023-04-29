@@ -2,23 +2,28 @@
 
 ## Install
 
-Install flatpak (recommended for latest releases):
+Install flatpak:
 
-[![Get it from flathub](https://flathub.org/assets/badges/flathub-badge-en.svg)](https://flathub.org/apps/details/io.github.brunoherbelin.Vimix)
+[![Get it from flathub](https://flathub.org/assets/badges/flathub-badge-i-en.svg)](https://flathub.org/apps/details/io.github.brunoherbelin.Vimix)
 
     ~$ flatpak install flathub io.github.brunoherbelin.Vimix
 
 [:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
 
-Install Snap (should also be up to date):
+Install Snap:
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/vimix)
 
+    ~$ snap install vimix
+
+Install the Debian Ubuntu package (outdated):
+
     ~$ sudo apt install vimix
+
 
 ## Install from Ubuntu Software app 
 
-Search for 'vimix' in the software explorer and choose the origin (Flathub, snap or Ubuntu) 
+Search for 'vimix' in the software explorer and choose the origin (Snap (left) or Flatpak (right)) .
 
 <img width="500" alt="sofwareubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
 
@@ -26,7 +31,7 @@ Search for 'vimix' in the software explorer and choose the origin (Flathub, snap
 ## Set App permissions
 
 
-For snap of deb packages, permissions are set in the central Settings, e.g. for Ubuntu :
+For snap of deb packages, permissions are set in the system Settings (left). For Flatpak, install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) to adjust permissions (right):
 
 <img width="400" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
 
