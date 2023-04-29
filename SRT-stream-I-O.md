@@ -98,6 +98,23 @@ Play a video indefinitely (`stream_loop`)
 
     for i in {1..2}; do ffmpeg -stream_loop -1 -i ~/Videos/test.mp4 -an -c:v libx264 -f mpegts "srt://:7070?mode=listener&transtype=live"; done
 
+# SRT in OBS studio
+
+The [SRT Cookbook explains in details how to setup SRT in OBS](https://obsproject.com/wiki/Streaming-With-SRT-Or-RIST-Protocols). 
+Here is a quick HOWTO for **vimix**.
+
+## Receive vimix SRT stream in OBS
+
+ - Activate 'SRT Broadcast' in **vimix**
+ - Create a `Media Source` in **OBS** and uncheck 'Local File'. 
+ - In the `Input` field, enter the SRT url in the form `srt://<ip>:<port>`, e.g. `srt://127.0.0.1:7070` 
+ - `Input format` should automatically set to 'mpegts' (you can set to this value in case it doesn't).
+
+## Send SRT stream from OBS
+
+ - In `Settings` of **OBS**, set 'Stream' to `Custom` Service, and set Server to `srt://<ip>:<port>?mode=listener` (e.g. `srt://127.0.0.1:port?mode=listener`)
+ - Activate 'Start Streaming' in **OBS**
+ - Create a `Connected` Source, with stream 'SRT Broadcaster'; set `<ip>` and `<port>` accordingly and press `Call` to create the source (see above).
 
 # SRT Broadcast from a phone or a tablet
 
