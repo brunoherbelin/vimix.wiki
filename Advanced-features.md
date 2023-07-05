@@ -1,4 +1,4 @@
-# Share vimix on local network
+# Share vimix on local network (or in same machine)
 
 When connected to a local network, all instances of **vimix** can communicate together, e.g., streaming their output to another **vimix** running on another computer.
 
@@ -9,13 +9,39 @@ To allow streaming of the output to other **vimix**, enable `Share on local netw
 ![Screenshot-stream-out](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png)
 
 To receive the stream into another **vimix**, create a `Connected` source and select the name of the **vimix** stream
-> TIP: if the connection is lost, clic `Reconnect` on the source panel.
 
 ![Screenshot-stream-open](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
 
 If you try to create a connected source but the distant **vimix** did not enable sharing on local network, a warning will indicate to do so: 
 
 <img width="500" alt="Screenshot-stream-confirm" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
+
+## Receive a vimix stream with gstreamer  (command line)
+
+Instead of connecting from another instance of vimix, you can request a stream to vimix using the command line (or a script) by doing the following:
+
+1. Prepare to receive an UDP stream on a given port, e.g. port=9000
+    
+If vimix settings' P2P codec is JPEG:
+
+       gst-launch-1.0 udpsrc port=9000 caps="application/x-rtp,media=(string)video,encoding-name=(string)JPEG" ! rtpjpegdepay ! queue ! decodebin ! videoconvert ! autovideosink
+    
+If vimix settings' P2P codec is H264:
+
+       gst-launch-1.0 udpsrc port=9000 caps="application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H264" ! rtph264depay ! h264parse ! queue ! decodebin ! videoconvert ! autovideosin
+
+2. Send an OSC request to vimix with the `peertopeer` target and by indicating the port
+
+You can e.g. use the oscsend command from the [Lightweight OSC library](https://liblo.sourceforge.io/):
+
+       oscsend 127.0.0.1 7000 /vimix/peertopeer/request i 9000
+
+This launches the streaming of vimix output to the `gst-launch-1.0` receiver. 
+
+To end the streaming, send the OSC request to disconnect:
+
+       oscsend 127.0.0.1 7000 /vimix/peertopeer/disconnect i 9000
+
 
 ## Permissions of network I/O is required in your system
 
