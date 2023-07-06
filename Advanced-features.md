@@ -42,6 +42,7 @@ To end the streaming, send the OSC request to disconnect:
 
        oscsend 127.0.0.1 7000 /vimix/peertopeer/disconnect i 9000
 
+To automate the connection to vimix, you can use this [small bash script](https://github.com/brunoherbelin/vimix/blob/master/rsc/osc/vimix_connect.sh) (MacOS and Linux).
 
 ## Permissions of network I/O is required in your system
 
