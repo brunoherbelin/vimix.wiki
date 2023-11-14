@@ -154,9 +154,13 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
 > Example; send `/vimix/current/threshold ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach threshold.
 
+**`reload` : Reloads the source (e.g., reloads video file of a Media source)**
+
+> Example; send `/vimix/#0/reload` to trigger the reloading of source at index `#0`.
+
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
-> Example; send `/vimix/0/sync` to request response bundle status of source 0. Works with source name and id.
+> Example; send `/vimix/#0/sync` to request response bundle status of source at index `#0`. 
 
 ## Attributes to control different types of sources
 
@@ -172,7 +176,6 @@ When the target is able to identify a source by its name, by its index, or as th
 
 > _Mandatory argument_ : the string value sets the text to display of a Text source. If the source is not text, nothing happens.    
 > Example; send `/vimix/current/contents s "hello"` to set the text of the current text source.   
-
 
 ***
 
