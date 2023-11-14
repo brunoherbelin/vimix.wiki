@@ -118,10 +118,6 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory argument_ : the value is used to decide to lock ( > 0.5) or unlock (<0.5) the source.   
 > Example; send `/vimix/current/lock f 0.0` to unlock the current source.
 
-**`seek` : Set target position in a video (Media source only)**
-
-> _Mandatory argument_ : the value sets the target time to seek to in a video. If the source cannot seek, nothing happens. 
-> Example; send `/vimix/current/seek f 0.5` to seek to frame at t=50% of the video duration.
 
 **`brightness` : Set the brightness of the source (if color correction enabled)**
 
@@ -161,6 +157,22 @@ When the target is able to identify a source by its name, by its index, or as th
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
 > Example; send `/vimix/0/sync` to request response bundle status of source 0. Works with source name and id.
+
+## Attributes to control different types of sources
+
+**`seek` : Set target position in a video : Media source only**
+
+> _Mandatory argument_ : the value sets the target time to seek to in a video. If the source cannot seek, nothing happens.   
+> - Time as percentage of duration: float [0..1]    
+> Example; send `/vimix/current/seek f 0.5` to seek to frame at t=50% of the video duration of the current media source.    
+> - Time as Hours minutes seconds mili-seconds: 4 integers    
+> Example; send `/vimix/current/seek iiii 0 2 34 56` to seek to frame at t = 0 hours 2 min 34 second and 56 milisecond.    
+
+**`contents` : Set text contents : Text source only**
+
+> _Mandatory argument_ : the string value sets the text to display of a Text source. If the source is not text, nothing happens.    
+> Example; send `/vimix/current/contents s "hello"` to set the text of the current text source.   
+
 
 ***
 
