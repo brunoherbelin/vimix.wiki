@@ -167,12 +167,24 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
 > Example; send `/vimix/current/hue ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to go through all hue.
 
+**`posterize` : Set the color posterization level of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value sets the number of colors used to render the image, between 1 and 256, 0 to disable.  
+> Example; send `/vimix/current/posterize f 12` to set a posterization in 12 colors.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/posterize ff 256 1000.0` triggers a 1000 ms (1 second) animation to reach 256 colors.
+
 **`threshold` : Set the threshold of the source (if color correction enabled)**
 
 > _Mandatory argument_ : the value is used to set the source threshold between 0.0 (disabled) and 1.0.    
 > Example; send `/vimix/current/threshold f 0.5` to set threshold.    
 > _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
 > Example; send `/vimix/current/threshold ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach threshold.
+
+**`invert` : Set the color invert mode of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source invert mode; 0 for None, 1 for RGB invert and 2 for luminance invert   
+> Example; send `/vimix/current/invert f 1` to set RGB color inversion.    
 
 **`reload` : Reloads the source (e.g., reloads video file of a Media source)**
 
@@ -183,6 +195,13 @@ When the target is able to identify a source by its name, by its index, or as th
 > Example; send `/vimix/#0/sync` to request response bundle status of source at index `#0`. 
 
 ## Attributes to control different types of sources
+
+**`speed` : Set the playing speed of the source : Media source only**
+
+> _Mandatory argument_ : the value is used to set the source play speed between 0.1 and 10.0.    
+> Example; send `/vimix/current/speed f 2.0` to set play speed to x2 for current source.  
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/speed ff 5.0 1000.0` triggers a 1000 ms (1 second) animation to reach play speed.
 
 **`seek` : Set target position in a video : Media source only**
 
