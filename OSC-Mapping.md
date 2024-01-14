@@ -1,4 +1,4 @@
-# OSC and MIDI mapping with Chataigne
+# MIDI to OSC mapping with Chataigne
 
 [Chataigne](https://benjamin.kuperberg.fr/chataigne) is a powerful software for controlling and synchronizing events for shows, interactive installations or prototyping. It can for example create mapping between MIDI and OSC messages for vimix.
 
@@ -8,7 +8,7 @@ Thanks to [Lupin3rd](https://github.com/lupin3rd) for developing a [vimix module
 
 
 
-# OSC and MIDI mapping with MidiMonster
+# MIDI to OSC mapping with MidiMonster
 
 [Midimonster](https://midimonster.net/) is an universal control and translation tool for most show control protocols, allowing to map several inputs to OSC messages for vimix.
 
