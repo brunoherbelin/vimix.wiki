@@ -1,8 +1,74 @@
 # OSC and MIDI mapping with Chataigne
 
+[Chataigne](https://benjamin.kuperberg.fr/chataigne) is a powerful software for controlling and synchronizing events for shows, interactive installations or prototyping. It can for example create mapping between MIDI and OSC messages for vimix.
+
+Thanks to [Lupin3rd](https://github.com/lupin3rd) for developing a [vimix module](https://github.com/lupin3rd/vimix-chataigne-module) for Chataigne. See demo:
+
+[![image](https://github.com/brunoherbelin/vimix/assets/60393189/7557b739-b15b-48b7-aa48-970ae14e6943)](https://www.youtube.com/watch?v=gfelSTZ6fpg)
 
 
 
+# OSC and MIDI mapping with MidiMonster
 
-# OSC and MIDI mapping with 
+[Midimonster](https://midimonster.net/) is an universal control and translation tool for most show control protocols, allowing to map several inputs to OSC messages for vimix.
+
+Thanks to [RKelln](https://github.com/RKelln) for sharing a Midimonster configuration file for working with an APC40 MKII (see [issue #62](https://github.com/brunoherbelin/vimix/issues/62))
+
+```
+; MIDI to OSC for vimix
+
+[backend midi]
+name = MIDIMonster
+detect = on
+
+[backend osc]
+;detect = on
+
+[osc vimix]
+bind = * 7001
+dest = 127.0.0.1 7000
+root = /vimix
+
+; Pre-declare the values so the range mapping is correct
+/*/play = f 0.0 1.0
+/*/pause = f 0.0 1.0
+/*/alpha = f 0.0 1.0
+/*/tranparency = f 0.0 1.0
+/*/loom = f 0.0 1.0
+/*/position = ff 0.0 1.0 0.0 1.0
+/*/grab = ff 0.0 1.0 0.0 1.0
+/*/size = ff 0.0 1.0 0.0 1.0
+/*/resize = ff 0.0 1.0 0.0 1.0
+/*/angle = f 0.0 1.0
+/*/depth = f 0.0 12.0
+/*/lock = f 0.0 1.0
+/*/brightness = f -1.0 1.0
+/*/contrast = f -1.0 1.0
+/*/saturation = f -1.0 1.0
+/*/hue = f 0.0 1.0
+/*/threshold = f 0.0 1.0
+/output/fading = f 1.0 0.0
+/output/enable = f 0.0 1.0
+/output/disable = f 0.0 1.0
+/output/fade* = f 0.0 1.0
+
+[midi APC40]
+read = APC40 mkII
+write = APC40 mkII
+
+[map]
+
+; bottom faders to source alpha
+APC40.ch{0..7}.cc7 > vimix./{0..7}/alpha
+
+; master fader => output fading
+APC40.ch0.cc14 > vimix./output/fading
+
+; top knobs
+; APC40.ch0.cc{48..55} > 
+
+; device control knobs (right side)
+; APC40.ch0.cc{16..23} > 
+```
+
 
