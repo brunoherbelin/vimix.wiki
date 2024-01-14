@@ -12,7 +12,7 @@ Thanks to [Lupin3rd](https://github.com/lupin3rd) for developing a [vimix module
 
 [Midimonster](https://midimonster.net/) is an universal control and translation tool for most show control protocols, allowing to map several inputs to OSC messages for vimix.
 
-Thanks to [RKelln](https://github.com/RKelln) for sharing a Midimonster configuration file for working with an APC40 MKII (see [issue #62](https://github.com/brunoherbelin/vimix/issues/62))
+Thanks to [RKelln](https://github.com/RKelln) for sharing an example Midimonster configuration file working with an APC40 MKII (see [issue #62](https://github.com/brunoherbelin/vimix/issues/62))
 
 ```
 ; MIDI to OSC for vimix
