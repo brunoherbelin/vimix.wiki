@@ -119,6 +119,26 @@ When the target is able to identify a source by its name, by its index, or as th
 > Example; send `/vimix/current/lock f 0.0` to unlock the current source.
 
 
+**`correction` : Enable/Disable color correction of the source**
+
+> _Mandatory argument_ : the value is used to decide to enable ( > 0.5) or disable (<0.5) the color correction of the source.   
+> Example; send `/vimix/current/corection f 0.0` to disable color correction of the current source.
+
+**`color` : Set the gamma color of the source (if color correction enabled)**
+
+> _Mandatory argument_ : 3 values are used to set the source RGB gamma color.    
+> Example; send `/vimix/current/color fff 0.0 0.0 1.0` to set gamma color to blue.    
+> _Optional argument_ : a 4th value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/gamma ffff 0 0 1 1000` triggers a 1000 ms (1 second) animation to reach blue gamma color.
+
+
+**`gamma` : Set the gamma of the source (if color correction enabled)**
+
+> _Mandatory argument_ : the value is used to set the source gamma between -1.0 and +1.0.    
+> Example; send `/vimix/current/gamma f 1.0` to set gamma to maximum.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; send `/vimix/current/gamma ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to reach maximum gamma.
+
 **`brightness` : Set the brightness of the source (if color correction enabled)**
 
 > _Mandatory argument_ : the value is used to set the source brightness between -1.0 and +1.0.    
@@ -147,7 +167,7 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
 > Example; send `/vimix/current/hue ff 1.0 1000.0` triggers a 1000 ms (1 second) animation to go through all hue.
 
-**`threshold` : Set the brightness of the source (if color correction enabled)**
+**`threshold` : Set the threshold of the source (if color correction enabled)**
 
 > _Mandatory argument_ : the value is used to set the source threshold between 0.0 (disabled) and 1.0.    
 > Example; send `/vimix/current/threshold f 0.5` to set threshold.    
@@ -176,6 +196,7 @@ When the target is able to identify a source by its name, by its index, or as th
 
 > _Mandatory argument_ : the string value sets the text to display of a Text source. If the source is not text, nothing happens.    
 > Example; send `/vimix/current/contents s "hello"` to set the text of the current text source.   
+> NB; text can be empty
 
 ***
 
