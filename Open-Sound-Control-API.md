@@ -42,7 +42,7 @@ When the target is able to identify a source by its name, by its index, or as th
 
 **`pause` : Set source to Pause**
 
-> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source.   
+> _Optional argument_ : if a value is passed, it is considered as `true` (>0.5) or `false` (<0.5) to pause or play the source. It is simply the logical opposite of `play`, provided for convenience.  
 > Example; send `/vimix/current/pause` to set the source to pause, `/vimix/current/pause f 0.0` set the source to play.
 
 **`replay` : Restart the source to its beginning**
@@ -51,13 +51,15 @@ When the target is able to identify a source by its name, by its index, or as th
 
 **`alpha` : Set the opacity of the source (Mixing view)**
 
-> _Mandatory argument_ : the value is used to set the source opacity between visible (1.0) and transparent (0.0).    
-> Example; send `/vimix/current/alpha f 0.3` to set source opacity to 30% (70% transparent).
+> _Mandatory argument_ : the value [-1 +1] is used to set the source opacity in the mixing circle. For values between 0.0 (transparent) and 1.0 (visible), the source is inside the mixing circle. For negative values, the source is outside the mixing circle (transparent) and can be deactivated if outside of mixing area.      
+> Example; send `/vimix/current/alpha f 0.3` to set source opacity to 30% (70% transparency).       
+> Example; send `/vimix/current/alpha f -1.0` to place the source outside of mixing area where it will be deactivated.      
 
 **`tranparency` : Set the transparency of the source (Mixing view)**
 
-> _Mandatory argument_ : the value is used to set the source transparency between transparent (1.0) and visible (0.0).     
-> Example; send `/vimix/current/transparency f 0.3` to set source transparency to 30% (70% opacity).
+> _Mandatory argument_ : the value [0 2] is used to set the source transparency. For values between 0.0 (visible) and 1.0 (transparent), the source is inside the mixing circle. For values above 1.0, the source is outside the mixing circle (transparent) and can be deactivated if outside of mixing area. It is the logical opposite of `alpha`, provided for convenience.        
+> Example; send `/vimix/current/transparency f 0.3` to set source transparency to 30% (70% alpha).       
+> Example; send `/vimix/current/transparency f 2.0` to place the source outside of mixing area where it will be deactivated.     
 
 **`loom` : Change the alpha of the source (Mixing view)**
 
