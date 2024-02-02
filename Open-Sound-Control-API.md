@@ -208,8 +208,8 @@ When the target is able to identify a source by its name, by its index, or as th
 **`seek` : Set target position in a video : Media source only**
 
 > _Mandatory argument_ : the value sets the target time to seek to in a video. If the source cannot seek, nothing happens.   
-> - Time as percentage of duration: float [0..1]    
-> Example; send `/vimix/current/seek f 0.5` to seek to frame at t=50% of the video duration of the current media source.    
+> - Time as percentage of pay duration: float [0..1]    
+> Example; send `/vimix/current/seek f 0.5` to seek to frame at t=50% of the segments duration of the current media source (i.e. from 0% to 100% of the actual playing duration, discarding the cut segments).    
 > - Time as Hours minutes seconds mili-seconds: 4 integers    
 > Example; send `/vimix/current/seek iiii 0 2 34 56` to seek to frame at t = 0 hours 2 min 34 second and 56 milisecond.    
 
