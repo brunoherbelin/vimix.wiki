@@ -450,31 +450,31 @@ To add a translation, you should enter an `<osc>` XML node containing 2 nodes: `
 	<!--LittleOSC translations -->
 	<osc>
 	    <from>/1/push1</from>
-	    <to>/vimix/0/alpha</to>
+	    <to>/vimix/#0/alpha</to>
 	</osc>
 	<osc>
 	    <from>/1/push2</from>
-	    <to>/vimix/1/alpha</to>
+	    <to>/vimix/#1/alpha</to>
 	</osc>
 	<osc>
 	    <from>/1/push3</from>
-	    <to>/vimix/2/alpha</to>
+	    <to>/vimix/#2/alpha</to>
 	</osc>
 	<osc>
 	    <from>/1/push4</from>
-	    <to>/vimix/3/alpha</to>
+	    <to>/vimix/#3/alpha</to>
 	</osc>
 
 > Example 2: Download and install [MIEM Play](https://miem.laras.be/controller/) ([Android](https://play.google.com/store/apps/details?id=com.gwendallv.miemcontroller), [iOS](https://apps.apple.com/fr/app/miem-play/id1451086567)). Run it and set the IP Address and Port to target __vimix__ host.
 > Using the default session configuration of the app, the following translations will allow controlling source 0 to 5 in __vimix__.  
 
 	<?xml version="1.0" encoding="UTF-8"?>
-	<osc> <from>/miem/1</from> <to>/vimix/0/alpha</to> </osc>
-	<osc> <from>/miem/2</from> <to>/vimix/1/alpha</to> </osc>
-	<osc> <from>/miem/3</from> <to>/vimix/2/alpha</to> </osc>
-	<osc> <from>/miem/4</from> <to>/vimix/3/alpha</to> </osc>
-	<osc> <from>/miem/5</from> <to>/vimix/4/alpha</to> </osc>
-	<osc> <from>/miem/6</from> <to>/vimix/5/alpha</to> </osc>
+	<osc> <from>/miem/1</from> <to>/vimix/#0/alpha</to> </osc>
+	<osc> <from>/miem/2</from> <to>/vimix/#1/alpha</to> </osc>
+	<osc> <from>/miem/3</from> <to>/vimix/#2/alpha</to> </osc>
+	<osc> <from>/miem/4</from> <to>/vimix/#3/alpha</to> </osc>
+	<osc> <from>/miem/5</from> <to>/vimix/#4/alpha</to> </osc>
+	<osc> <from>/miem/6</from> <to>/vimix/#5/alpha</to> </osc>
 	<osc> <from>/voice</from> <to>/vimix/info/ignore</to> </osc>
 	<osc> <from>/drums</from> <to>/vimix/info/ignore</to> </osc>
 	<osc> <from>/lights</from> <to>/vimix/info/ignore</to> </osc>
@@ -565,7 +565,7 @@ Install package liblo-tools from the [Lightweight OSC library](https://liblo.sou
 
 > Example: sending osc message to vimix on the same machine to change alpha of first source
 
-    oscsend localhost 7000 /vimix/0/alpha f 0
+    oscsend localhost 7000 /vimix/#0/alpha f 0
 
 > Example: request sync of sources and read data sent by vimix
 >    
@@ -577,11 +577,11 @@ Install package liblo-tools from the [Lightweight OSC library](https://liblo.sou
 
     ~$ oscdump 7001
     e575a8c5.ea38971f /vimix/current/0 f 0.000000
-    e575a8c5.ea38971f /vimix/0/alpha f 0.000000
+    e575a8c5.ea38971f /vimix/#0/alpha f 0.000000
     e575a8c5.ea38971f /vimix/current/1 f 0.000000
-    e575a8c5.ea38971f /vimix/1/alpha f 0.000000
+    e575a8c5.ea38971f /vimix/#1/alpha f 0.000000
     e575a8c5.ea38971f /vimix/current/2 f 0.000000
-    e575a8c5.ea38971f /vimix/2/alpha f 0.000000
+    e575a8c5.ea38971f /vimix/#2/alpha f 0.000000
     e575a8c5.ea3cd9a4 /vimix/current/name s ""
     e575a8c5.ea3cd9a4 /vimix/current/lock f 0.000000
     e575a8c5.ea3cd9a4 /vimix/current/play f 0.000000
