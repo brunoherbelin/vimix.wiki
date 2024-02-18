@@ -219,6 +219,28 @@ When the target is able to identify a source by its name, by its index, or as th
 > Example; send `/vimix/current/contents s "hello"` to set the text of the current text source.   
 > NB; text can be empty
 
+**`filter` : Set Filter : Clone source only**
+
+> _Mandatory argument_ : a string `s` sets the filter to use, by name. If the source is not text, nothing happens.    
+> The valid filters are: `none`, `delay`, `resample`, `blur`, `sharpen`, `smooth`, `edge`, `alpha`, `custom`.     
+> Example; send `/vimix/current/filter s blur` to set the filter of the current source, assuming it is a clone source.   
+
+> _Optional arguments_ : 
+>
+> 1. a second string `s` sets the method or type of algorithm of the filter, as listed in the user interface.
+> 2. a value `f` sets the main value associated to the filter, as listed in the user interface.  
+> 3. a second value `f` defines the duration, in miliseconds, of the animation to reach the previous value.  
+>  
+> Example; send `/vimix/current/filter ss blur gaussian` sets the filter to `blur` with method `gaussian` with default value.        
+> Or send `/vimix/current/filter ssff blur gaussian 1.0 1000` to set the filter to `blur` with method `gaussian` and to trigger a 1000 ms (1 second) animation to reach value of 1.0 (the blur radius in this case). 
+>
+> _Using the `Nil` argument_ : 
+> 
+> a type `N` can replace an argument type in the argument list, allowing to skip this argument.    
+> Example; sending `/vimix/current/filter NNf 0.7` will set the filter value to 0.7 without changing the filter type and method.      
+> Or send `/vimix/current/filter Ns gaussian` to only set the method to "gaussian", assuming it will be meaningful for the current filter (i.e. works only for a "blur" filter).
+
+
 ***
 
 # Target multiple sources
