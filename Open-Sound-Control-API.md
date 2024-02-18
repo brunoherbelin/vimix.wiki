@@ -70,6 +70,7 @@ _NB: only latest version of *vimix* supports all attributes._
 
 > _Mandatory argument_ : the value is used to indicate the speed (amplitude) of the change of alpha to apply.  
 > Example; send `/vimix/current/loom f 1.0` to increase the alpha by 1.0 per second (at 60Hz, that makes 1/60th of change per frame)
+> _Optional argument_ : a second value defines the duration, in miliseconds, of a looming animation.    
 
 **`position` : Set the position of the source (Geometry view)**
 
@@ -128,7 +129,11 @@ _NB: only latest version of *vimix* supports all attributes._
 **`depth` : Set the depth of the source (Layer view)**
 
 > _Mandatory argument_ : the value is used to set the source depth, its position in the Layers View between 0.0 (back) and 12.0 (front).    
-> Example; send `/vimix/current/depth f 6.0` to set source depth to 6.0 (middle of the workspace).
+> Example; send `/vimix/current/depth f 6.0` to set source depth to 6.0 (middle of the workspace).     
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
+> Example; `/vimix/current/depth ff 2.0 500.0` triggers a 500 ms (0.5 second) animation to reach depth 2.0.
+>
+> Nota Bene: depth < 2.0 is in background, depth > 10.0 is in foreground, else is in workspace
 
 **`lock` : Lock/unlock the source**
 
