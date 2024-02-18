@@ -33,7 +33,8 @@ NB: If the name or the index are not valid, the call is ignored (an error messag
 
 ## Attributes to control a source
 
-When the target is able to identify a source by its name, by its index, or as the `current` active source, the following attributes are used to modify it.   
+When the target is able to identify a source by its name, by its index, or as the `current` active source, the following attributes are used to modify it.    
+_NB: only latest version of *vimix* supports all attributes._     
 
 **`play` : Set source to Play**
 
@@ -84,7 +85,8 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory arguments_ : two floats `ff` are used to indicate the speed (direction and amplitude) of movement to move the source in the Geometry View    
 > Example; send `/vimix/current/grab ff 1.0 1.0` to grab the source towards the upper right (+1 in x and +1 in y).    
 > To change only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.     
-> Example; send `/vimix/current/grab Nf 1.0` to grab in the Y direction without affecting X.
+> Example; send `/vimix/current/grab Nf 1.0` to grab in the Y direction without affecting X.    
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation during which the source is grabbed.    
 
 **`size` : Set the size of the source (Geometry view)**
 
@@ -92,7 +94,7 @@ When the target is able to identify a source by its name, by its index, or as th
 > Example; send `/vimix/current/size ff 1.0 1.0` to set the source width and height to a square    
 > To set only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.    
 > Example; send `/vimix/current/size Nf 1.0` to set the height to 1.0 without affecting the width.     
-> _Optional argument_ : a third value defines the duration, in miliseconds, of the animation to reach the given size.    
+> _Optional argument_ : a third value defines the duration, in miliseconds, of the animation to reach the given size.     
 > Example; `/vimix/current/size fff 1 1 1000` triggers a 1000 ms (1 second) animation to restore original source scale.
 
 **`resize` : Change the size of the source (Geometry view)**
@@ -102,6 +104,7 @@ When the target is able to identify a source by its name, by its index, or as th
 > `/vimix/current/resize ff -1.0 -1.0` to reduce the source width and height.    
 > To change only one coordinate (x OR y), set one type to Nil `N` in the OSC argument list.    
 > Example; send `/vimix/current/resize Nf 1.0` to enlarge the height without affecting the width.     
+> _Optional argument_ : a second value defines the duration, in miliseconds, of the animation during which the source is resized.  
 
 **`angle` : Set the angle of the source (Geometry view)**
 
@@ -215,7 +218,14 @@ When the target is able to identify a source by its name, by its index, or as th
 > _Mandatory argument_ : the value is used to set the source play speed between 0.1 and 10.0.    
 > Example; send `/vimix/current/speed f 2.0` to set play speed to x2 for current source.  
 > _Optional argument_ : a second value defines the duration, in miliseconds, of the animation to reach the given value.    
-> Example; send `/vimix/current/speed ff 5.0 1000.0` triggers a 1000 ms (1 second) animation to reach play speed.
+> Example; `/vimix/current/speed ff 5.0 1000.0` triggers a 1000 ms (1 second) animation to reach play speed.
+
+**`ffwd` : Fast-forward playing the source : Media source only**
+
+> _Mandatory argument_ : the value is used to set the duration of the fast-forward jump, in milisecond.    
+> Example; send `/vimix/current/ffwd f 500` to fast-forward jump by 500 milisecond.  
+> _Optional argument_ : a second value defines the duration, in miliseconds, during which the fast forward is applied.    
+> Example; `/vimix/current/ffwd ff 50 1000` triggers a fast-forward play with 50ms jumps during 1000 ms (1 second).
 
 **`seek` : Set target position in a video : Media source only**
 
