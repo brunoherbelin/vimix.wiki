@@ -274,7 +274,7 @@ _NB: only latest version of *vimix* supports all attributes._
 >  - `blur` : method can be `gaussian`, `scattered`, `opening`, `closing` and `fast`. The value argument corresponds to the _Radius_ parameter of the blur (except `fast` which ignores it). 
 >  - `sharpen` : method can be `unsharp`, `convolution`, `edge`, `white` and `black`. The value argument corresponds to the _Amount_ or _Radius_ parameter of the sharpen method, depending on the case. 
 >  - `smooth` : method can be `bilateral`, `kuwahara`, `opening`, `closing`, `erosion`, `dilation`, `denoise`, `noise` and `grain`. The value argument corresponds to the _Factor_, _Radius_ or _Amount_ parameter of the smoothing or noise effect, depending on the case. 
->  - `edge` : method can be `sobel`, `freichen`, `edge`  and `contour`. The value argument corresponds to the _Factor_ or _Threshold_ parameter of the edge detection method, depending on the case. 
+>  - `edge` : method can be `sobel`, `freichen`, `thresholding`  and `contour`. The value argument corresponds to the _Factor_ or _Threshold_ parameter of the edge detection method, depending on the case. 
 >  - `alpha` : method can be `chromakey`, `lumakey` and `fill`. The value argument corresponds to the _Tolerance_ parameter of the keying method, ignored for alpha filling filter.
 >  - `custom` : second `s` argument is considered as a filename containing a GLSL shader code, e.g. `/vimix/#1/filter ss custom '/home/username/shadertoycode.glsl'` 
 
