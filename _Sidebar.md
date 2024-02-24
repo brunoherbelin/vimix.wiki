@@ -8,6 +8,8 @@
 > [Filters and Shadertoy](https://github.com/brunoherbelin/vimix/wiki/Filters-and-ShaderToy)
 > 
 > [SRT network streaming](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
+>
+> [Command line ](https://github.com/brunoherbelin/vimix/wiki/Command-line-usage)
 
 Open Sound Control
 > [API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
