@@ -248,7 +248,7 @@ _NB: only latest version of *vimix* supports all attributes._
 
 **`filter` : Set Filter : Clone source only**
 
-> _Mandatory argument_ : a string `s` sets the filter to use, by name (lower case). If the source is not text, nothing happens.    
+> _Mandatory argument_ : a string `s` sets the filter to use, by name (lower case). If the source is not a Clone, nothing happens.    
 > The valid filters are: `none`, `delay`, `resample`, `blur`, `sharpen`, `smooth`, `edge`, `alpha`, `custom`.     
 > Example; send `/vimix/current/filter s blur` to set the filter of the current source, assuming it is a clone source.   
 
@@ -277,6 +277,15 @@ _NB: only latest version of *vimix* supports all attributes._
 >  - `edge` : method can be `sobel`, `freichen`, `thresholding`  and `contour`. The value argument corresponds to the _Factor_ or _Threshold_ parameter of the edge detection method, depending on the case. 
 >  - `alpha` : method can be `chromakey`, `lumakey` and `fill`. The value argument corresponds to the _Tolerance_ parameter of the keying method, ignored for alpha filling filter.
 >  - `custom` : second `s` argument is considered as a filename containing a GLSL shader code, e.g. `/vimix/#1/filter ss custom '/home/username/shadertoycode.glsl'` 
+
+
+**`uniform` : Set uniform variable of Filter : Clone source only**
+
+> _Mandatory arguments_ : a string `s` defines the variable to change (case sensitive) and a value `f` sets the value. If the source is not a clone, nothing happens.    
+> The variable names are defined in the GLSL code of the filter; e.g., user declared with `uniform float pix = 0;` in the Shader editor. 
+>
+> Example; send `/vimix/#0/uniform sf pix 0.9` to set the value of the uniform variable 'pix' to 0.9, assuming source #0 is a clone source.   
+
 
 ***
 
