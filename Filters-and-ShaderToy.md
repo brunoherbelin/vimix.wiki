@@ -186,7 +186,7 @@ Example of quarter-resolution resampling:
 
 ![manual_filter_alpha_fill](https://brunoherbelin.github.io/vimix/images/manual_filter_alpha_fill.png)
 
-# Custom filter with [ShaderToy](https://www.shadertoy.com/) coding
+# Custom filter with [ShaderToy](https://www.shadertoy.com/) GLSL coding
 
 Select 'Custom shader' in the Clone panel, and Open the editor:
 ![manual_shadertoy_0](https://brunoherbelin.github.io/vimix/images/manual_shadertoy_0.png)
@@ -209,6 +209,17 @@ The following shader inputs are compatible with vimix:
     sampler2D iChannel1;             // input channel 1 (texture).
     vec4      iDate;                 // (year, month, day, time in seconds)
     vec4      iMouse;                // simulate mouse input with sliders
+
+**Declare a uniform variable**
+
+In the ShaderEditor, if a variable is declared as a GLSL `uniform`, it becomes accessible from vimix source panel and [from OSC](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#attributes-to-control-different-types-of-sources).
+
+Example:
+
+     uniform float pix = 0.7;
+
+https://github.com/brunoherbelin/vimix/assets/60393189/c835972f-86f0-4dac-b5dc-196a00ca9aa5
+
 
 
 **Example to create a source with code generating graphics:**
