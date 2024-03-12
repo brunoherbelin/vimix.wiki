@@ -2,22 +2,25 @@
 
 ## Install
 
-Install Flatpak:
+**Install Flatpak:**
 
 <a href=https://flathub.org/apps/details/io.github.brunoherbelin.Vimix><img width="200" alt="Get vimix on flatpak" src="https://flathub.org/assets/badges/flathub-badge-i-en.svg"></a> [:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
 
-    ~$ flatpak install flathub io.github.brunoherbelin.Vimix
+     flatpak install flathub io.github.brunoherbelin.Vimix
 
-Install Snap:
+If you want to get the vimix Beta version [try to create your own Beta flatpak !](https://github.com/brunoherbelin/vimix/tree/master/flatpak)
+
+**Install Snap:**
 
 <a href=https://snapcraft.io/vimix><img width="200" alt="Get vimix on Snap store" src="https://snapcraft.io/static/images/badges/en/snap-store-white.svg"></a>
 
-    ~$ snap install vimix
+     snap install vimix
 
-Install the Debian Ubuntu package (outdated):
+**Install the Debian Ubuntu package:**
 
-    ~$ sudo apt install vimix
+     sudo apt install vimix
 
+_NB: the Debian package is stable but not up to date with latest developments._
 
 ## Install from Ubuntu Software app 
 
@@ -62,9 +65,17 @@ Open the DMG package, agree to the license and drop the vimix app to your **Appl
 
 <img width="300" alt="osxpermissions" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
-
-
 (Allow to accept)
+
+
+## Troubleshoot
+
+### Q: vimix crashes on launch / does not launch
+A: Try to reset vimix settings by removing the config file:
+
+1. "Go to folder" (shift+command+G) in OSX Finder
+1. Enter "/Users/[_username_]/Library/Application Support/vimix" (with your _username_)
+1. Delete the folder 'vimix'
 
 
 
