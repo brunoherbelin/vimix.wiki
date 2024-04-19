@@ -40,10 +40,10 @@ Here are some features planned for vimix, in random order (not in order of prior
 ## I/O of image streams 
 
 * Input from a webpage ? 
-* Text source ?
+* ~~Text source~~ : Done in 0.8.2
 * ~~Input from phone as webcam (like droidcam)~~ : replaced by [SRT](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 * ~~Input and Output over network with [NDI](https://www.ndi.tv/)~~ : replaced by [SRT](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
-* Output as shared memory / [Syphon](http://syphon.v002.info/)
+* ~~Output as shared memory / [Syphon](http://syphon.v002.info/)~~ : support with gstreamer shm default and [shmdata](https://github.com/nicobou/shmdata)
 * Export session with relocated videos (zip?)
 
 ## User interface
@@ -59,8 +59,9 @@ Here are some features planned for vimix, in random order (not in order of prior
 
 ## Interconnections
 
+* Interfacing with [Chataigne](https://github.com/brunoherbelin/vimix/wiki/OSC-Mapping), a software to synchronize events for shows and interactive installations.
 * MIDI protocol to sync with other apps (a bridge though [OSC](https://hexler.net/touchosc/bridge-releases) is currently possible)
-* Video-mapping: the connection with [splash](https://splashmapper.xyz/en/) video-mapping software is currently possible with shmdata.
+* Video-mapping: the connection with [splash](https://splashmapper.xyz/en/) video-mapping software is currently possible with [shmdata](https://github.com/nicobou/shmdata).
 
 ## User support
 
