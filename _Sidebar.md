@@ -10,6 +10,8 @@
 > [SRT network streaming](https://github.com/brunoherbelin/vimix/wiki/SRT-stream-I-O)
 >
 > [Command line ](https://github.com/brunoherbelin/vimix/wiki/Command-line-usage)
+>
+> [Video tutorials](https://github.com/brunoherbelin/vimix/wiki/Video-tutorials)
 
 Open Sound Control
 > [API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
