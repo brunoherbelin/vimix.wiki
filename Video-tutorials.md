@@ -2,7 +2,7 @@
 
 Thanks to [ThomZenTury](https://github.com/ThomZenTury) for making these tutorials available!
 
-### Ubuntu cimix VJing Tutorial - 01 Build Compile 1st Run
+### Ubuntu Vimix VJing Tutorial - 01 Build Compile 1st Run
 
 [![Vimix VJing Tutorial - 01](https://github.com/user-attachments/assets/48c5fee4-52a4-45b1-bec9-24a53abdd00c)](https://youtu.be/Vemf499wpUs?list=PLEky5KQSvdTiofKvdcbXkwmPlWi-lTPpT)
 
