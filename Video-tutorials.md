@@ -2,7 +2,7 @@
 
 Thanks to [ThomZenTury](https://github.com/ThomZenTury) for making these tutorials available!
 
-### Ubuntu Vimix VJing Tutorial - 01 Build Compile 1st Run
+### Ubuntu Vimix VJing Tutorial - 01 Build Compile 1st Run (2 videos)
 
 [![Vimix VJing Tutorial - 01](https://github.com/user-attachments/assets/48c5fee4-52a4-45b1-bec9-24a53abdd00c)](https://youtu.be/Vemf499wpUs?list=PLEky5KQSvdTiofKvdcbXkwmPlWi-lTPpT)
 
@@ -36,9 +36,12 @@ Thanks to [ThomZenTury](https://github.com/ThomZenTury) for making these tutoria
 
 ### Ubuntu Vimix VJing Tutorial - 09 Matrix In Open Stage Control and Vimix 
 
-[![Screenshot from 2024-10-19 22-06-58](https://github.com/user-attachments/assets/708ca28d-4195-4dc4-948b-8a827fca9584)](https://youtu.be/fw3CMcYcNac?si=g4alqM4M6pxmfBtR)
+[![Vimix VJing Tutorial - 09](https://github.com/user-attachments/assets/708ca28d-4195-4dc4-948b-8a827fca9584)](https://youtu.be/fw3CMcYcNac?si=g4alqM4M6pxmfBtR)
 
 
+### Ubuntu Vimix VJing Tutorial - 10 Open Stage Control and Midi Device to Control Vimix (2 videos)
+
+[![Vimix VJing Tutorial - 10](https://github.com/user-attachments/assets/664a53ab-e1b8-44ea-b768-211391b71847)](https://youtu.be/vkHV9qQY07A)
 
 
 
