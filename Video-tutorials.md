@@ -1,45 +1,45 @@
-## FRGMNTL Youtube video tutorial
+## FRGMNTL Vimix VJing Tutorial on Youtube
 
 Thanks to [ThomZenTury](https://github.com/ThomZenTury) for making these tutorials available!
 
-### Ubuntu Vimix VJing Tutorial - 01 Build Compile 1st Run (2 videos)
+### 01 Build Compile 1st Run (2 videos)
 
 [![Vimix VJing Tutorial - 01](https://github.com/user-attachments/assets/48c5fee4-52a4-45b1-bec9-24a53abdd00c)](https://youtu.be/Vemf499wpUs?list=PLEky5KQSvdTiofKvdcbXkwmPlWi-lTPpT)
 
-### Ubuntu Vimix VJing Tutorial - 02 Output - Display Window - Metrics 
+### 02 Output - Display Window - Metrics 
 
 [![Vimix VJing Tutorial - 02](https://github.com/user-attachments/assets/6a6c9c17-f344-4ac1-a7ec-ea5ac77584e6)](https://youtu.be/yt9fsNiBYww?si=ZbRZShNr-Y6SYmwj)
 
-### Ubuntu Vimix VJing Tutorial - 03 Loading Sources - Mixing View - Player Window 
+### 03 Loading Sources - Mixing View - Player Window 
 
 [![Vimix VJing Tutorial - 03](https://github.com/user-attachments/assets/cb1f7a13-1dcf-4add-9d5a-1dea6d12ba76)](https://youtu.be/M0I8T-aVncg?si=qo7q4HZMXAjGeaiN)
 
-### Ubuntu Vimix VJing Tutorial - 04 User Selection + Input Mapping 
+### 04 User Selection + Input Mapping 
 
 [![Vimix VJing Tutorial - 04](https://github.com/user-attachments/assets/7de6550b-2efa-4f5b-8a04-60541a99a006)](https://youtu.be/yLqkYmMUetw?si=OZ97GsvaTjALPL-S)
 
-###  Ubuntu Vimix VJing Tutorial - 05 Geometry View and Layer View 
+### 05 Geometry View and Layer View 
 
 [![Vimix VJing Tutorial - 05](https://github.com/user-attachments/assets/4fe22ad7-e141-4391-b1dc-b8914cb0dcd7)](https://youtu.be/2wW3epAQP70?si=j17v_z7p2hQf1vQt)
 
-###  Ubuntu Vimix VJing Tutorial - 06 Texture View - Tiling and Masking 
+### 06 Texture View - Tiling and Masking 
 
 [![Vimix VJing Tutorial - 06](https://github.com/user-attachments/assets/94c61741-40f4-4e09-9200-93561282c639)](https://youtu.be/rrs69Z2QcjM?si=d53jbmjw0w_o5xeS)
 
-### Ubuntu Vimix VJing Tutorial - 07 2DMapping Session From Scratch 
+### 07 2DMapping Session From Scratch 
 
 [![Vimix VJing Tutorial - 07](https://github.com/user-attachments/assets/f3a6e0d2-6fc4-46d7-a432-535b9be13c85)](https://youtu.be/MZDZ1QxjGJo?si=VmZFs0A0mb5INfvX)
 
-###  Ubuntu Vimix VJing Tutorial - 08 Open Stage Control and Vimix 
+### 08 Open Stage Control and Vimix 
 
 [![Vimix VJing Tutorial - 08](https://github.com/user-attachments/assets/f5c269d2-cd40-4616-bbd5-79f945229b8e)](https://youtu.be/KVEYkos5EDA?si=Mgsiym-hwmZwOUF8)
 
-### Ubuntu Vimix VJing Tutorial - 09 Matrix In Open Stage Control and Vimix 
+### 09 Matrix In Open Stage Control and Vimix 
 
 [![Vimix VJing Tutorial - 09](https://github.com/user-attachments/assets/708ca28d-4195-4dc4-948b-8a827fca9584)](https://youtu.be/fw3CMcYcNac?si=g4alqM4M6pxmfBtR)
 
 
-### Ubuntu Vimix VJing Tutorial - 10 Open Stage Control and Midi Device to Control Vimix (2 videos)
+### 10 Open Stage Control and Midi Device to Control Vimix (2 videos)
 
 [![Vimix VJing Tutorial - 10](https://github.com/user-attachments/assets/664a53ab-e1b8-44ea-b768-211391b71847)](https://youtu.be/vkHV9qQY07A)
 
