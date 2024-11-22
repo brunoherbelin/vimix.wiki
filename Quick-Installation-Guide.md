@@ -37,14 +37,6 @@ For snap of deb packages, permissions are set in the system Settings (left). For
 
 NB: the snap does not allow to enable Shared Memory (if you need SHM, install deb or flatpak package, or compile from source).
 
-## Troubleshoot
-
-### Q: vimix crashes on launch / does not launch
-A: Try to reset vimix settings by removing the config file:
-
-    rm -r ~/.config/vimix/
-
-
 
 # Mac OSX
 
@@ -66,19 +58,5 @@ Open the DMG package, agree to the license and drop the vimix app to your **Appl
 <img width="300" alt="osxpermissions" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
 
 (Allow to accept)
-
-
-## Troubleshoot
-
-### Q: vimix crashes on launch / does not launch
-A: Try to reset vimix settings by removing the config file:
-
-1. "Go to folder" (shift+command+G) in OSX Finder
-1. Enter "/Users/[_username_]/Library/Application Support/vimix" (with your _username_)
-1. Delete the folder 'vimix'
-
-
-
-
 
 
