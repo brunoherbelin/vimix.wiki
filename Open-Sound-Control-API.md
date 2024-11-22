@@ -10,7 +10,7 @@ Where
 * `[attribute]` is the parameter of the target that is affected by the message.
 
 Depending on the `[attribute]`, the OSC message can be associated with a list of `{ arguments }`.   
-Arguments for __vimix__ messages must be of type `float`. 
+Arguments for __vimix__ messages must be of type float `f`. (or in some specific case strings `s`)
 
 If the first part of the OSC address pattern is well-formed, the remaining of the address is silently ignored.   
 If the address pattern cannot be treated successfully, a warning messaged appears in __vimix__ logs.
@@ -162,9 +162,10 @@ _NB: only latest version of *vimix* supports all attributes._
 > The valid strings are: `Normal`, `Screen`, `Subtract`, `Multiply`, `Hard light`, `Soft light`, `Soft subtract`, `Lighten only`.     
 > Example; `/vimix/current/blending s 'hard light'`
 >
-> _Alternative argument_ : a value 'f' (instead of the string) representing the index of the filter.    
+> _Alternative argument_ : a value `f` (instead of the string) representing the index of the filter.    
 > The valid values are: 0: `Normal`, 1: `Screen`, 2: `Subtract`, 3: `Multiply`, 4: `Hard light`, 5: `Soft light`, 6: `Soft subtract`, 7: `Lighten only`.   
-> Example;  `/vimix/current/blending i 4` sets blending to `Hard light`.    
+> Example;  `/vimix/current/blending f 4` sets blending to `Hard light`.    
+> _NB: Floating point values are rounded to nearest integer._     
 
 **`lock` : Lock/unlock the source**
 
