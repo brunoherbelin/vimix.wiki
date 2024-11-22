@@ -162,8 +162,8 @@ _NB: only latest version of *vimix* supports all attributes._
 > The valid strings are: `Normal`, `Screen`, `Subtract`, `Multiply`, `Hard light`, `Soft light`, `Soft subtract`, `Lighten only`.     
 > Example; `/vimix/current/blending s 'hard light'`
 >
-> _Alternative argument_ : an integer 'i' (instead of the string) where the value is the index of the filter.    
-> The valid integer values are: 0: `Normal`, 1: `Screen`, 2: `Subtract`, 3: `Multiply`, 4: `Hard light`, 5: `Soft light`, 6: `Soft subtract`, 7: `Lighten only`.   
+> _Alternative argument_ : a value 'f' (instead of the string) representing the index of the filter.    
+> The valid values are: 0: `Normal`, 1: `Screen`, 2: `Subtract`, 3: `Multiply`, 4: `Hard light`, 5: `Soft light`, 6: `Soft subtract`, 7: `Lighten only`.   
 > Example;  `/vimix/current/blending i 4` sets blending to `Hard light`.    
 
 **`lock` : Lock/unlock the source**
