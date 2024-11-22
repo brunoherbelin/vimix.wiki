@@ -156,6 +156,16 @@ _NB: only latest version of *vimix* supports all attributes._
 >
 > Nota Bene: depth < 2.0 is in background, depth > 10.0 is in foreground, else is in workspace
 
+**`blending` : Set the blending mode of the source**
+
+> _Mandatory argument_ : a string `s` sets the blending to use, by name (case insensitive).   
+> The valid strings are: `Normal`, `Screen`, `Subtract`, `Multiply`, `Hard light`, `Soft light`, `Soft subtract`, `Lighten only`.     
+> Example; `/vimix/current/blending s 'hard light'`
+>
+> _Alternative argument_ : an integer 'i' (instead of the string) where the value is the index of the filter.    
+> The valid intergers are: 0: `Normal`, 1: `Screen`, 2: `Subtract`, 3: `Multiply`, 4: `Hard light`, 5: `Soft light`, 6: `Soft subtract`, 7: `Lighten only`.   
+> Example;  `/vimix/current/blending i 4` sets blending to `Hard light`.    
+
 **`lock` : Lock/unlock the source**
 
 > _Mandatory argument_ : the value is used to decide to lock ( > 0.5) or unlock (<0.5) the source.   
