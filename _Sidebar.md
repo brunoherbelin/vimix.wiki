@@ -13,6 +13,8 @@ Help and guides
 > [Command line ](https://github.com/brunoherbelin/vimix/wiki/Command-line-usage)
 >
 > [Video tutorials](https://github.com/brunoherbelin/vimix/wiki/Video-tutorials)
+>
+> [Troubleshooting](https://github.com/brunoherbelin/vimix/wiki/Troubleshoot)
 
 Open Sound Control
 > [OSC API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
