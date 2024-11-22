@@ -3,9 +3,15 @@
 ### Q: vimix crashes on launch / does not launch
 A: Try to reset vimix settings by removing the config file:
 
+**Linux;**
+
+      rm -r ~/.config/vimix/
+
+**OSX;**
+
 1. "Go to folder" (shift+command+G) in OSX Finder
 1. Enter "/Users/[_username_]/Library/Application Support/vimix" (with your _username_)
-1. Delete the folder 'vimix'
+1. Delete the content of the folder 'vimix'
 
 
 ### Q: Playing a video backward does not work, e.g. with loop mode set to 'Bounce'
