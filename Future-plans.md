@@ -33,6 +33,10 @@ Real-time generation of graphics with GLSL [ShaderToy](https://www.shadertoy.com
 
 Dedicated view to control multiple output windows in the projections screens, with white balance, color correction and precise placement. Dynamic mouse pointers give more control to the user on the actions performed on a source, either by snapping to a grid for precise placement or using a spring-mass simulation for a smoother dynamic. For very precise placement of sources, a dedicated toolbox allows entering values with pixel precision. Adding timelines on static images allows a precise timing of their opacity, e.g. complementary with a video clip. A general output preview (F6) quickly gives the overview in full screen, and a magnifying glass then allows exploring details of the output rendering. Play speed precise and smoothed control. 
 
+## version 0.9 - Open stage
+
+[Let me know how you imagine vimix](https://github.com/brunoherbelin/vimix/discussions/140) !. 
+
 # Future plans
 
 Here are some features planned for vimix, in random order (not in order of priority, nor in order of complexity)
