@@ -19,9 +19,9 @@ Help and guides
 Open Sound Control
 > [OSC API](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API)
 >
-> [Tablet app](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion)
->
 > [OSC Mapping](https://github.com/brunoherbelin/vimix/wiki/OSC-Mapping)
+>
+> [Touch OSC](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion)
 
 About vimix
 > [Manifesto](https://github.com/brunoherbelin/vimix/wiki/Manifesto)
