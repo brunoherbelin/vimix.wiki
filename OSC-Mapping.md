@@ -1,4 +1,10 @@
-# 
+# Open Stage Control and Midi Device to Control Vimix
+
+[Open Stage Control](https://openstagecontrol.ammd.net/) is a Libre and modular OSC / MIDI controller.
+
+Thanks to [ThomZenTury](https://github.com/ThomZenTury) for providing this tutorial for mapping with OSC and MIDI. 
+
+[![Vimix VJing Tutorial - 10](https://github.com/user-attachments/assets/664a53ab-e1b8-44ea-b768-211391b71847)](https://youtu.be/vkHV9qQY07A)
 
 
 # MIDI to OSC mapping with Chataigne
