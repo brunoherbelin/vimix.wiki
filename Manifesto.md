@@ -21,7 +21,7 @@ Interfacing with other inputs and cooperation with other applications (e.g. inte
 * [OSC-Vimix-UI](https://github.com/ThomZenTury/OSC-Vimix-UI) is a dedicated interface for [Open Stage Control](https://openstagecontrol.ammd.net/) developed by [ThomZenTury](https://github.com/ThomZenTury)
 * [Vimix-chataigne-module](https://github.com/lupin3rd/vimix-chataigne-module) is a plugin for [Chataigne](https://benjamin.kuperberg.fr/chataigne) developed by [lupin3rd](https://github.com/lupin3rd)
 * A dedicated [layout for TouchOSC](https://github.com/brunoherbelin/vimix/wiki/TouchOSC-companion) give you full control through your tablet or phone,
-* Ableton Link allows synchronizing audio-visual events, on beat of phase of a common metronome.
+* [Ableton Link](https://github.com/Ableton/link) allows synchronizing audio-visual events, on beat of phase of a common metronome.
 
 # Less is more
 
