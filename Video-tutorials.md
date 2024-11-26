@@ -43,5 +43,13 @@ Thanks to [ThomZenTury](https://github.com/ThomZenTury) for making these tutoria
 
 [![Vimix VJing Tutorial - 10](https://github.com/user-attachments/assets/664a53ab-e1b8-44ea-b768-211391b71847)](https://youtu.be/vkHV9qQY07A)
 
+* part 1: https://youtu.be/vkHV9qQY07A
+* part 2: https://youtu.be/rPkgXDBL-J8?si=pFfukZAn1CFzY4dx
 
+### 11 Open Stage Control Template for Vimix (3 videos)
 
+[![Vimix VJing Tutorial - 11](https://github.com/user-attachments/assets/e8e7c71d-8a78-460e-bd82-3f56e105a127)](https://youtu.be/c5HhdBt-ceY)
+
+* part1: https://youtu.be/c5HhdBt-ceY
+* part2: https://youtu.be/fKlg2WOcLbc
+* part3: https://youtu.be/zb7PvSJN7cE
