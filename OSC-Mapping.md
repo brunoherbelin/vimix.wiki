@@ -10,9 +10,10 @@ Check it out on github [https://github.com/ThomZenTury/OSC-Vimix-UI](https://git
 [![image](https://github.com/user-attachments/assets/e8e7c71d-8a78-460e-bd82-3f56e105a127)](https://youtu.be/c5HhdBt-ceY)
 
 
-* part1: https://youtu.be/c5HhdBt-ceY
-* part2: https://youtu.be/fKlg2WOcLbc
-* part3: https://youtu.be/zb7PvSJN7cE
+* part 1: https://youtu.be/c5HhdBt-ceY
+* part 2: https://youtu.be/fKlg2WOcLbc
+* part 3: https://youtu.be/zb7PvSJN7cE
+* part 4: https://youtu.be/gGfWpuypMzU
 
 
 
