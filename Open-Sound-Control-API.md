@@ -139,13 +139,26 @@ _NB: only latest version of *vimix* supports all attributes._
 
 > _Mandatory argument_ : the value is used to indicate the angular speed (direction and amplitude) of rotation to apply on the source in the Geometry View    
 > Example; send `/vimix/current/turn f 1.0` to turn the source in clockwise direction.   
-> `/vimix/current/turn f -0.2` to turn the source in counter-clockwise direction, slowly.
+> `/vimix/current/turn f -0.2` to turn the source in counter-clockwise direction, slowly.     
 > _Optional argument_ : a second value defines the duration, in milliseconds, of the animation.    
 > Example; `/vimix/current/turn ff 0.2 5000` triggers a 5000 ms (5 second) rotation at 0.2 radians/second.
 
 **`reset` : Reset the position, scale and angle of the source (Geometry view)**
 
 > Example; send `/vimix/current/reset` to restore source position to the center, scale to its original aspect ratio, and no rotation.
+
+**`corner` : Change the corners coordinates (Geometry view)**
+
+>  _Mandatory arguments_ : 8 floats `f` are used to indicate the (x,y) coordinates of the 4 corners of the source in the Geometry View in the order A (lower left), B (upper left), C (lower right) and D (upper right):   
+>   ` B (-1, +1)  O---------------------------O  D (+1, +1)   `           
+>   `             |            |              |               `             
+>   `             |            + (0,0)        |               `            
+>   `             |            |              |               `              
+>   ` A (-1, -1)  O---------------------------O  C (+1, -1)   `         
+> Corners can only remain into their original quadrant.        
+> Example; send `/vimix/current/corner ffffffff -1 -1 -1 1 1 -1 1 1` to reset the four corners to their original coordinates.       
+> _Optional argument_ : a second value defines the duration, in milliseconds, of the animation.       
+> Example; send `/vimix/current/corner fffffffff -0.5 -1 -0.5 1 1 -0.5 1 0.5 2000` to trigger a 2 second animation.       
 
 **`depth` : Set the depth of the source (Layer view)**
 
