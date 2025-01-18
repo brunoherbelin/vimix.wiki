@@ -371,6 +371,10 @@ The target `current` sets which source is active or changes the attribute of the
 
 > Example; send `/vimix/current/0` to set source at index 0 to be current, equivalent to clicking on source at index 0 (first in list) in the left source panel of __vimix__.
 
+**A source name : Set source by name as current.**
+
+> Example; send `/vimix/current/abc` to set source named 'abc' to be current.
+
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
 > _Optional argument_ : if a value is passed (to `sync` or other `current` targets above), it is used for the sending back the [status of all sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources).   
