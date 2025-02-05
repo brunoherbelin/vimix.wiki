@@ -1,6 +1,10 @@
 # Q & A
 
 ## Q: vimix crashes on launch / does not launch
+
+First, thanks for making sure you have the [latest version](https://github.com/brunoherbelin/vimix/releases).
+Under Linux, try with [Flatpak or Snap](https://github.com/brunoherbelin/vimix/wiki/Quick-Installation-Guide).
+
 A: Try to reset vimix settings by removing the config file:
 
 **Linux;**
