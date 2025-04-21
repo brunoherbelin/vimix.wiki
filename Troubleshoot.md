@@ -18,15 +18,19 @@ A: Try to reset vimix settings by removing the config file:
 1. Delete the content of the folder 'vimix'
 
 
-## Q: Playing a video backward does not work, e.g. with loop mode set to 'Bounce'
-A: Try to switch to software decoding, or re-encode your video
+## Q: vimix fails playing a video or blocs at the end.
+A: Switch to software decoding
 
-- In the left panel properties of a video source, choose 'Software only' for Decoding.
-- Reencode your video:
+In the left panel properties of a video source, choose `Software only` for Decoding.
 
-      ffmpeg -i input.mp4  -g 1 output.mp4
+You can also disable all hardware acceleration in vimix `Settings` - `System` - `Hardware en/decoding`.
 
-Running this on your input video will re-encode the video with every frame as a key frame, and this should make the backward playing and bouncing work without problem.
+## Q: Playing a video backward does not work (e.g. with loop mode set to 'Bounce')
+A: Try to re-encode your video
+
+      ffmpeg -i in.mp4 -force_key_frames "expr:gte(t,n_forced)" out.mp4
+
+Running this on your input video will re-encode the video with more key-frames, and this should make the backward playing and bouncing work without problem.
 
 
 ## Q: There are warning or error message for Wayland under Linux
