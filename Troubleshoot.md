@@ -26,6 +26,7 @@ In the left panel properties of a video source, choose `Software only` for Decod
 You can also disable all hardware acceleration in vimix `Settings` - `System` - `Hardware en/decoding`.
 
 ## Q: Playing a video backward does not work (e.g. with loop mode set to 'Bounce')
+A: Switch to software decoding (see above)
 A: Try to re-encode your video
 
       ffmpeg -i in.mp4 -force_key_frames "expr:gte(t,n_forced)" out.mp4
