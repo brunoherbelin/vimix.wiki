@@ -14,20 +14,26 @@ A: Try to reset vimix settings by removing the config file:
 **OSX;**
 
 1. "Go to folder" (shift+command+G) in OSX Finder
-1. Enter "/Users/[_username_]/Library/Application Support/vimix" (with your _username_)
+1. Enter (replace _username_ by your own):
+
+       /Users/[username]/Library/Application Support/vimix
+
 1. Delete the content of the folder 'vimix'
 
 
 ## Q: vimix fails playing a video or blocs at the end.
-A: Switch to software decoding
 
-In the left panel properties of a video source, choose `Software only` for Decoding.
+A: Switch to software decoding:
+
+In the left panel properties of a video source, choose `Software only` for `Decoding`.
 
 You can also disable all hardware acceleration in vimix `Settings` - `System` - `Hardware en/decoding`.
 
 ## Q: Playing a video backward does not work (e.g. with loop mode set to 'Bounce')
+
 A: Switch to software decoding (see above)
-A: Try to re-encode your video
+
+A: Try to re-encode your video:
 
       ffmpeg -i in.mp4 -force_key_frames "expr:gte(t,n_forced)" out.mp4
 
