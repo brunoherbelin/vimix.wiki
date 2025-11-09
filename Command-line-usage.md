@@ -10,7 +10,8 @@ Options:
   `--version`    : Display version information      
   `--fontsize`   : Force rendering font size to specified value, e.g., '-F 25'      
   `--settings`   : Run with given settings file, e.g., '-S settingsfile.xml'      
-  `--headless`   : Run without GUI (only if output windows configured)      
+  `--headless`   : Run without GUI (only if output windows configured)         
+  `--broadcast`  : Starts network broadcasting on given port, e.g., '-B 7070'     
   `--test`       : Run rendering test and return      
   `--clean`      : Reset user settings   
 
@@ -41,6 +42,13 @@ NB: if the settings configuration has no output window, then the GUI is launched
 In combination with `--settings`, this allows running *vimix* in a standalone mode to show the output window(s) executing a session without the needs for GUI controls, e.g.,
 
     vimix --headless --settings /home/username/settingsvimix.xml
+
+## `--broadcast`
+
+Starts network broadcasting with SRT on the given port. This is equivalent to enabling `Stream` / `SRT Broadcast` from the `Display` tool.   
+
+    vimix --headless --broadcast 7070
+
 
 ## `--fontsize`
 
