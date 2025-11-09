@@ -419,6 +419,15 @@ The possible attributes are:
 > _Mandatory argument_ : the value indicates the percentage of __decrease__ of fading applied to the rendering output.      
 > Example; send `/vimix/output/fade-in f 100.0` to decrease fading by 100%.
 
+**`srt-start` : Launch SRT video broadcasting**
+
+> _Optional argument_ : the value indicates the PORT to use for the SRT broadcast.      
+> Example; send `/vimix/output/srt-start f 7070` to launch SRT broadcast on port 7070.
+
+**`srt-stop` : Ends SRT video broadcasting**
+
+> Example; send `/vimix/output/srt-stop` to stop SRT broadcast.
+
 **`sync` : Request [synchronization status bundle of Output](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#status-bundle-of-output)**
 
 ***
