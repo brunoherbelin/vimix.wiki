@@ -285,6 +285,12 @@ _NB: only latest version of *vimix* supports all attributes._
 > - Time as Hours minutes seconds milliseconds: 4 integers    
 > Example; send `/vimix/current/seek iiii 0 2 34 56` to seek to frame at t = 0 hours 2 min 34 second and 56 millisecond.    
 
+**`flag` : Set target position in a video : Media source only**
+
+> _Optional argument_ : the value sets the flag id number to jump to in a video. No value means 'go to next'. If the source has no flag, nothing happens.   
+> Example; send `/vimix/current/flag` to seek to next flag.    
+> Example; send `/vimix/current/flag f 2` to seek to 3rd flag (flags are numbered ; <0>, <1>, <2>).    
+
 **`contents` : Set text contents : Text source only**
 
 > _Mandatory argument_ : the string value sets the text to display of a Text source. If the source is not text, nothing happens.    
