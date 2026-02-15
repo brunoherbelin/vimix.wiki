@@ -287,8 +287,8 @@ _NB: only latest version of *vimix* supports all attributes._
 
 **`flag` : Set target position in a video : Media source only**
 
-> _Optional argument_ : the value sets the flag id number to jump to in a video. No value means 'go to next'. If the source has no flag, nothing happens.   
-> Example; send `/vimix/current/flag` to seek to next flag.    
+> _Optional argument_ : the value sets the flag id number to jump to in a video. No value (or -1) means 'go to next'. If the source has no flag, nothing happens.   
+> Example; send `/vimix/current/flag` or `/vimix/current/flag -1`  to seek to next flag.    
 > Example; send `/vimix/current/flag f 2` to seek to 3rd flag (flags are numbered ; <0>, <1>, <2>).    
 
 **`contents` : Set text contents : Text source only**
