@@ -34,9 +34,13 @@ Thanks to [Lupin3rd](https://github.com/lupin3rd) for developing a [vimix module
 
 # MIDI to OSC mapping with MidiMonster
 
+![midimonster-vimix](https://github.com/pilarmera/midimonster-vimix/raw/main/midimonster-vimix-01.png)
+
 [Midimonster](https://midimonster.net/) is an universal control and translation tool for most show control protocols, allowing to map several inputs to OSC messages for vimix.
 
-Thanks to [RKelln](https://github.com/RKelln) for sharing an example Midimonster configuration file working with an APC40 MKII (see [issue #62](https://github.com/brunoherbelin/vimix/issues/62))
+Thanks to [Pilar](https://github.com/pilarmera) for sharing the [Github repository for midimonster-vimix](https://github.com/pilarmera/midimonster-vimix) to interface with the Korg nanoKONTROL2 controller.
+
+Thanks to [RKelln](https://github.com/RKelln) for sharing the example below of a Midimonster configuration file working with an APC40 MKII (see [issue #62](https://github.com/brunoherbelin/vimix/issues/62)):
 
 ```
 ; MIDI to OSC for vimix
