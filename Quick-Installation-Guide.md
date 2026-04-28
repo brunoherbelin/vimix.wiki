@@ -26,14 +26,14 @@ _NB: the Debian package is stable but not up to date with latest developments._
 
 Search for 'vimix' in the software explorer and choose the origin, Snap (left) or Flatpak (right).
 
-<img width="900" alt="sofwareubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu snap.png">
+<img width="900" alt="sofwareubuntu" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix ubuntu snap.png">
 
 
 ## Set App permissions
 
 For snap of deb packages, permissions are set in the system Settings (left). For Flatpak, install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) to adjust permissions (right):
 
-<img width="900" alt="permissionubuntu" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+<img width="900" alt="permissionubuntu" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix ubuntu permissions.png">
 
 NB: the snap does not allow to enable Shared Memory (if you need SHM, install deb or flatpak package, or compile from source).
 
@@ -48,14 +48,14 @@ Download latest package from [Github Releases](https://github.com/brunoherbelin/
 
 Open the DMG package, agree to the license and drop the vimix app to your **Applications** folder
 
-<img width="500" alt="osxlicense" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg license.png">
+<img width="500" alt="osxlicense" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix osx dmg license.png">
 
-<img width="400" alt="osxdmg" src="https://brunoherbelin.github.io/vimix/images/vimix osx dmg.png">
+<img width="400" alt="osxdmg" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix osx dmg.png">
 
 
 ## Set permissions
 
-<img width="300" alt="osxpermissions" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+<img width="300" alt="osxpermissions" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix osx network.png">
 
 (Allow to accept)
 
