@@ -2,19 +2,19 @@
 
 When connected to a local network, all instances of **vimix** can communicate together, e.g., streaming their output to another **vimix** running on another computer.
 
-![manual_newsource_3](https://brunoherbelin.github.io/vimix/images/manual_newsource_3.png)
+![manual_newsource_3](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_newsource_3.png)
 
 To allow streaming of the output to other **vimix**, enable `Share on local network` from the output window:
 
-![Screenshot-stream-out](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-out.png)
+![Screenshot-stream-out](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/Screenshot-stream-out.png)
 
 To receive the stream into another **vimix**, create a `Connected` source and select the name of the **vimix** stream
 
-![Screenshot-stream-open](https://brunoherbelin.github.io/vimix/images/Screenshot-stream-open.png)
+![Screenshot-stream-open](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/Screenshot-stream-open.png)
 
 If you try to create a connected source but the distant **vimix** did not enable sharing on local network, a warning will indicate to do so: 
 
-<img width="500" alt="Screenshot-stream-confirm" src="https://brunoherbelin.github.io/vimix/images/Screenshot-stream-confirm.png">
+<img width="500" alt="Screenshot-stream-confirm" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/Screenshot-stream-confirm.png">
 
 ## Receive a vimix stream with gstreamer  (command line)
 
@@ -50,11 +50,11 @@ Importantly, the system settings of **vimix** should allow the app to access to 
 
 OSX Dialog message (Allow to accept):
 
-<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix osx network.png">
+<img width="500" alt="reconnectstream" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix osx network.png">
 
 Ubuntu Settings (allow access to network in panel 'Applications' of Ubuntu settings):
 
-<img width="500" alt="reconnectstream" src="https://brunoherbelin.github.io/vimix/images/vimix ubuntu permissions.png">
+<img width="500" alt="reconnectstream" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix ubuntu permissions.png">
 
 
 # Group of sources
@@ -74,7 +74,7 @@ Special actions on a session source are:
 
 From any view, you can `Group active sources` from **vimix** `File` menu: 
 
-![manual_group_sources_1](https://brunoherbelin.github.io/vimix/images/manual_group_sources_1.png)
+![manual_group_sources_1](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_group_sources_1.png)
 
 The grouping puts all the sources that were active (inside the Mixing circle) into one group.
 
@@ -82,23 +82,23 @@ The grouping puts all the sources that were active (inside the Mixing circle) in
 
 :arrow_backward: The reverse operation is to `Expand` the group into sources.
 
-![manual_group_sources_2](https://brunoherbelin.github.io/vimix/images/manual_group_sources_2.png)
+![manual_group_sources_2](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_group_sources_2.png)
 
 From the Layers view, you can combine multiple consecutive sources into one Group:
 
-![manual_group_sources_4](https://brunoherbelin.github.io/vimix/images/manual_group_sources_4.png)
+![manual_group_sources_4](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_group_sources_4.png)
 
 The grouping puts the selected sources (consecutive in Layers view) into one group.
 
 :information_source: The global output might, depending on the blending of sources, be affected by the grouping operation.
 
-![manual_group_sources_5](https://brunoherbelin.github.io/vimix/images/manual_group_sources_5.png)
+![manual_group_sources_5](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_group_sources_5.png)
 
 # Ordering sources
 
 The icons of sources (with initials) on the left bar of **vimix** can be re-ordered for convenience. The order of icons does not affect the rendering in any way.
 
-![manual_order_sources](https://brunoherbelin.github.io/vimix/images/manual_order_sources.png)
+![manual_order_sources](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_order_sources.png)
 
 # Versioning 
 
@@ -106,11 +106,11 @@ Saving versions inside a session keeps a record of its status at different stage
 
 **To save a version**, do `Save & Keep version` from the `Version` section of the `Current session` left panel:
 
-![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_0.png)
+![manual_versions_0](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_versions_0.png)
 
 **To restore a version**, double-click on the version name:
 
-![manual_versions_0](https://brunoherbelin.github.io/vimix/images/manual_versions_1.png)
+![manual_versions_0](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_versions_1.png)
 
 :information_source: To automatic save a version each time the session is saved (File / Save, Ctrl + S), enable the `Iterative saving` option that is next to the list of versions.
 
@@ -118,14 +118,14 @@ Saving versions inside a session keeps a record of its status at different stage
 
 Creating a source from a sequence of images is done inserting a source of type `Sequence`. Simply open multiple images in one folder (multiple file selection) and validate. 
 
-![manual_sequence](https://brunoherbelin.github.io/vimix/images/manual_sequence_0.png)
+![manual_sequence](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_sequence_0.png)
 
 * If the list of filenames is correctly numbered in sequence (e.g. 'image01.png', 'image02.png', etc. up to 'image99.png') then an image sequence source can be created directly (option B above).
 * If the list of filenames does not allow **vimix** to make a numbered sequence, it still allows to make a video out of the list of filenames as listed in the dialog, typically in alphabetical order (option A above).
 
 When making a video out of a list of filenames, the encoding takes a bit of time and the dialog closes when finished. A source with the produced video recording can then be created:
 
-![manual_sequence](https://brunoherbelin.github.io/vimix/images/manual_sequence_1.png)
+![manual_sequence](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_sequence_1.png)
 
 # Inputs Mapping
 
