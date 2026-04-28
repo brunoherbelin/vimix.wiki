@@ -24,7 +24,7 @@ SRT protocol ensures a reliable transfer of images thanks to a mechanisms of lat
 
 With **vimix**, you can both broadcast the output to the network and receive an SRT stream in a source. This allows sending the output of **vimix** to another computer that is receiving this SRT stream as a source in another instance of **vimix**:
 
-![SRT vimix](https://brunoherbelin.github.io/vimix/images/manual_srt_broadcast.png)
+![SRT vimix](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_broadcast.png)
 
 The way **vimix** implements the Caller-Listener roles is the following:
 * _The Output SRT broadcast is a Listener_; this way, streaming is pending until a Caller establishes the connection. 
@@ -40,28 +40,28 @@ Only the callers have to know the IP of the machine streaming a video;
 
 To activate SRT Broadcast of **vimix**, select the menu `Stream` of the Display window and choose `SRT Broadcast`;
 
-![SRT Broadcast vimix](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%201.png)
+![SRT Broadcast vimix](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/SRT%20broadcast%201.png)
 
 > TIP: mouse over the icon on the SRT Active Stream to show a tooltip with the full SRT URL of **vimix**; clic to copy URL to clipboard.
 
 You can configure the network `Port` for SRT Broadcasting in the `Settings` panel;
 
-![SRT Broadcast options](https://brunoherbelin.github.io/vimix/images/SRT%20broadcast%202.png)
+![SRT Broadcast options](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/SRT%20broadcast%202.png)
 
 ## SRT Receiver Stream source
 
 To receive an SRT stream in **vimix**, create a new source with `+`, select `Connected` source, and choose `SRT Broadcaster`. 
 
-![SRT Receive](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%201.png)
+![SRT Receive](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/SRT%20vimix%20receive%201.png)
 
 The connection parameters shall then be entered to connect to a network IP address with a given Port. 
 After pressing `Call`, an SRT Receiver is established:
 
-![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%202.png)
+![SRT Receive source](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/SRT%20vimix%20receive%202.png)
 
 If the connection succeeded, clic `Create` to add the source into **vimix**:
 
-![SRT Receive source](https://brunoherbelin.github.io/vimix/images/SRT%20vimix%20receive%203.png)
+![SRT Receive source](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/SRT%20vimix%20receive%203.png)
 
 If the connection did not succeed, a timeout message will be displayed (possible causes: the listener can be offline, the IP is wrong or the Port is incorrect).
 
@@ -136,17 +136,17 @@ To setup a `Connection`, enter `Settings`, `Connection`, `New connection`:
 
 > TIP: the app lists for you the valid IP addresses for calling this connection (here, it shows the IP address of the device in local network is "192.168.0.19").
 
-![manual_srt_laryx_broadcast_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_broadcast_config.png)
+![manual_srt_laryx_broadcast_config](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_broadcast_config.png)
 
 Save the configuration and return to the main app window. The connection settings are stored and can be activated / deactivated; the active connection for streaming is indicated in lower-left corner.
 
 Press the Record button (red circle) to start the streaming (i.e., listen to incoming calls).
 
-![manual_srt_laryx_broadcast](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_broadcast.png)
+![manual_srt_laryx_broadcast](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_broadcast.png)
 
 On vimix side, create an SRT receiver source with the IP of the device (e.g., here IP is "192.168.0.19" in local network) and the Port selected in Laryx app (e.g., `7071`, see above).
 
-![manual_srt_laryx_receive](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_receive.png)
+![manual_srt_laryx_receive](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_receive.png)
 
 ## [Larix Screencaster](https://softvelum.com/larix/) by Softvelum
 
@@ -154,12 +154,12 @@ On vimix side, create an SRT receiver source with the IP of the device (e.g., he
 
 Setup of Screencaster is identical to the one of the Broadcaster above. 
 
-![manual_srt_laryx_screencast_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_screencast_config.png)
+![manual_srt_laryx_screencast_config](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_screencast_config.png)
 
 The image on screen (here a phone under Android) can then be an SRT source in vimix. 
 > Be careful; all what you do, including typing pin code, is displayed!
 
-![manual_laryxscreencast_receive](https://brunoherbelin.github.io/vimix/images/manual_laryxscreencast_receive.png)
+![manual_laryxscreencast_receive](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_laryxscreencast_receive.png)
 
 
 ## [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) by Haivision
@@ -175,7 +175,7 @@ To then launch streaming, do the following:
 1. Select the channel you created
 1. hit Play > : [PREVIEW] mode switches to [STREAMING]
 
-![manual_srt_haivision_source](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_source.jpg)
+![manual_srt_haivision_source](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_haivision_source.jpg)
 
 # SRT Player on a phone or a tablet
 
@@ -191,11 +191,11 @@ Add a stream with `+`, enter the URL starting with `srt://`, select `Caller` SRT
 
 > TIP: Choose "Don't set" to let SRT establish the latency in sync with **vimix** broadcast. Buffering can also be not too long (e.g., 500ms) for live streaming.
 
-![manual_srt_laryx_player_config](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player_config.png)
+![manual_srt_laryx_player_config](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_player_config.png)
 
 Open the stream you created; it will be displayed full screen on your device:
 
-![manual_srt_laryx_player](https://brunoherbelin.github.io/vimix/images/manual_srt_laryx_player.png)
+![manual_srt_laryx_player](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_laryx_player.png)
 
 ## [Haivision Play Pro](https://www.haivision.com/products/player-set-top-boxes/haivision-play-pro/) by Haivision
 
@@ -204,4 +204,4 @@ To play an SRT stream with [Haivision Play Pro](https://www.haivision.com/produc
 1. Enter the SRT URL in the address, e.g., `str://192.168.0.20:7070`
 1. Hit `Play`
 
-![manual_srt_haivision_broadcast](https://brunoherbelin.github.io/vimix/images/manual_srt_haivision_broadcast.jpg)
+![manual_srt_haivision_broadcast](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_srt_haivision_broadcast.jpg)
