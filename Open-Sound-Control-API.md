@@ -330,13 +330,19 @@ _NB: only latest version of *vimix* supports all attributes._
 >  - `custom` : second `s` argument is considered as a filename containing a GLSL shader code, e.g. `/vimix/#1/filter ss custom '/home/username/shadertoycode.glsl'` 
 
 
-**`uniform` : Set uniform variable of Filter : Clone source only**
+**`uniform` : Set uniform variable of Shader code : Clone source with custom filter or ShaderSource**
 
-> _Mandatory arguments_ : a string `s` defines the variable to change (case sensitive) and a value `f` sets the value. If the source is not a clone, nothing happens.    
+> _Mandatory arguments_ : a string `s` defines the variable to change (case sensitive) and a value `f` sets the value. If the source doesn't supports GLSL shader code, nothing happens.    
 > The variable names are defined in the GLSL code of the filter; e.g., user declared with `uniform float pix = 0;` in the Shader editor. 
 >
 > Example; send `/vimix/#0/uniform sf pix 0.9` to set the value of the uniform variable 'pix' to 0.9, assuming source #0 is a clone source.   
 
+
+**`code` : Set GLSL code of Shader : Clone source with custom filter or ShaderSource**
+
+> _Mandatory arguments_ : a string `s` with either the filename where the source is or the GLSL code itself. If the source doesn't supports GLSL shader code, nothing happens.
+>
+> Example; send `/vimix/#0/code s 'void mainImage(out vec4 o, in vec2 i) { o = vec4( i / iResolution.xy,1,1); }'` to set the GLSL code.   
 
 ***
 
