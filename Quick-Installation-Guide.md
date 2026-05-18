@@ -31,11 +31,23 @@ Search for 'vimix' in the software explorer and choose the origin, Snap (left) o
 
 ## Set App permissions
 
-For snap of deb packages, permissions are set in the system Settings (left). For Flatpak, install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) to adjust permissions (right):
+Following recommended security policies, default permissions of vimix do not allow access to your home folder. 
+Run these commands to provide access to your home directory;
+
+#### Snap (see [documentation on interfaces](https://snapcraft.io/docs/interface-management))
+
+    snap connect vimix:home
+
+#### Flatpack (see [documentation on application requirements](https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-override))
+
+    flatpak override --user --filesystem=home io.github.brunoherbelin.Vimix
+
+
+For snap or deb packages, permissions can also be set in the system Settings (left). For Flatpak, you can install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) to adjust permissions (right):
 
 <img width="900" alt="permissionubuntu" src="https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/vimix ubuntu permissions.png">
 
-NB: the snap does not allow to enable Shared Memory (if you need SHM, install deb or flatpak package, or compile from source).
+Please not that the sandboxing mechanism of the snap package prevents vimix from accessing shared memory and capturing screenshots of apps that are not also installed from a snap packages. 
 
 
 # Mac OSX
