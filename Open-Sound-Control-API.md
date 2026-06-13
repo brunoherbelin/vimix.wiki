@@ -572,6 +572,78 @@ Please note:
 __vimix__ sends an OSC bundle of messages back to the sender upon specific events.    
 These messages can then be used by the OSC client to update the information shown to its user.
 
+## `get` attribute values of a source
+
+When receiving the request `get` on a target source (identified by its name, by its index, as an alias, or as the `current` active source), __vimix__ sends back an OSC bundle with the requested attribute value.
+
+>  For instance, to get the depth of the source at index 0, send;
+
+    /vimix/current/get s depth
+
+>  and __vimix__ will send back;
+
+    /vimix/current/depth f 2.5
+
+The `get` request takes as argument of type `s` the name of the attribute to request. Multiple attributes can be requested in one command. 
+
+The supported attribute names are : 
+* name 
+* lock 
+* play 
+* pause 
+* blending 
+* alpha 
+* transparency 
+* depth 
+* position 
+* size 
+* corner 
+* angle 
+* seek 
+* speed 
+* brightness 
+* contrast 
+* saturation 
+* hue 
+* threshold 
+* gamma 
+* color 
+* posterize 
+* invert
+
+> Example; To this request for all possible attributes..
+
+    oscsend localhost 7000 /vimix/0/get sssssssssssssssssssssss name lock play pause blending alpha transparency depth position size corner angle seek speed brightness contrast saturation hue threshold gamma color posterize invert
+
+>  .. here is an example response from __vimix__;
+
+    /vimix/0/name s "bird"
+    /vimix/0/lock f 0.000000
+    /vimix/0/play f 1.000000
+    /vimix/0/pause f 0.000000
+    /vimix/0/blending i 0
+    /vimix/0/alpha f 0.998251
+    /vimix/0/transparency f 0.001749
+    /vimix/0/depth f 2.503484
+    /vimix/0/position ff 0.103748 -0.003794
+    /vimix/0/size ff 0.918143 1.052432
+    /vimix/0/corner ffffffff -1.000000 -1.000000 -0.872357 0.797413 0.761184 -0.703353 1.000000 1.000000
+    /vimix/0/angle f 0.250363
+    /vimix/0/seek f 0.488047
+    /vimix/0/speed f 1.000000
+    /vimix/0/brightness f 0.000000
+    /vimix/0/contrast f 0.037000
+    /vimix/0/saturation f -0.173000
+    /vimix/0/hue f 0.000000
+    /vimix/0/threshold f 0.000000
+    /vimix/0/gamma f 0.056000
+    /vimix/0/color fff 0.569047 0.794118 0.754399
+    /vimix/0/posterize f 0.000000
+    /vimix/0/invert f 0.000000
+
+
+
+
 ## Status bundle of Session
 
 After receiving the message `/vimix/session/sync`, __vimix__ sends;
