@@ -259,7 +259,11 @@ _NB: only latest version of *vimix* supports all attributes._
 
 **`sync` : Request [synchronization status bundle of Sources](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#status-bundle-of-all-sources)**
 
-> Example; send `/vimix/#0/sync` to request response bundle status of source at index `#0`. 
+> Example; send `/vimix/0/sync` to request response bundle status of source at index `0`. 
+
+**`get` : Request [attributes values of the source](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#messages-sent-by-vimix)**
+
+> Example; send `/vimix/current/get s depth` to request response bundle with value of depth attribute for current source. 
 
 ## Attributes to control different types of sources
 
@@ -572,11 +576,11 @@ Please note:
 __vimix__ sends an OSC bundle of messages back to the sender upon specific events.    
 These messages can then be used by the OSC client to update the information shown to its user.
 
-## `get` attribute values of a source
+## `get` : request attribute values of a source
 
 When receiving the request `get` on a target source (identified by its name, by its index, as an alias, or as the `current` active source), __vimix__ sends back an OSC bundle with the requested attribute value.
 
->  For instance, to get the depth of the source at index 0, send;
+>  For instance, to get the depth of the current source, send;
 
     /vimix/current/get s depth
 
@@ -611,7 +615,7 @@ The supported attribute names are :
 * posterize 
 * invert
 
-> Example; To this request for all possible attributes..
+> Example; To this request for all possible attributes of the source at index 0..
 
     oscsend localhost 7000 /vimix/0/get sssssssssssssssssssssss name lock play pause blending alpha transparency depth position size corner angle seek speed brightness contrast saturation hue threshold gamma color posterize invert
 
