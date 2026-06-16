@@ -590,11 +590,14 @@ When receiving the request `get` on a target source (identified by its name, by 
 
 The `get` request takes as argument of type `s` the name of the attribute to request. Multiple attributes can be requested in one command. 
 
-The supported attribute names are : 
+The supported attribute for all sources are : 
 * name 
+* index
 * lock 
+* failed 
 * play 
 * pause 
+* failed
 * blending 
 * alpha 
 * transparency 
@@ -603,8 +606,7 @@ The supported attribute names are :
 * size 
 * corner 
 * angle 
-* seek 
-* speed 
+* correction
 * brightness 
 * contrast 
 * saturation 
@@ -615,14 +617,22 @@ The supported attribute names are :
 * posterize 
 * invert
 
+Attributes for media sources are:
+
+* uri
+* seek 
+* speed 
+
 > Example; To this request for all possible attributes of the source at index 0..
 
-    oscsend localhost 7000 /vimix/0/get sssssssssssssssssssssss name lock play pause blending alpha transparency depth position size corner angle seek speed brightness contrast saturation hue threshold gamma color posterize invert
+    oscsend localhost 7000 /vimix/0/get sssssssssssssssssssssssss name index lock failed play pause blending alpha transparency depth position size corner angle seek speed brightness contrast saturation hue threshold gamma color posterize invert
 
 >  .. here is an example response from __vimix__;
 
     /vimix/0/name s "bird"
+    /vimix/0/index i 0
     /vimix/0/lock f 0.000000
+    /vimix/0/failed f 0.000000
     /vimix/0/play f 1.000000
     /vimix/0/pause f 0.000000
     /vimix/0/blending i 0
