@@ -2,7 +2,8 @@ Launch vimix from command line:
 
 Usage: 
 
-      vimix [-H, --help] [-V, --version] [-F, --fontsize] [-L, --headless] [-S, --settings] [-T, --test] [-C, --clean] [filename]     
+      vimix [-H, --help] [-V, --version] [-F, --fontsize] [-L, --headless] [-B, --broadcast]
+            [-S, --settings] [-v, --verbose]  [-T, --test] [-C, --clean] [filename]     
 
  
 Options:            
@@ -11,7 +12,8 @@ Options:
   `--fontsize`   : Force rendering font size to specified value, e.g., '-F 25'      
   `--settings`   : Run with given settings file, e.g., '-S settingsfile.xml'      
   `--headless`   : Run without GUI (only if output windows configured)         
-  `--broadcast`  : Starts network broadcasting on given port, e.g., '-B 7070'     
+  `--broadcast`  : Starts network broadcasting on given port, e.g., '-B 7070'       
+  `--verbose`    : Display all log messages in the console
   `--test`       : Run rendering test and return      
   `--clean`      : Reset user settings   
 
@@ -76,5 +78,8 @@ Performs a display test and exits with success or failure command code
 Should respond 'test OK` with return code 1. This is useful to validate installation status.
 
 
+## `--verbose`
+
+Runs with Logs sent to console
 
 
