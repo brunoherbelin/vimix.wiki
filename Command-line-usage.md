@@ -13,7 +13,7 @@ Options:
   `--settings`   : Run with given settings file, e.g., '-S settingsfile.xml'      
   `--headless`   : Run without GUI (only if output windows configured)         
   `--broadcast`  : Starts network broadcasting on given port, e.g., '-B 7070'       
-  `--verbose`    : Display all log messages in the console
+  `--verbose`    : Display all log messages in the console    
   `--test`       : Run rendering test and return      
   `--clean`      : Reset user settings   
 
