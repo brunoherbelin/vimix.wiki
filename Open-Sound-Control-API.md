@@ -593,6 +593,7 @@ The `get` request takes as argument of type `s` the name of the attribute to req
 The supported attribute for all sources are : 
 * name 
 * type
+* id
 * index
 * lock 
 * failed 
