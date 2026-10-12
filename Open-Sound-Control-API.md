@@ -592,6 +592,7 @@ The `get` request takes as argument of type `s` the name of the attribute to req
 
 The supported attribute for all sources are : 
 * name 
+* type
 * index
 * lock 
 * failed 
@@ -655,6 +656,30 @@ Attributes for media sources are:
     /vimix/0/posterize f 0.000000
     /vimix/0/invert f 0.000000
 
+#### type
+
+`/vimix/<target>/get s type` returns `/vimix/<target>/type i <code>`, an integer identifying the kind of source. The tens digit gives the family (`code / 10`): 1 media, 2 stream, 3 session, 4 render/clone, 5 shader, 6 canvas. Returns 0 if the type is unknown.
+
+| Code | Source type |
+|---|---|
+| 10 | Video file |
+| 11 | Set of videos (split media) |
+| 12 | Image file |
+| 20 | Custom GStreamer pipeline |
+| 21 | Device (camera, capture card) |
+| 22 | Screen capture |
+| 23 | Network stream (vimix peer) |
+| 24 | SRT receiver |
+| 25 | Image sequence |
+| 26 | Pattern |
+| 27 | Text |
+| 30 | Session file |
+| 31 | Bundle (group of sources) |
+| 40 | Loopback (rendering output) |
+| 41 | Clone |
+| 42 | Draft |
+| 50 | Shader |
+| 60 | Canvas |
 
 
 
