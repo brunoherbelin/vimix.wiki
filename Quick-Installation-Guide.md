@@ -16,6 +16,10 @@ If you want to get the vimix Beta version [try to create your own Beta flatpak !
 
      snap install vimix
 
+NB: Snap packages cannot register new file types: to have *.mix* and *.lix* files recognized by your file explorer, install the vimix file types once;
+
+    xdg-mime install --novendor /snap/vimix/current/usr/share/mime/packages/io.github.brunoherbelin.Vimix.xml
+
 **Install the Debian Ubuntu package:**
 
      sudo apt install vimix
