@@ -17,8 +17,9 @@ Options:
   `--test`       : Run rendering test and return      
   `--clean`      : Reset user settings   
 
-Filename:      
-  vimix session file (.mix extension)      
+## `Filename`    
+  
+  vimix session file (.mix extension) or playlist file (.lix)     
 
 
 ## `--settings`
