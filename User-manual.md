@@ -1,3 +1,5 @@
+__This page is outdated__ Vimix now has a [community documentation](https://brunoherbelin.github.io/vimix-docs/); do not hesitate to contributed!
+
 # Mixing Interface overview
 
 ![manual_general_0](https://github.com/brunoherbelin/vimix/blob/22653d5367e296f977c75e3717cb5e9065c6e09f/docs/images/manual_general_0.png)
