@@ -1,8 +1,6 @@
 # Linux
 
-## Install
-
-**Install Flatpak:**
+## Install Flatpak
 
 <a href=https://flathub.org/apps/details/io.github.brunoherbelin.Vimix><img width="200" alt="Get vimix on flatpak" src="https://flathub.org/assets/badges/flathub-badge-i-en.svg"></a> [:chart_with_upwards_trend:](https://klausenbusk.github.io/flathub-stats/#ref=io.github.brunoherbelin.Vimix&interval=365&downloadType=installs%2Bupdates)
 
@@ -10,17 +8,21 @@
 
 If you want to get the vimix Beta version [try to create your own Beta flatpak !](https://github.com/brunoherbelin/vimix/tree/master/flatpak)
 
-**Install Snap:**
+_NB: In case of any problem with the installation or with vimix at runtime, first make sure all packages are up-to-date:_
+
+     flatpak update
+
+## Install Snap
 
 <a href=https://snapcraft.io/vimix><img width="200" alt="Get vimix on Snap store" src="https://snapcraft.io/static/images/badges/en/snap-store-white.svg"></a>
 
      snap install vimix
 
-NB: Snap packages cannot register new file types: to have *.mix* and *.lix* files recognized by your file explorer, install the vimix file types once;
+_NB: Snap packages cannot register new file types: to have *.mix* and *.lix* files recognized by your file explorer, install the vimix file types once;_
 
     xdg-mime install --novendor /snap/vimix/current/usr/share/mime/packages/io.github.brunoherbelin.Vimix.xml
 
-**Install the Debian Ubuntu package:**
+## Install the Debian Ubuntu package
 
      sudo apt install vimix
 
