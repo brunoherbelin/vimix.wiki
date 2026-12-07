@@ -23,7 +23,7 @@ If the address pattern cannot be treated successfully, a warning messaged appear
  
 To target a source by name, use the exact string of characters (case sensitive).    
 To target a source by `#` + index, use its position (index) in the left source panel (starting at #0).  
-To target a source by its unique numerical ID, use the number obtained by requesting with '/get' command.
+To target a source by its unique numerical ID, use the number obtained by requesting with '/get' command.  
 To target the source currently active, use the target `current` ([see below](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API/#the-current-target)).  
 _NB: If the name or the index are not valid, the call is ignored (an error message is logged)._
 
@@ -32,7 +32,7 @@ _NB: If the name or the index are not valid, the call is ignored (an error messa
 > `/vimix/#1/alpha f 1.0` sets alpha of the source at index #1 to 100% opacity     
 > `/vimix/current/alpha f 1.0` sets alpha of the current source to 100% opacity     
 > 
-> send `/vimix/current/get s id`, read the response, e.g. `/vimix/current/id h 2267328665431541` (e.g. with command `oscdump 7001`, see below).
+> To target by ID: send `/vimix/current/get s id`, read the response, e.g. `/vimix/current/id h 2267328665431541` (e.g. with command `oscdump 7001`, see below).
 > This means current source has unique ID `2267328665431541`. You can now send `/vimix/2267328665431541/alpha f 0` directly.
 
 
