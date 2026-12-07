@@ -51,6 +51,13 @@ To rename a source to be able to use a new name as target,
 >        
 > _The source will be saved with this new name when saving the Session_ 
 
+## Targeting a source inside a Bundle (or a child session)
+
+In a session that contains a bundle of multiple sources, it is still possible to address directly source which are inside it. The `~` (tilde) character is uses as separator.
+
+> Examples;
+> `/vimix/mybundle~mysource/alpha f 0` sets to 0 the alpha of the source named 'mysource' which is inside the bundle 'mybundle'. 
+
 
 ## Attributes to control a source
 
