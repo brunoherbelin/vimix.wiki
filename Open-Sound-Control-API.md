@@ -411,6 +411,22 @@ The target `current` sets which source is active or changes the attribute of the
 
 The target `current` can also be used to identify the **source** to modify (see [previous section](https://github.com/brunoherbelin/vimix/wiki/Open-Sound-Control-API#target-a-source)).
 
+
+***
+
+# The InputMapping _Trigger_ targets ; `!0` to `!15`
+
+Vimix InputMapping accepts OSC triggers to associate them with actions defined in a session. This allows having the same OSC message perform actions that are adapted to each session. The specific trigger targets are defined by a `!` (exclamation mark) and a number from 0 to 15.
+
+> Examples : `/vimix/!0`, `/vimix/!15` 
+
+## Attributes of an OSC trigger
+
+For an OSC target, the attribute can be a `value` [0.0 - 1.0], `on` (1.0) or `off` (0.0).
+
+> Examples ; send `/vimix/!3/value f 0.3` to trigger the actions defined in InputMapping for input '/vimix/!3' with the value 0.3. Send `/vimix/!12/on` to send value 1.0 to actions mapped to input 'vimix/!12'.
+
+
 ***
 
 # The `output` target
